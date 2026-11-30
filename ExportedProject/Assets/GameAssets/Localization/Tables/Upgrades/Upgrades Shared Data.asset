@@ -1,0 +1,812 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Upgrades Shared Data
+  m_EditorClassIdentifier:
+  m_TableCollectionName: Upgrades
+  m_TableCollectionNameGuidString: 146ffa2b6200740ebad2c80a4a9d004e
+  m_Entries:
+  - m_Id: 15048105984
+    m_Key: Upgrades/Root/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Key: Upgrades/Root/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Key: Upgrades/Root/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Key: Upgrades/Root/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Key: Upgrades/Luck/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Key: Upgrades/Luck/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Key: Upgrades/Luck/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854720
+    m_Key: Upgrades/Luck/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Key: Upgrades/Luck/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Key: Upgrades/Luck/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Key: Upgrades/Luck/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15090049024
+    m_Key: Upgrades/Luck/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Key: Upgrades/Luck/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Key: Upgrades/Luck/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Key: Upgrades/Luck/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243331
+    m_Key: Upgrades/Luck/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Key: Upgrades/Luck/4/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Key: Upgrades/Luck/4/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Key: Upgrades/Luck/4/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243335
+    m_Key: Upgrades/Luck/4/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Key: Upgrades/Luck/5/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Key: Upgrades/Luck/5/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Key: Upgrades/Luck/5/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437634
+    m_Key: Upgrades/Luck/5/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Key: Upgrades/StrokeWidth/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Key: Upgrades/StrokeWidth/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Key: Upgrades/StrokeWidth/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437638
+    m_Key: Upgrades/StrokeWidth/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Key: Upgrades/StrokeWidth/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Key: Upgrades/StrokeWidth/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Key: Upgrades/StrokeWidth/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631938
+    m_Key: Upgrades/StrokeWidth/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Key: Upgrades/StrokeWidth/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Key: Upgrades/StrokeWidth/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Key: Upgrades/StrokeWidth/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631942
+    m_Key: Upgrades/StrokeWidth/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Key: Upgrades/CarryCapacity/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Key: Upgrades/CarryCapacity/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Key: Upgrades/CarryCapacity/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631946
+    m_Key: Upgrades/CarryCapacity/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Key: Upgrades/CarryCapacity/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Key: Upgrades/CarryCapacity/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Key: Upgrades/CarryCapacity/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631950
+    m_Key: Upgrades/CarryCapacity/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Key: Upgrades/CarryCapacity/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Key: Upgrades/CarryCapacity/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Key: Upgrades/CarryCapacity/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826240
+    m_Key: Upgrades/CarryCapacity/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Key: Upgrades/CarryCapacity/4/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Key: Upgrades/CarryCapacity/4/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Key: Upgrades/CarryCapacity/4/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826244
+    m_Key: Upgrades/CarryCapacity/4/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Key: Upgrades/Machines/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Key: Upgrades/Machines/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Key: Upgrades/Machines/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826248
+    m_Key: Upgrades/Machines/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Key: Upgrades/Machines/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Key: Upgrades/Machines/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Key: Upgrades/Machines/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826252
+    m_Key: Upgrades/Machines/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Key: Upgrades/Machines/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Key: Upgrades/Machines/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Key: Upgrades/Machines/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214851
+    m_Key: Upgrades/Machines/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Key: Upgrades/Machines/4/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Key: Upgrades/Machines/4/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Key: Upgrades/Machines/4/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214855
+    m_Key: Upgrades/Machines/4/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Key: Upgrades/ScanDuration/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Key: Upgrades/ScanDuration/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Key: Upgrades/ScanDuration/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214859
+    m_Key: Upgrades/ScanDuration/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Key: Upgrades/ScanDuration/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Key: Upgrades/ScanDuration/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Key: Upgrades/ScanDuration/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409155
+    m_Key: Upgrades/ScanDuration/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Key: Upgrades/ScanDuration/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Key: Upgrades/ScanDuration/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Key: Upgrades/ScanDuration/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409159
+    m_Key: Upgrades/ScanDuration/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Key: Upgrades/ScanDuration/4/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Key: Upgrades/ScanDuration/4/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Key: Upgrades/ScanDuration/4/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409163
+    m_Key: Upgrades/ScanDuration/4/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Key: Upgrades/QueueCapacity/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Key: Upgrades/QueueCapacity/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Key: Upgrades/QueueCapacity/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603457
+    m_Key: Upgrades/QueueCapacity/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Key: Upgrades/Fan/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Key: Upgrades/Fan/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Key: Upgrades/Fan/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Key: Upgrades/Fan/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Key: Upgrades/Blade/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Key: Upgrades/Blade/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Key: Upgrades/Blade/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Key: Upgrades/Blade/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Key: Upgrades/WholeStack/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Key: Upgrades/WholeStack/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Key: Upgrades/WholeStack/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Key: Upgrades/WholeStack/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Key: Upgrades/LuckyGlint/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Key: Upgrades/LuckyGlint/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Key: Upgrades/LuckyGlint/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Key: Upgrades/LuckyGlint/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Key: Upgrades/StreakBreaker/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Key: Upgrades/StreakBreaker/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Key: Upgrades/StreakBreaker/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797771
+    m_Key: Upgrades/StreakBreaker/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Key: Upgrades/Jackpot/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Key: Upgrades/Jackpot/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Key: Upgrades/Jackpot/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797775
+    m_Key: Upgrades/Jackpot/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Key: Upgrades/Jackpot/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Key: Upgrades/Jackpot/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Key: Upgrades/Jackpot/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992064
+    m_Key: Upgrades/Jackpot/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Key: Upgrades/Handful/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Key: Upgrades/Handful/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Key: Upgrades/Handful/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992068
+    m_Key: Upgrades/Handful/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Key: Upgrades/Handful/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Key: Upgrades/Handful/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Key: Upgrades/Handful/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186369
+    m_Key: Upgrades/Handful/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Key: Upgrades/Handful/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Key: Upgrades/Handful/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Key: Upgrades/Handful/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380674
+    m_Key: Upgrades/Handful/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Key: Upgrades/GoldenScraper/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Key: Upgrades/GoldenScraper/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Key: Upgrades/GoldenScraper/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380678
+    m_Key: Upgrades/GoldenScraper/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Key: Upgrades/RunSpeed/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Key: Upgrades/RunSpeed/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Key: Upgrades/RunSpeed/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574976
+    m_Key: Upgrades/RunSpeed/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Key: Upgrades/RunSpeed/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Key: Upgrades/RunSpeed/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Key: Upgrades/RunSpeed/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Key: Upgrades/RunSpeed/2/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Key: Upgrades/RunSpeed/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Key: Upgrades/RunSpeed/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Key: Upgrades/RunSpeed/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574984
+    m_Key: Upgrades/RunSpeed/3/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Key: Upgrades/Croupiers/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Key: Upgrades/Croupiers/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Key: Upgrades/Croupiers/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769283
+    m_Key: Upgrades/Croupiers/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Key: Upgrades/Croupiers/2/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Key: Upgrades/Croupiers/2/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Key: Upgrades/Croupiers/2/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963585
+    m_Key: Upgrades/Croupiers/3/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Key: Upgrades/Croupiers/3/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Key: Upgrades/Croupiers/3/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963588
+    m_Key: Upgrades/Croupiers/4/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Key: Upgrades/Croupiers/4/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Key: Upgrades/Croupiers/4/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963591
+    m_Key: Upgrades/QuickFingers/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Key: Upgrades/QuickFingers/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Key: Upgrades/QuickFingers/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963594
+    m_Key: Upgrades/DeepTrays/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Key: Upgrades/DeepTrays/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Key: Upgrades/DeepTrays/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157890
+    m_Key: Upgrades/DeepTrays/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Key: Upgrades/TriplePower/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Key: Upgrades/TriplePower/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Key: Upgrades/TriplePower/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157894
+    m_Key: Upgrades/GoldenReels/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Key: Upgrades/GoldenReels/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Key: Upgrades/GoldenReels/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Key: Upgrades/GoldenReels/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Key: Upgrades/LadyLuck/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Key: Upgrades/LadyLuck/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Key: Upgrades/LadyLuck/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Key: Upgrades/LadyLuck/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Key: Upgrades/BulkScans/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Key: Upgrades/BulkScans/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Key: Upgrades/BulkScans/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Key: Upgrades/BulkScans/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Key: Upgrades/FullCrew/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Key: Upgrades/FullCrew/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Key: Upgrades/FullCrew/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438017937408
+    m_Key: Upgrades/JumpHeight/1/Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Key: Upgrades/JumpHeight/1/Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Key: Upgrades/JumpHeight/1/EffectLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438122795008
+    m_Key: Upgrades/JumpHeight/1/Message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Key: Upgrades/Root/PocketLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Key: Upgrades/StrokeWidth/1/PocketLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Key: Upgrades/StrokeWidth/1/GainLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Key: Upgrades/StrokeWidth/2/PocketLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Key: Upgrades/StrokeWidth/2/GainLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Key: Upgrades/StrokeWidth/3/PocketLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Key: Upgrades/StrokeWidth/3/GainLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Key: Upgrades/Blade/1/PocketLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Key: Upgrades/Blade/1/GainLine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Key: Upgrades/GoldenScraper/1/GainLine
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6095875399205519571
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875399205519571
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1792681510052

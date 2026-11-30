@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "Wieder gewonnen. Zwanzig beim ersten Los, fünfzig beim dritten. Der Mann am Schalter lachte und sagte, ich habe eine Gabe.\nIhr unterwegs das rote Fahrrad gekauft. Bar bezahlt.\nEndlich wendet sich unser Glück. Morgen höre ich"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "PAPI DAS IST MEINE GLÜCKSMÜNZE.\nDA IST EINE KRONE DRAUF WEIL DU DER KÖNIG VOM GLÜCK BIST.\nBEHALT SIE IN DEINER TASCHE UND DU GEWINNST JEDES MAL.\nDU MUSST SIE ZURÜCKGEBEN WENN DU REICH BIST.\nALLES LIEBE VON MIR"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "Verehrter Gast,\nherzlichen Glückwunsch! Am Schalter heißt es, Sie haben eine Gabe, und Lucky Ticket belohnt eine Gabe stets.\nBitte nehmen Sie Ihre Goldmitgliedschaft und zehn Freilose an, die Sie rund um die Uhr in unserem Casino rubbeln dürfen. Unsere Türen stehen immer offen, und der erste Drink geht aufs Haus.\nUnser Tresor ziert jedes Los. Rubbeln Sie weiter, und eines Tages öffnet er sich für Sie.\nMit herzlichsten Wünschen\nDie Inhaber"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  DAS GLÜCK SCHLÄFT NIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "Je weiter oben am Berg,\ndesto besser die Chancen."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

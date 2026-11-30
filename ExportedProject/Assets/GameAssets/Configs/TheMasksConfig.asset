@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d9830d4d7648973572bc17afc6e6264, type: 3}
+  m_Name: TheMasksConfig
+  m_EditorClassIdentifier:
+  <RiseDuration>k__BackingField: 1.2
+  <RiseEase>k__BackingField: 4
+  <FaceDistance>k__BackingField: 0.08
+  <CloseInDuration>k__BackingField: 0.5
+  <VaultLookTime>k__BackingField: 1
+  <BlinkShutDuration>k__BackingField: 0.3
+  <DarkTime>k__BackingField: 0.5
+  <BlinkOpenDuration>k__BackingField: 0.4
+  <PortraitViewTime>k__BackingField: 10
+  <TurnYawLimit>k__BackingField: 30
+  <TurnPitchLimit>k__BackingField: 15

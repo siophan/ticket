@@ -1,0 +1,3107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dddd2e32e9e49fcb975ebf53992f0f08, type: 3}
+  m_Name: CameraShakesConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000300000003100000032000000330000003400000035000000360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f00000040000000410000004200000043000000440000004500000046000000
+    valueData:
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.18
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.25
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.14
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.1
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.14
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.05
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.05
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.1
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.06
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.06
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.035
+      <Cooldown>k__BackingField: 0.16
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.22
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.045
+      <Cooldown>k__BackingField: 0.08
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.1
+      <Cooldown>k__BackingField: 0.08
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.18
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.15
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.25
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.42
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.6
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.42
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.35
+      <Cooldown>k__BackingField: 1
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.12
+      <Cooldown>k__BackingField: 0.15
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.08
+      <Cooldown>k__BackingField: 0.3
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.045
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.18
+      <Cooldown>k__BackingField: 0.2
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.18
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.28
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.42
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.6
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.75
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.05
+      <Cooldown>k__BackingField: 0.3
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.08
+      <Cooldown>k__BackingField: 0.4
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.24000001
+      <Cooldown>k__BackingField: 0
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 4
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.7
+        ImpulseType: 1
+        DissipationRate: 0.25
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 30
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.25
+      <Cooldown>k__BackingField: 0.6
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.22
+      <Cooldown>k__BackingField: 0.6
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.08
+      <Cooldown>k__BackingField: 0.3
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.04
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.07
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.1
+      <Cooldown>k__BackingField: 0.8
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.18
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.08
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.1
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.08
+      <Cooldown>k__BackingField: 0.12
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.05
+      <Cooldown>k__BackingField: 0.08
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.32
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.25
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.2
+      <Cooldown>k__BackingField: 0.8
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.8
+      <Cooldown>k__BackingField: 0
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 1
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.3
+        ImpulseType: 1
+        DissipationRate: 0.25
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 12
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 1.6
+      <Cooldown>k__BackingField: 0
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 4
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 1.6
+        ImpulseType: 1
+        DissipationRate: 0.25
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 20
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.18
+      <Cooldown>k__BackingField: 0.2
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.12
+      <Cooldown>k__BackingField: 0.2
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.1
+      <Cooldown>k__BackingField: 0.2
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.35
+      <Cooldown>k__BackingField: 0.3
+      <IgnoreTimeScale>k__BackingField: 1
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.2
+      <Cooldown>k__BackingField: 0.3
+      <IgnoreTimeScale>k__BackingField: 1
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.6
+      <Cooldown>k__BackingField: 1
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.45
+      <Cooldown>k__BackingField: 1
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.45
+      <Cooldown>k__BackingField: 1
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.04
+      <Cooldown>k__BackingField: 0.1
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.15
+      <Cooldown>k__BackingField: 0.2
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.3
+      <Cooldown>k__BackingField: 0.2
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 0
+      <Strength>k__BackingField: 0.14
+      <Cooldown>k__BackingField: 0.08
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.12
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.15
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.045
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.055
+      <Cooldown>k__BackingField: 0.25
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 1.6
+      <Cooldown>k__BackingField: 0
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 4
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 1.6
+        ImpulseType: 1
+        DissipationRate: 0.25
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 20
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.2
+      <Cooldown>k__BackingField: 0.8
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.8
+      <Cooldown>k__BackingField: 0
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 1
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.3
+        ImpulseType: 1
+        DissipationRate: 0.25
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 12
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 1.6
+      <Cooldown>k__BackingField: 0
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 4
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 1.6
+        ImpulseType: 1
+        DissipationRate: 0.25
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 20
+        PropagationSpeed: 343
+    - <Enabled>k__BackingField: 1
+      <Strength>k__BackingField: 0.06
+      <Cooldown>k__BackingField: 0.1
+      <IgnoreTimeScale>k__BackingField: 0
+      <Impulse>k__BackingField:
+        ImpulseChannel: 1
+        ImpulseShape: 2
+        CustomImpulseShape:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        ImpulseDuration: 0.18
+        ImpulseType: 1
+        DissipationRate: 0.5
+        RawSignal: {fileID: 0}
+        AmplitudeGain: 1
+        FrequencyGain: 1
+        RepeatMode: 0
+        Randomize: 1
+        TimeEnvelope:
+          AttackShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          DecayShape:
+            serializedVersion: 2
+            m_Curve: []
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          AttackTime: 0
+          SustainTime: 0.2
+          DecayTime: 0.7
+          ScaleWithImpact: 1
+          HoldForever: 0
+        ImpactRadius: 100
+        DirectionMode: 0
+        DissipationMode: 2
+        DissipationDistance: 8
+        PropagationSpeed: 343
+  <Gain>k__BackingField: 0.02
+  <Reaction>k__BackingField:
+    m_SecondaryNoise: {fileID: 11400000, guid: b31a407653ec0d141a18f0ed00a20b97, type: 2}
+    AmplitudeGain: 3.5
+    FrequencyGain: 1
+    Duration: 0.5
+    m_NoiseOffsets: {x: 0, y: 0, z: 0}
+  <MaxOffset>k__BackingField: 0.05
+  <MaxAngle>k__BackingField: 2.5
+  <ReducedStrength>k__BackingField: 0.3

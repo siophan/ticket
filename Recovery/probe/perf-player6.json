@@ -1,0 +1,23 @@
+{
+  "unity": "6000.6.9f1",
+  "platform": "OSXPlayer",
+  "device": "Mac16,10, Apple M4 x10, 24576 MB",
+  "gpu": "Apple M4 (Metal, 18186 MB)",
+  "screen": "1600x900 Windowed @75Hz",
+  "vSyncCount": "0",
+  "targetFrameRate": "120",
+  "quality": "Ultra",
+  "state@3.7s": "InitializationState",
+  "state@4.3s": "MainMenuState",
+  "bootToMenuSeconds": "4.3",
+  "menu": {"frames": 1787, "avgFps": 119.1, "avgMs": 8.40, "p50Ms": 8.33, "p95Ms": 8.45, "p99Ms": 8.71, "maxMs": 16.7, "over50Ms": 0, "gen0Gcs": 0, "monoUsedMB": 27.6, "allocatedMB": 406.3, "reservedMB": 552.4},
+  "menuClick": "ok",
+  "state@24.3s": "LevelLoadingState",
+  "state@27.2s": "LevelPreparationState",
+  "state@27.4s": "LevelLoopState",
+  "menuToLevelSeconds": "3.2",
+  "levelScreenshot": "/Users/ezreal/Documents/game/tickets_project/Recovery/probe/perf-player6-level.png",
+  "level": {"frames": 1532, "avgFps": 51.0, "avgMs": 19.59, "p50Ms": 16.70, "p95Ms": 25.78, "p99Ms": 33.60, "maxMs": 91.6, "over50Ms": 3, "gen0Gcs": 0, "monoUsedMB": 56.8, "allocatedMB": 842.2, "reservedMB": 1453.5},
+  "screenAtEnd": "1600x900",
+  "result": "done"
+}

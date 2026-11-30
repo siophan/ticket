@@ -1,0 +1,380 @@
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Big Trays/Label
+    screen=(819,870)-(894,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="大托盘"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Heap/Label
+    screen=(1416,478)-(1491,519) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="一大堆"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-8.83, -3.99, 0.00) tr=(-3.31, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Light Step/PriceBadge/Price
+    screen=(726,256)-(771,278) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="1.9K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quick Scans/Label
+    screen=(581,673)-(656,714) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="快速扫描"
+    char0='2' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=44x58 metrics=42.96875x57.125 glyphScale=1 elemScale=1 bl=(-217.48, -159.83, 0.00) tr=(-107.85, -23.66, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Epic/Prize
+    screen=(0,3)-(-1,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="250<sprite=0>"
+    char0='普' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=0.35 ci.scale=0.0005 glyphRect=60x61 metrics=59.59375x60.09375 glyphScale=1 elemScale=1 bl=(-0.04, -0.02, 0.00) tr=(0.00, 0.02, 0.00) atlas=1024x1024
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerScan/TierLettering/CommonTicketTierLettering(Clone)/Lettering
+    screen=(0,2)-(0,2) rect=(0.17, 0.05) lossy=2.4 font=RobotoCondensed-Black SDF size=0.4 auto=True [0..0.5] overflow=Overflow canvasScale=1 text="普通"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Bottomless Pockets/Label
+    screen=(938,575)-(1014,617) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="无底口袋"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Third Machine/Label
+    screen=(700,767)-(775,808) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="扫描机 III"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Deep Pockets/Label
+    screen=(581,575)-(656,617) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="深口袋"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quickest Scans/Label
+    screen=(1058,673)-(1133,714) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="极速扫描"
+    char0='幸' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=62x61 metrics=60.21875x60.15625 glyphScale=1 elemScale=1 bl=(0.15, -7.60, 0.00) tr=(13.87, 6.10, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/LuckCaption
+    screen=(425,200)-(719,223) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="幸运"
+    char0='5' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=43x58 metrics=42.25x57.125 glyphScale=1 elemScale=1 bl=(-8.83, -4.13, 0.00) tr=(-3.18, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck II/PriceBadge/Price
+    screen=(845,158)-(891,181) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="5.1K"
+    char0='6' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=39.84375x58.25 glyphScale=1 elemScale=1 bl=(-8.80, -4.13, 0.00) tr=(-3.46, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Fan/PriceBadge/Price
+    screen=(1203,450)-(1248,472) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="690K"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=46 ci.scale=0.575 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(-32.77, -22.18, 0.00) tr=(-10.70, 15.01, 0.00) atlas=1024x1024
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerQueue/Text
+    screen=(0,1)-(0,1) rect=(130.00, 52.07) lossy=0.001 font=Literata-Regular SDF size=46 auto=False [18..72] overflow=Overflow canvasScale=1 text="1/5"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(0.00, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/BlackCatPortrait/NumeralPlate/Label
+    screen=(11,1)-(11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="II"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Lucky Glint/Label
+    screen=(700,92)-(775,134) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="幸运闪光"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.01, -0.01, 0.00) tr=(0.01, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 1/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="I"
+    char0='金' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=0.36 ci.scale=0.0006 glyphRect=62x59 metrics=61.625x58.29688 glyphScale=1 elemScale=1 bl=(-0.07, -0.02, 0.00) tr=(-0.04, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Header/Label
+    screen=(-4,1)-(-4,1) rect=(0.34, 0.06) lossy=1 font=Cinzel-Bold SDF size=0.4 auto=True [0.2..0.4] overflow=Overflow canvasScale=0 text="金库密码"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Metal Card/Label
+    screen=(938,381)-(1014,422) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="金属卡"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Running Shoes/Label
+    screen=(581,284)-(656,325) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="跑鞋"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Jackpot/Label
+    screen=(1058,92)-(1133,134) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="头奖"
+    char0='刮' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=74 ci.scale=1.1563 glyphRect=60x59 metrics=58.625x57.98438 glyphScale=1 elemScale=1 bl=(-670.79, -44.78, 0.00) tr=(-588.84, 36.43, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Subtitle
+    screen=(2,3)-(-2,4) rect=(3200.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=74 auto=False [18..72] overflow=Overflow canvasScale=1 text="刮开每一格。出现次数最多的符号胜出。"
+    char0='6' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=11.45 ci.scale=0.1431 glyphRect=41x60 metrics=39.84375x58.25 glyphScale=1 elemScale=1 bl=(-8.55, -4.69, 0.00) tr=(-2.49, 4.01, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Lady Luck/PriceBadge/Price
+    screen=(1580,103)-(1636,128) rect=(38.00, 17.00) lossy=0.002 font=SpaceMono-Bold SDF size=11.5 auto=True [8..12.5] overflow=Overflow canvasScale=1 text="6.7M"
+    char0='5' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=43x58 metrics=42.25x57.125 glyphScale=1 elemScale=1 bl=(-8.83, -4.13, 0.00) tr=(-3.18, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fourth Croupier/PriceBadge/Price
+    screen=(1203,842)-(1248,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="510K"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(34.21, -30.50, 0.00) tr=(42.52, -15.62, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/Currencies/CurrencyViewBills/Text
+    screen=(1796,1024)-(1896,1067) rect=(99.87, 43.00) lossy=0.001 font=Literata-Regular SDF size=20 auto=True [14..20] overflow=Overflow canvasScale=1 text="120"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Full Crew/Label
+    screen=(1551,874)-(1639,919) rect=(59.50, 31.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.5 auto=True [7..10.5] overflow=Overflow canvasScale=1 text="全员到齐"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(-160.33, -92.20, 0.00) tr=(-122.47, -28.72, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Legendary/Chance
+    screen=(-1,3)-(-2,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="1% 的彩票"
+    char0='4' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=44x56 metrics=43.67188x56 glyphScale=1 elemScale=1 bl=(-8.99, -3.99, 0.00) tr=(-3.17, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Spoon/PriceBadge/Price
+    screen=(726,353)-(771,375) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="4.1K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Longer Queues/Label
+    screen=(938,673)-(1014,714) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="加长队列"
+    char0='6' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=39.84375x58.25 glyphScale=1 elemScale=1 bl=(-2.62, -4.13, 0.00) tr=(2.72, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Deep Pockets/PriceBadge/Price
+    screen=(606,547)-(652,569) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="650"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Long Stride/Label
+    screen=(938,284)-(1014,325) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="大步流星"
+    char0='4' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=44x56 metrics=43.67188x56 glyphScale=1 elemScale=1 bl=(-8.99, -3.99, 0.00) tr=(-3.17, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Climbing Boots/PriceBadge/Price
+    screen=(845,256)-(891,278) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="4.5K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fourth Machine/Label
+    screen=(938,767)-(1014,808) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="扫描机 IV"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Fan/Label
+    screen=(1177,478)-(1252,519) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="扇形展开"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/GoatPortrait/NumeralPlate/Label
+    screen=(11,1)-(11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="IV"
+    char0='已' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=12 ci.scale=0.1875 glyphRect=57x57 metrics=55.75x56.4375 glyphScale=1 elemScale=1 bl=(0.80, -15.10, 0.00) tr=(11.72, -4.04, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/UpgradeBoardProgress/Caption
+    screen=(985,993)-(1196,1020) rect=(140.00, 18.00) lossy=0.002 font=SpaceMono-Bold SDF size=12 auto=False [18..72] overflow=Overflow canvasScale=1 text="已购买"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 4/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="IV"
+    char0='6' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=39.84375x58.25 glyphScale=1 elemScale=1 bl=(-8.80, -4.13, 0.00) tr=(-3.46, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Blade/PriceBadge/Price
+    screen=(1203,353)-(1248,375) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="610K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Grand Jackpot/Label
+    screen=(1296,92)-(1371,134) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="超级头奖"
+    char0='升' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=32 ci.scale=0.5 glyphRect=62x61 metrics=60.21875x59.71875 glyphScale=1 elemScale=1 bl=(-102.13, -17.32, 0.00) tr=(-70.77, 13.79, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/UpgradesTab/Label
+    screen=(162,959)-(469,1028) rect=(205.00, 46.00) lossy=0.002 font=Cinzel-Bold SDF size=32 auto=True [16..32] overflow=Overflow canvasScale=1 text="升级"
+    char0='5' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=38x64 metrics=37.76563x63.35938 glyphScale=1 elemScale=1 bl=(-174.05, -168.39, 0.00) tr=(-74.17, -20.52, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Rare/Prize
+    screen=(1,3)-(0,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="50<sprite=0>"
+    char0='2' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=36x58 metrics=35.6875x57.20313 glyphScale=1 elemScale=1 bl=(-182.27, -92.20, 0.00) tr=(-137.48, -28.58, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Rare/Chance
+    screen=(1,3)-(0,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="22% 的彩票"
+    char0='7' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=39x58 metrics=38x56.95313 glyphScale=1 elemScale=1 bl=(-165.16, -92.96, 0.00) tr=(-118.34, -29.57, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Epic/Chance
+    screen=(0,3)-(-1,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="7% 的彩票"
+    char0='6' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=39.84375x58.25 glyphScale=1 elemScale=1 bl=(-8.80, -4.13, 0.00) tr=(-3.46, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quicker Scans/PriceBadge/Price
+    screen=(845,644)-(891,667) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="6.7K"
+    char0='×' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=110 ci.scale=1.375 glyphRect=30x31 metrics=29.04688x29.28125 glyphScale=1 elemScale=1 bl=(-57.91, -39.39, 0.00) tr=(-3.37, 11.35, 0.00) atlas=1024x1024
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerScan/TicketScannerMultiplierReel/Face
+    screen=(0,1)-(0,2) rect=(420.00, 130.00) lossy=0.001 font=Literata-Regular SDF size=110 auto=False [18..72] overflow=Overflow canvasScale=1 text="×?"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Bulk Scans/Label
+    screen=(1296,673)-(1371,714) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="批量扫描"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-8.78, -3.99, 0.00) tr=(-3.38, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Deeper Pockets/PriceBadge/Price
+    screen=(726,547)-(771,569) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="2.5K"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-2.60, -3.99, 0.00) tr=(2.80, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Croupier/PriceBadge/Price
+    screen=(606,842)-(652,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="23K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fifth Croupier/Label
+    screen=(1296,870)-(1371,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="荷官 V"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Croupier/Label
+    screen=(581,870)-(656,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="荷官"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fifth Machine/Label
+    screen=(1058,767)-(1133,808) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="扫描机 V"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/FoxPortrait/NumeralPlate/Label
+    screen=(-11,1)-(-11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="III"
+    char0='4' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=44x56 metrics=43.67188x56 glyphScale=1 elemScale=1 bl=(-2.81, -3.99, 0.00) tr=(3.02, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quickest Scans/PriceBadge/Price
+    screen=(1083,644)-(1129,667) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="40K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Climbing Boots/Label
+    screen=(819,284)-(894,325) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="登山靴"
+Room/Vault/VaultKeypad/VaultKeypadDisplay/Canvas/Code
+    screen=(2,2)-(3,2) rect=(168.61, 46.18) lossy=0.001 font=DSEG7Classic-Bold SDF size=25 auto=False [18..72] overflow=Overflow canvasScale=1 text=""
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-8.78, -3.99, 0.00) tr=(-3.38, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Lucky Glint/PriceBadge/Price
+    screen=(726,64)-(771,86) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="2.7K"
+    char0='5' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=43x58 metrics=42.25x57.125 glyphScale=1 elemScale=1 bl=(-2.65, -4.13, 0.00) tr=(3.00, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fifth Machine/PriceBadge/Price
+    screen=(1083,739)-(1129,761) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="55K"
+    char0='荷' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=62x61 metrics=60.85938x59.96875 glyphScale=1 elemScale=1 bl=(0.03, -7.58, 0.00) tr=(13.89, 6.09, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/CroupiersCaption
+    screen=(425,883)-(719,907) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="荷官"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fourth Croupier/Label
+    screen=(1177,870)-(1252,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="荷官 IV"
+    char0='4' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=44x56 metrics=43.67188x56 glyphScale=1 elemScale=1 bl=(-2.81, -3.99, 0.00) tr=(3.02, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Running Shoes/PriceBadge/Price
+    screen=(606,256)-(652,278) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="450"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-8.78, -3.99, 0.00) tr=(-3.38, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Third Machine/PriceBadge/Price
+    screen=(726,739)-(771,761) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="2.6K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quick Hands/Label
+    screen=(700,870)-(775,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="眼疾手快"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-2.65, -3.99, 0.00) tr=(2.87, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Second Machine/PriceBadge/Price
+    screen=(606,739)-(652,761) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="150"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-8.83, -3.99, 0.00) tr=(-3.31, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Grand Jackpot/PriceBadge/Price
+    screen=(1322,64)-(1368,86) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="1.2M"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/An Armful/Label
+    screen=(1296,478)-(1371,519) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="一大抱"
+    char0='彩' asset=NotoSerifSC-Regular SDF - Typewriter mode=Dynamic facePt=64 faceScale=0.9 lineH=71.11111 ci.pointSize=0.1111111 ci.scale=0.0002 glyphRect=61x59 metrics=60.09375x58.10938 glyphScale=1 elemScale=1 bl=(-0.03, 0.00, 0.00) tr=(-0.03, 0.01, 0.00) atlas=1024x1024
+Props/Drift 1/TipCard/Writing
+    screen=(4,1)-(4,1) rect=(0.16, 0.06) lossy=1 font=SpecialElite-Regular SDF size=0.1 auto=False [18..72] overflow=Overflow canvasScale=0 text="彩票堆越往上，\n胜算越大。"
+    char0='信' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=32 ci.scale=0.5 glyphRect=62x61 metrics=61.5x60.48438 glyphScale=1 elemScale=1 bl=(-69.95, -17.32, 0.00) tr=(-37.95, 14.18, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/NotesTab/Label
+    screen=(495,959)-(705,1028) rect=(140.00, 46.00) lossy=0.002 font=Cinzel-Bold SDF size=32 auto=True [16..32] overflow=Overflow canvasScale=1 text="信件"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 3/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="III"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Deeper Pockets/Label
+    screen=(700,575)-(775,617) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="更深的口袋"
+    char0='3' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x58 metrics=39.84375x57.125 glyphScale=1 elemScale=1 bl=(-8.79, -4.13, 0.00) tr=(-3.45, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Satchel/PriceBadge/Price
+    screen=(1203,547)-(1248,569) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="310K"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-8.83, -3.99, 0.00) tr=(-3.31, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Instant Scans/PriceBadge/Price
+    screen=(1203,644)-(1248,667) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="120K"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=19.65 ci.scale=0.2456 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(25.36, -23.47, 0.00) tr=(33.53, -8.84, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/CurrencyViewBills/Text
+    screen=(1581,977)-(1703,1021) rect=(81.63, 29.25) lossy=0.002 font=Literata-Regular SDF size=19.7 auto=True [14..20] overflow=Overflow canvasScale=1 text="120"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-8.83, -3.99, 0.00) tr=(-3.31, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Bulk Scans/PriceBadge/Price
+    screen=(1322,644)-(1368,667) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="1.9M"
+    char0='7' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=39x58 metrics=38x56.95313 glyphScale=1 elemScale=1 bl=(-185.42, -92.96, 0.00) tr=(-138.61, -29.57, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Common/Chance
+    screen=(2,3)-(1,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="70% 的彩票"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.01, -0.01, 0.00) tr=(0.01, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/WolfPortrait/NumeralPlate/Label
+    screen=(-11,1)-(-11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="I"
+    char0='扫' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=61x61 metrics=59.96875x59.89063 glyphScale=1 elemScale=1 bl=(0.05, -7.55, 0.00) tr=(13.71, 6.10, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/MachinesCaption
+    screen=(425,780)-(719,804) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="扫描机"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Second Machine/Label
+    screen=(581,767)-(656,808) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="扫描机 II"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Blade/Label
+    screen=(1177,381)-(1252,422) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="利刃"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Key/Label
+    screen=(581,381)-(656,422) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="钥匙"
+    char0='5' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=11.45 ci.scale=0.1431 glyphRect=43x58 metrics=42.25x57.125 glyphScale=1 elemScale=1 bl=(5.43, -4.69, 0.00) tr=(11.83, 3.85, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Full Crew/PriceBadge/Price
+    screen=(1580,834)-(1636,859) rect=(38.00, 17.00) lossy=0.002 font=SpaceMono-Bold SDF size=11.5 auto=True [8..12.5] overflow=Overflow canvasScale=1 text="5M"
+    char0='5' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=37x59 metrics=36.71875x57.20313 glyphScale=1 elemScale=1 bl=(-93.37, -9.28, 0.00) tr=(-82.81, 5.64, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/ClearedTickets/Count
+    screen=(62,1040)-(248,1062) rect=(186.00, 22.00) lossy=0.001 font=Literata-Regular SDF size=20 auto=False [13..20] overflow=Overflow canvasScale=1 text="5 / 100,000"
+    char0='8' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=40.79688x58.25 glyphScale=1 elemScale=1 bl=(-8.86, -4.13, 0.00) tr=(-3.40, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Streak Breaker/PriceBadge/Price
+    screen=(964,64)-(1010,86) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="8.2K"
+    char0='8' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=40.79688x58.25 glyphScale=1 elemScale=1 bl=(-2.68, -4.13, 0.00) tr=(2.78, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Big Trays/PriceBadge/Price
+    screen=(845,842)-(891,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="86K"
+    char0='口' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=51x54 metrics=49.98438x52.54688 glyphScale=1 elemScale=1 bl=(1.66, -7.08, 0.00) tr=(13.14, 4.96, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/PocketsCaption
+    screen=(425,589)-(719,612) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="口袋"
+    char0='7' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x56 metrics=39.35938x56 glyphScale=1 elemScale=1 bl=(-8.77, -3.99, 0.00) tr=(-3.49, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Bottomless Pockets/PriceBadge/Price
+    screen=(964,547)-(1010,569) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="7.6K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Instant Scans/Label
+    screen=(1177,673)-(1252,714) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="瞬间扫描"
+    char0='1' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=26x58 metrics=24.71875x57.125 glyphScale=1 elemScale=1 bl=(-159.87, -159.83, 0.00) tr=(-84.46, -23.66, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Common/Prize
+    screen=(2,3)-(1,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="10<sprite=0>"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=11.45 ci.scale=0.1431 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-15.54, -4.52, 0.00) tr=(-9.41, 4.01, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Golden Scraper/PriceBadge/Price
+    screen=(1580,345)-(1636,370) rect=(38.00, 17.00) lossy=0.002 font=SpaceMono-Bold SDF size=11.5 auto=True [8..12.5] overflow=Overflow canvasScale=1 text="22.7M"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck II/Label
+    screen=(819,187)-(894,228) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="幸运 II"
+    char0='每' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=74 ci.scale=1.1563 glyphRect=60x60 metrics=58.5625x59 glyphScale=1 elemScale=1 bl=(-557.31, -45.00, 0.00) tr=(-475.44, 37.38, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/MultiplierLine
+    screen=(2,2)-(-2,3) rect=(3200.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=74 auto=False [18..72] overflow=Overflow canvasScale=1 text="每次扫描都有奖金倍率：×1 至 ×10"
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerScan/ProgressBar/Text (TMP)
+    screen=(0,1)-(0,1) rect=(472.80, 34.40) lossy=0.001 font=Cairo_Line_Black SDF size=36 auto=True [18..36] overflow=Overflow canvasScale=1 text=""
+    char0='扫' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=40 ci.scale=0.625 glyphRect=60x59 metrics=58.89063x58.48438 glyphScale=1 elemScale=1 bl=(-78.53, -22.40, 0.00) tr=(-37.76, 18.12, 0.00) atlas=1024x1024
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerScan/Label
+    screen=(0,1)-(0,1) rect=(580.00, 55.00) lossy=0.001 font=Literata-Regular SDF size=40 auto=False [18..72] overflow=Overflow canvasScale=1 text="扫描中..."
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-8.83, -3.99, 0.00) tr=(-3.31, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Second Croupier/PriceBadge/Price
+    screen=(964,842)-(1010,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="150K"
+    char0='传' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=62x62 metrics=61.5625x61.375 glyphScale=1 elemScale=1 bl=(-113.95, -141.16, 0.00) tr=(5.99, -21.52, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Legendary/Name
+    screen=(-1,3)-(-2,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="传说"
+    char0='3' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x58 metrics=39.84375x57.125 glyphScale=1 elemScale=1 bl=(3.57, -4.13, 0.00) tr=(8.91, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Whole Stack/PriceBadge/Price
+    screen=(845,547)-(891,569) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="3K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Triple Power/Label
+    screen=(1058,870)-(1133,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="三倍动力"
+    char0='7' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x56 metrics=39.35938x56 glyphScale=1 elemScale=1 bl=(-2.59, -3.99, 0.00) tr=(2.69, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck IV/PriceBadge/Price
+    screen=(1083,158)-(1129,181) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="73K"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-2.60, -3.99, 0.00) tr=(2.80, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quick Scans/PriceBadge/Price
+    screen=(606,644)-(652,667) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="200"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck I/Label
+    screen=(581,187)-(656,228) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="幸运 I"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck IV/Label
+    screen=(1058,187)-(1133,228) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="幸运 IV"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Streak Breaker/Label
+    screen=(938,92)-(1014,134) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="霉运终结"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Handful/Label
+    screen=(938,478)-(1014,519) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="一把"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Spoon/Label
+    screen=(700,381)-(775,422) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="勺子"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck V/Label
+    screen=(1296,187)-(1371,228) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="幸运 V"
+    char0='3' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x58 metrics=39.84375x57.125 glyphScale=1 elemScale=1 bl=(-8.79, -4.13, 0.00) tr=(-3.45, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Heap/PriceBadge/Price
+    screen=(1441,450)-(1487,472) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="3.7M"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=12 ci.scale=0.15 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-44.20, -13.74, 0.00) tr=(-37.63, -4.97, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/UpgradeBoardProgress/Count
+    screen=(1211,993)-(1361,1020) rect=(100.00, 18.00) lossy=0.002 font=SpaceMono-Bold SDF size=12 auto=False [18..72] overflow=Overflow canvasScale=1 text="1 / 47"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Second Croupier/Label
+    screen=(938,870)-(1014,911) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="荷官 II"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(-2.60, -3.99, 0.00) tr=(2.80, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fourth Machine/PriceBadge/Price
+    screen=(964,739)-(1010,761) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="20K"
+    char0='4' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=44x56 metrics=43.67188x56 glyphScale=1 elemScale=1 bl=(-2.81, -3.99, 0.00) tr=(3.02, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Metal Card/PriceBadge/Price
+    screen=(964,353)-(1010,375) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="45K"
+    char0='加' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=18 ci.scale=0.2813 glyphRect=60x59 metrics=59.1875x58.29688 glyphScale=1 elemScale=1 bl=(-35.85, 15.46, 0.00) tr=(-18.51, 32.56, 0.00) atlas=1024x1024
+Bootstraper/LoadingCurtain/Canvas/Text
+    screen=(0,113)-(1920,188) rect=(1280.00, 50.00) lossy=1.5 font=Literata-Regular SDF size=18 auto=False [18..72] overflow=Overflow canvasScale=1.5 text="加载中..."
+    char0='7' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x56 metrics=39.35938x56 glyphScale=1 elemScale=1 bl=(3.59, -3.99, 0.00) tr=(8.87, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Long Stride/PriceBadge/Price
+    screen=(964,256)-(1010,278) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="7K"
+    char0='9' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=39.84375x58.25 glyphScale=1 elemScale=1 bl=(-8.80, -4.13, 0.00) tr=(-3.46, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/An Armful/PriceBadge/Price
+    screen=(1322,450)-(1368,472) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="930K"
+    char0='8' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=40.79688x58.25 glyphScale=1 elemScale=1 bl=(-8.86, -4.13, 0.00) tr=(-3.40, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Fifth Croupier/PriceBadge/Price
+    screen=(1322,842)-(1368,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="860K"
+    char0='统' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=32 ci.scale=0.5 glyphRect=66x61 metrics=65.28125x60.17188 glyphScale=1 elemScale=1 bl=(-69.83, -17.35, 0.00) tr=(-35.94, 13.99, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/StatsTab/Label
+    screen=(730,959)-(940,1028) rect=(140.00, 46.00) lossy=0.002 font=Cinzel-Bold SDF size=32 auto=True [16..32] overflow=Overflow canvasScale=1 text="统计"
+    char0='5' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=43x58 metrics=42.25x57.125 glyphScale=1 elemScale=1 bl=(-2.65, -4.13, 0.00) tr=(3.00, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quick Hands/PriceBadge/Price
+    screen=(726,842)-(771,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="51K"
+    char0='工' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=61x52 metrics=60.09375x50.6875 glyphScale=1 elemScale=1 bl=(0.17, -6.44, 0.00) tr=(13.87, 5.19, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/ToolsCaption
+    screen=(425,394)-(719,418) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="工具"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-2.65, -3.99, 0.00) tr=(2.87, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Key/PriceBadge/Price
+    screen=(606,353)-(652,375) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="100"
+    char0='一' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=118 ci.scale=1.8438 glyphRect=61x11 metrics=60.03125x9.484375 glyphScale=1 elemScale=1 bl=(-512.21, -16.32, 0.00) tr=(-378.94, 23.75, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Title
+    screen=(2,3)-(-2,4) rect=(3200.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=118 auto=False [18..72] overflow=Overflow canvasScale=1 text="一张彩票能赢多少"
+    char0='步' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=61x61 metrics=59.90625x60.15625 glyphScale=1 elemScale=1 bl=(0.22, -7.60, 0.00) tr=(13.87, 6.10, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/TheWalkCaption
+    screen=(425,297)-(719,321) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="步伐"
+    char0='史' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=61x60 metrics=59.89063x59.59375 glyphScale=1 elemScale=1 bl=(-112.17, -139.20, 0.00) tr=(5.05, -22.45, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Epic/Name
+    screen=(0,3)-(-1,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="史诗"
+    char0='稀' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=62x61 metrics=61.10938x60.23438 glyphScale=1 elemScale=1 bl=(-114.36, -139.20, 0.00) tr=(4.85, -21.41, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Rare/Name
+    screen=(1,3)-(0,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="稀有"
+    char0='7' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x56 metrics=39.35938x56 glyphScale=1 elemScale=1 bl=(-8.77, -3.99, 0.00) tr=(-3.49, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Longer Queues/PriceBadge/Price
+    screen=(964,644)-(1010,667) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="7.3K"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-8.83, -3.99, 0.00) tr=(-3.31, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck V/PriceBadge/Price
+    screen=(1322,158)-(1368,181) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="1.5M"
+    char0='8' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x60 metrics=40.79688x58.25 glyphScale=1 elemScale=1 bl=(-2.68, -4.13, 0.00) tr=(2.78, 3.54, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck I/PriceBadge/Price
+    screen=(606,158)-(652,181) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="850"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Whole Stack/Label
+    screen=(819,575)-(894,617) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="一整摞"
+    char0='7' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x56 metrics=39.35938x56 glyphScale=1 elemScale=1 bl=(-8.77, -3.99, 0.00) tr=(-3.49, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Handful/PriceBadge/Price
+    screen=(964,450)-(1010,472) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="7.9K"
+    char0='0' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=42x60 metrics=40.95313x58.25 glyphScale=1 elemScale=1 bl=(-16.57, -9.26, 0.00) tr=(-4.95, 5.92, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketStackCounter/Count
+    screen=(52,18)-(123,61) rect=(71.00, 43.00) lossy=0.001 font=Literata-Regular SDF size=20 auto=True [13..20] overflow=Overflow canvasScale=1 text="0/2"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck III/Label
+    screen=(938,187)-(1014,228) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="幸运 III"
+    char0='普' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=60x61 metrics=59.59375x60.09375 glyphScale=1 elemScale=1 bl=(-112.40, -139.07, 0.00) tr=(4.34, -21.52, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Common/Name
+    screen=(2,3)-(1,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="普通"
+    char0='1' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=42x56 metrics=41.28125x56 glyphScale=1 elemScale=1 bl=(-2.65, -3.99, 0.00) tr=(2.87, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Luck III/PriceBadge/Price
+    screen=(964,158)-(1010,181) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="10K"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Light Step/Label
+    screen=(700,284)-(775,325) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="步履轻盈"
+    char0='2' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=44x58 metrics=42.96875x57.125 glyphScale=1 elemScale=1 bl=(-266.15, -159.83, 0.00) tr=(-156.52, -23.66, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Legendary/Prize
+    screen=(-1,3)-(-2,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="2500<sprite=0>"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/A Satchel/Label
+    screen=(1177,575)-(1252,617) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="挎包"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Lady Luck/Label
+    screen=(1551,143)-(1639,189) rect=(59.50, 31.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.5 auto=True [7..10.5] overflow=Overflow canvasScale=1 text="幸运女神"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Golden Scraper/Label
+    screen=(1551,385)-(1639,430) rect=(59.50, 31.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.5 auto=True [7..10.5] overflow=Overflow canvasScale=1 text="黄金刮刀"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Golden Reels/Label
+    screen=(1551,723)-(1639,769) rect=(59.50, 31.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.5 auto=True [7..10.5] overflow=Overflow canvasScale=1 text="黄金转轮"
+    char0='5' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=43x58 metrics=42.25x57.125 glyphScale=1 elemScale=1 bl=(-2.65, -4.13, 0.00) tr=(3.00, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/The Jackpot/PriceBadge/Price
+    screen=(1083,64)-(1129,86) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="53K"
+    char0='抓' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=63x61 metrics=62.07813x60.29688 glyphScale=1 elemScale=1 bl=(-0.03, -7.62, 0.00) tr=(14.09, 6.12, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Lanes/HandfulsCaption
+    screen=(425,491)-(719,515) rect=(200.00, 16.00) lossy=0.002 font=Cinzel-Bold SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="抓取"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(0.00, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 2/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="II"
+    char0='她' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=12 ci.scale=0.1875 glyphRect=62x61 metrics=60.875x59.96875 glyphScale=1 elemScale=1 bl=(-24.28, -15.44, 0.00) tr=(-12.40, -3.73, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/HerCoin/Label
+    screen=(217,288)-(423,315) rect=(140.00, 18.00) lossy=0.002 font=SpaceMono-Bold SDF size=12 auto=False [18..72] overflow=Overflow canvasScale=1 text="她的硬币"
+    char0='2' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=11.45 ci.scale=0.1431 glyphRect=42x58 metrics=40.32813x57.125 glyphScale=1 elemScale=1 bl=(5.48, -4.52, 0.00) tr=(11.61, 4.01, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Golden Reels/PriceBadge/Price
+    screen=(1580,684)-(1636,709) rect=(38.00, 17.00) lossy=0.002 font=SpaceMono-Bold SDF size=11.5 auto=True [8..12.5] overflow=Overflow canvasScale=1 text="2M"
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Quicker Scans/Label
+    screen=(819,673)-(894,714) rect=(51.00, 28.00) lossy=0.002 font=SpaceMono-Bold SDF size=9 auto=True [6..9] overflow=Overflow canvasScale=1 text="高速扫描"
+    char0='3' asset=SpaceMono-Bold SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10.1 ci.scale=0.1263 glyphRect=41x58 metrics=39.84375x57.125 glyphScale=1 elemScale=1 bl=(-8.79, -4.13, 0.00) tr=(-3.45, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/UpgradeBoard(Clone)/Panel/Nodes/Triple Power/PriceBadge/Price
+    screen=(1083,842)-(1129,864) rect=(31.00, 15.00) lossy=0.002 font=SpaceMono-Bold SDF size=10.1 auto=True [8..11] overflow=Overflow canvasScale=1 text="320K"

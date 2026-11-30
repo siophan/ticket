@@ -1,0 +1,81 @@
+[   0.0s Warning] Steam is off: Steamworks.NET stub (recovery build): no Steam client
+[   0.0s Warning] The GPU Resident Drawer requires the "BatchRendererGroup Variants" setting to be "Keep All". The current setting will cause errors when building a player because all DOTS instancing shaders will be stripped. To fix, modify Graphics settings and set "BatchRendererGroup Variants" to "Keep All".
+[pace] 0s frame=1 time=0.0 state=InitializationState
+[smoke] 0.0s PauseOnFocusLoss disabled (window focused=True)
+[scene] 0.5s loaded Main mode=Single roots=1
+[shiny] 4.0s 8 UIShiny, 2 UIShineSweep (sweeping: 1)
+[shiny]   UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Buttons/WishlistButton/Background/BevelHighlight active=True graphic=Image material=UI-Effect-Shiny render=UI-Effect-Shiny shader=UI/Hidden/UI-Effect-Shiny _ParamTex=2x128 row=126 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/PausePopup(Clone)/DemoNote/Buttons/WishlistButton/Background/Frame active=False graphic=Image material=Default UI Material render=Default UI Material shader=UI/Default _ParamTex=none row=0 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Buttons/WishlistButton/Background/Frame active=True graphic=Image material=UI-Effect-Shiny render=UI-Effect-Shiny shader=UI/Hidden/UI-Effect-Shiny _ParamTex=2x128 row=128 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/PausePopup(Clone)/DemoNote/Buttons/WishlistButton/Background active=False graphic=Image material=Default UI Material render=Default UI Material shader=UI/Default _ParamTex=none row=0 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Buttons/WishlistButton/Background/CornerDetails active=True graphic=Image material=UI-Effect-Shiny render=UI-Effect-Shiny shader=UI/Hidden/UI-Effect-Shiny _ParamTex=2x128 row=127 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/PausePopup(Clone)/DemoNote/Buttons/WishlistButton/Background/BevelHighlight active=False graphic=Image material=Default UI Material render=Default UI Material shader=UI/Default _ParamTex=none row=0 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Buttons/WishlistButton/Background active=True graphic=Image material=UI-Effect-Shiny render=UI-Effect-Shiny shader=UI/Hidden/UI-Effect-Shiny _ParamTex=2x128 row=125 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny]   UI(Clone)/Canvas/Content/PausePopup(Clone)/DemoNote/Buttons/WishlistButton/Background/CornerDetails active=False graphic=Image material=Default UI Material render=Default UI Material shader=UI/Default _ParamTex=none row=0 width=0.22 soft=0.90 bright=0.85 gloss=1.00 rot=120
+[shiny] 4.00s factors: 0.00 0.00 0.00 0.00
+[shiny] 4.25s factors: 0.00 0.00 0.00 0.00
+[shiny] 4.50s factors: 0.00 0.00 0.00 0.00
+[shiny] 4.75s factors: 0.00 0.00 0.00 0.00
+[shiny] 5.00s factors: 0.00 0.00 0.00 0.00
+[shiny] rest shot at 5.00s
+[shiny] 5.25s factors: 0.04 0.04 0.04 0.04
+[shiny] 5.51s factors: 0.21 0.21 0.21 0.21
+[shiny] 5.76s factors: 0.47 0.47 0.47 0.47
+[shiny] mid shot at 5.76s (factor 0.47)
+[shiny] 6.01s factors: 0.74 0.74 0.74 0.74
+[shiny] 6.26s factors: 0.94 0.94 0.94 0.94
+[shiny] 6.51s factors: 0.00 0.00 0.00 0.00
+[shiny] 6.76s factors: 0.00 0.00 0.00 0.00
+[shiny] 7.01s factors: 0.00 0.00 0.00 0.00
+[shiny] 7.26s factors: 0.00 0.00 0.00 0.00
+[shiny] 7.51s factors: 0.00 0.00 0.00 0.00
+[shiny] 7.76s factors: 0.00 0.00 0.00 0.00
+[shiny] 8.03s factors: 0.00 0.00 0.00 0.00
+[shiny] 8.28s factors: 0.04 0.04 0.04 0.04
+[shiny] 8.53s factors: 0.23 0.23 0.23 0.23
+[shiny] 8.78s factors: 0.49 0.49 0.49 0.49
+[shiny] 9.03s factors: 0.76 0.76 0.76 0.76
+[shiny] 9.28s factors: 0.95 0.95 0.95 0.95
+[click] ContinueButton: sent (EventSystem present)
+[pace] 10s frame=1090 time=9.7 state=MainMenuState
+[scene] 13.1s loaded Casino mode=Additive roots=11
+[bot] restored state: balance [Bills:120, Gems:0, Experience:0], upgrade levels [{"<Id>k__BackingField":2,"<Level>k__BackingField":1}], paid tickets 5, tutorials [TakeTicket,SendTicket,UpgradeBoard]
+[bot] vault: open=False fragments [Goat:01@101 handedOut=False found=False, BlackCat:71@0 handedOut=False found=False, Fox:34@0 handedOut=False found=False, Wolf:54@0 handedOut=False found=False]; forced tiers []
+[bot] pile tickets: 46411 total, 45883 active, 0 enabled; piles 5
+[bot] 14.5: ToPile -> ToPile (next click None)
+[bot] start: player at (-0.94, 0.08, -2.26), 1 scanners, balance [Bills:120, Gems:0, Experience:0]
+[bot] 14.6 ToPile: click=None aimed=- ray=PileTicketGreen@12.37m layer=Default pos=(-0.94, 0.08, -2.26) target=- held=- pocketPrize=False balance=[Bills:120, Gems:0, Experience:0]
+[bot] 14.6: ToPile -> OpenBoard (next click None)
+[pace] 20s frame=1219 time=15.8 state=LevelLoopState
+[bot] upgrade board open, guide shown=False, purchasable=0
+[bot] 15.9: OpenBoard -> Buy (next click None)
+[bot] 47 upgrade nodes, purchasable: 
+[bot] 16.1: Buy -> CloseBoard (next click None)
+[bot] upgrade board closed
+[bot] 16.3: CloseBoard -> ToPile (next click None)
+[bot]   walking in ToPile: at (-0.94, 0.08, -2.26), target PileTicketGreen (0.15, 0.07, 8.54)
+[bot] 16.7 ToPile: click=None aimed=- ray=PileTicketBlue@11.67m layer=Default pos=(-0.90, 0.08, -1.32) target=PileTicketGreen 9.9m held=- pocketPrize=False balance=[Bills:120, Gems:0, Experience:0]
+[bot] 18.7 ToPile: click=None aimed=- ray=PileTicketGreen@3.70m layer=Default pos=(-0.16, 0.08, 5.71) target=PileTicketGreen 2.9m held=- pocketPrize=False balance=[Bills:120, Gems:0, Experience:0]
+[bot] 19.2: ToPile -> AwaitHeld (next click PickUp)
+[bot] 19.6: AwaitHeld -> Scratch (next click Scratch)
+[bot]   scratch: look=(0.00, 0.00) primary=True scheme=KeyboardMouse playerInput=True mode=0 tool=Key(Clone) contact=True rate=0.2019 cursor=(0.17, 0.18) swiping=False progress=0.2139708 removed=46888.7042587652 mask=512x428 foilScale=(0.2220, 0.1857, 0.5000) texPerM=2306.041 brushR=0.012 strength=1 mouse=(0.00, 0.00)/True
+[bot] 20.7 Scratch: click=Scratch aimed=- ray=PileTicketGreen@2.03m layer=Default pos=(0.01, 0.08, 7.25) target=- held=TicketGreen(Clone) pocketPrize=False balance=[Bills:120, Gems:0, Experience:0]
+[bot]   scratch: look=(0.00, 0.00) primary=True scheme=KeyboardMouse playerInput=True mode=0 tool=Key(Clone) contact=True rate=0.1822 cursor=(0.19, 0.54) swiping=False progress=0.5422397 removed=118824.241104043 mask=512x428 foilScale=(0.2220, 0.1857, 0.5000) texPerM=2306.041 brushR=0.012 strength=1 mouse=(0.00, 0.00)/True
+[bot] 22.7 Scratch: click=Scratch aimed=- ray=PileTicketGreen@2.03m layer=Default pos=(0.01, 0.08, 7.25) target=- held=TicketGreen(Clone) pocketPrize=False balance=[Bills:120, Gems:0, Experience:0]
+[bot] ticket revealed: tier=Common code=False
+[bot] revealed after 4.9s
+[bot] 24.5: Scratch -> Stash (next click Stash)
+[bot] 24.7 Stash: click=Stash aimed=- ray=PileTicketGreen@2.03m layer=Default pos=(0.01, 0.08, 7.25) target=- held=TicketGreen(Clone) pocketPrize=False balance=[Bills:120, Gems:0, Experience:0]
+[bot] 25.1: Stash -> ToPile (next click None)
+[bot] 25.6: ToPile -> AwaitHeld (next click PickUp)
+[pace] 30s frame=1523 time=25.8 state=LevelLoopState
+[bot] stop in AwaitHeld: taken 1, sent 0, paid out 0, notes 0, balance [Bills:120, Gems:0, Experience:0]
+[bot] vault at stop: open=False fragments [Goat:01@101 handedOut=False found=False, BlackCat:71@0 handedOut=False found=False, Fox:34@0 handedOut=False found=False, Wolf:54@0 handedOut=False found=False]
+[bot] game saved at 26.1: balance [Bills:120, Gems:0, Experience:0]
+[save] ComputerSettings.es3 written 17:32:24 (123 bytes)
+
+[save] DemoSaveFile.es3 written 17:32:24 (136771 bytes)
+    <Currencies>k__BackingField": { "<CurrenciesList>k__BackingField": [ { "<Id>k__BackingField": 0, "<Amount>k__BackingField": 120 }, { "<Id>k_
+    <Upgrades>k__BackingField": { "<Levels>k__BackingField": [ { "<Id>k__BackingField": 2, "<Level>k__BackingField": 1 } ] }, "<TicketRooms>k__BackingFi
+    <PaidTicketCount>k__BackingField": 5, "<Piles>k__BackingField": [ { "<PileId>k__BackingField": 11, "<PourFingerprint>k__BackingField": -2131514344, 
+    <CompletedTutorials>k__BackingField": [ 2, 3, 1 ] }, "<Upgrades>k__BackingField": { "<Levels>k__BackingField": [ { "<Id>k__BackingField"

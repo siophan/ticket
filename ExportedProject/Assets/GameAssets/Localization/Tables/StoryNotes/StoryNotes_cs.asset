@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_cs
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: cs
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "Dnes jsem zase vyhrál. Dvacet na prvním losu, padesát na třetím a pán u pokladny se zasmál a řekl, že mám dar.\nCestou domů jsem jí koupil to červené kolo. Zaplatil jsem hotově.\nMyslím, že se nám štěstí konečně obrátilo. Zítra"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "TATÍNKU TOHLE JE MOJE ŠŤASTNÁ MINCE.\nJE NA NÍ KORUNA PROTOŽE TY JSI KRÁL ŠTĚSTÍ.\nNOS JI V KAPSE A POKAŽDÝ VYHRAJEŠ.\nMUSÍŠ MI JI VRÁTIT AŽ BUDEŠ BOHATEJ.\nPUSU OD MĚ"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "Velevážený hoste,\nsrdečně blahopřejeme! Naši pokladní nám prozradili, že máte dar, a Lucky Ticket dar vždy odmění.\nPřijměte prosím Zlaté členství a deset losů zdarma, které můžete setřít v našem kasinu v kteroukoli hodinu. Naše dveře jsou Vám vždy otevřeny a první sklenka jde na účet podniku.\nNáš trezor je na každém losu. Stírejte dál a jednoho dne se Vám otevře.\nS nejvřelejšími pozdravy\nMajitelé"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  ŠTĚSTÍ NIKDY NESPÍ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "Čím výš na hromadě,\ntím lepší šance."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

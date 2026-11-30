@@ -1,0 +1,1378 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Recovered Content
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Recovered Content
+  m_GUID: e7a4cd57e3f034852941f3ee4a677fbf
+  m_SerializeEntries:
+  - m_GUID: 01011f3480f7d43aa947906c35867e26
+    m_Address: Configs/GameConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 01b283d26f35942aa8c0cee00d224fdf
+    m_Address: Upgrades_ru
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ru
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04f1959b23a4d41f8b2bb7c5e6ed05b0
+    m_Address: Configs/PaperDrapeConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 060113743662f4220a1df390838ae0e1
+    m_Address: Assets/GameAssets/Ticket/Sounds/reveal-legendary.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 085cdd99641774b269f37703ece3e59f
+    m_Address: Assets/GameAssets/Fonts/RobotoCondensed/RobotoCondensed-Black SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 089946f260a024c1593f7894cd9c3435
+    m_Address: Assets/GameAssets/Ticket/RevealBurst/TicketLegendaryRevealBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08c3934522e39442eaf6f16c5b39bbd5
+    m_Address: Configs/SettingsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0af5dfcad45c54cb5b04f75512d0df9a
+    m_Address: Configs/WallsAreATicketConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c0a081494a87fe448319bcba545f208
+    m_Address: Assets/Plugins/Universal Sound FX/MUSIC_EFFECTS/Solo_Piano/MUSIC_EFFECT_Solo_Piano_Positive_10_stereo.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c32c06b13f2b4b4086bb0cc3b409749
+    m_Address: Czech
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c49c5dd4dc414cbcbff3629024c0f96
+    m_Address: Assets/GameAssets/TicketScanners/PaidOutEffects/TicketLegendaryPayoutFirework.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fce1753b92434f4a95b749639b73fd5
+    m_Address: Ukrainian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11b00324187e8f24d8ca8c02e75fa99f
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Mechanical/UI_Mechanical_03_Dry_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12c5d038d272b43f991d00e59e558f53
+    m_Address: Assets/GameAssets/Levels/Casino/VaultDoor/VaultDoorCreak.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 131a862a9ae84834eb41f349a767ec07
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR4_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 133682afc9e4e4a4e9c48c2bb9be640e
+    m_Address: Configs/LadyLuckConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 146ffa2b6200740ebad2c80a4a9d004e
+    m_Address: Assets/GameAssets/Localization/Tables/Upgrades/Upgrades Shared Data.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14ae706fef2303e4cb71112dbd5d250b
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_06.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 154a25a26d9ac41cf83fb33ffa101232
+    m_Address: Assets/GameAssets/Tools/Coin/Coin.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16fdd266bb57a4d289b1deb7bc66363e
+    m_Address: Configs/TicketScannerConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18b3a67bdc0364129a1c83b91f38da00
+    m_Address: Configs/OwnersConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18e194d9dd7dc4881960a4a2b9f508ef
+    m_Address: TicketTierLettering/Common
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 197464172e4194008a938ef3706d8f6c
+    m_Address: UI_uk
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-uk
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 199a5ee1b043f4008b78ff812affe324
+    m_Address: Upgrades_pt-BR
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-pt-BR
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a566d4692d1f4be1831ab70c0460a05
+    m_Address: Configs/SteamConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c7f8c59c60b0e74d9cfdea1a5a2f94d
+    m_Address: Assets/Plugins/Universal Sound FX/MONEY_CASH_CURRENCY/CASH_REGISTER_Cha-ching_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d4d65fcd022445ebaf8020c198256d3
+    m_Address: Chinese (Traditional)
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e814c1552c9a48e1832376f70a6cf13
+    m_Address: TicketTierLettering/Epic
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20e6c11914e3340fdb3fcd0f02458f1d
+    m_Address: German
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 216d0c92dac0e40779a4edbf0927078e
+    m_Address: StoryNotes_zh-Hant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2232eb79ccbf147dd912c9d45c8d32b7
+    m_Address: StoryNotes_zh-Hans
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hans
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2269cd234a62f47ee9634ed4ca2ecbc3
+    m_Address: CrashReportPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 226c44fa789ce4e6f98c35b38210b13b
+    m_Address: Configs/UpgradesConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23cfe00fcfb2a47488ce4d0315d6e9e1
+    m_Address: TicketTierLettering/Rare
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2916658ba06a049059d4bd2363da62ed
+    m_Address: Configs/LevelsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a5b336430f9c67429e90ae1db361bb9
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_03_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b19c1ee88d5e4f05b1a0af888397992
+    m_Address: UI_pt-BR
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-pt-BR
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ba455c80d9454e4f90e796801a540f3
+    m_Address: Configs/BrightnessConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bd8feacd48ef4f24907a1ef30284a9c
+    m_Address: Assets/GameAssets/Configs/HeightLuckConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c43a7bd57ae04777931961d94c8d170
+    m_Address: Assets/GameAssets/Ticket/Sounds/paper-collect-8.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2cae5b2f63b1c4313a11a7eb2211ecb1
+    m_Address: ConfirmPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f91d55a6f5a62a428ac392346db78ad
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_03_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fcad070d9da84e37b3c55de690f6c3a
+    m_Address: Upgrades_uk
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-uk
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 304f2bf2228cba94e91cd22803e54bcf
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_01.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 308379957d6fd408e9cea69a64c324ef
+    m_Address: Polish
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 327e1d366b79f493eb34a1956e8e4b10
+    m_Address: Assets/GameAssets/Audio/Music/Shadows_on_the_Bar_Top.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 348980b49fcc34140b5a164cec2537ef
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Subtle_Alternative_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35da94b9d3f3d46b2a2345205bb6bf7b
+    m_Address: StoryNotes_ja
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ja
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 366ad8f76baf5412b8c9c572d1488652
+    m_Address: SoundEffect
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37670b47de54745a495ebccad0c7bd75
+    m_Address: UI
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39579f13de2004cae9fd2e88018120d7
+    m_Address: Assets/GameAssets/Ticket/Sounds/paper-collect-7.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a32db1e2dc6a4f5494f446529a4aea2
+    m_Address: Upgrades_it
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3eaa5a48cda3607489eb1a9d49bfac88
+    m_Address: Assets/Plugins/Universal Sound FX/MACHINES/Household_Appliances/APPLIANCE_Fridge_Hum_02_Exterior_Right_loop_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40e9806e1d030433c96c98594acb6261
+    m_Address: Assets/GameAssets/Ticket/Sounds/paper-collect-3.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40fb823a63456484b8f49c62e1c7a477
+    m_Address: StoryNotes_de
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-de
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4347e1e2473fe4af5bd404d93b57ac6b
+    m_Address: UI_it
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 444ad4f95bcdf49e1b617b9432da0660
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR3_mono_+9.5dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 459c7cb852ae9420b94d0df9a96c9076
+    m_Address: Korean
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 463d825e49e5ad4468176821cd8ffc12
+    m_Address: Assets/Plugins/Universal Sound FX/LOCKS_KEYS/LOCK_Metal_Sliding_03_Dark_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4686cb7e0cf224e8083f08533dd15e52
+    m_Address: Assets/GameAssets/Configs/CameraShakesConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 469f2997e70e74a79b516610dfc74c3c
+    m_Address: UI_pl
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-pl
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48017577f312c4da381662d785515251
+    m_Address: Assets/GameAssets/Fonts/SpaceMono/SpaceMono-Regular SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48cfaa85615464530af60f93addfca89
+    m_Address: Configs/SoundsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 498955e166d27e94ca3e040fb6093292
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Knock_Subtle_Dark_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49b451be01c454fd686a3caabe9360f1
+    m_Address: Assets/GameAssets/Tools/Spoon/Spoon.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c1a1f47545ab1445aecb3cb26b3a1f9
+    m_Address: PEN_Ball_Point_Pen_Scribble_01_mono
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52dd2fc40b974466f9cd0dc240533df3
+    m_Address: PausePopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53bd205ffe7fb47c5bd04b065d82f9a7
+    m_Address: Configs/VaultCodeConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54ccf978c7886364c980d9f84ff32bd3
+    m_Address: Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadGranted.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54d4f0a011b533a46801f1a1e654d6c6
+    m_Address: CARDS_Deal_01_RR5_mono
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55a1e99b9d5f44a9798a644b83af6a45
+    m_Address: UI_tr
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-tr
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 578e11d77855d4549a234a00124a67bc
+    m_Address: Configs/TicketPileCoreConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58117993c5f4347798fd4321f16d9263
+    m_Address: Assets/GameAssets/Audio/Music/Behind_Closed_Doors_loop.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a1d715d84ecb4d21a8a35c0764f2dcc
+    m_Address: Upgrades_cs
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-cs
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5aeda7015e01c4df6b12a81686cf751b
+    m_Address: Assets/GameAssets/Upgrades/UI/Common/UpgradeBoard.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c79c883dcb244bc0b6e783804c4afa3
+    m_Address: Chinese (Simplified)
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e7455d7802f148b29e5314cb7e674ee
+    m_Address: Configs/FlyingItemsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f069e57b71314c098b35d2cd6c72ac9
+    m_Address: Assets/GameAssets/Ticket/Sounds/reveal-epic.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6193f8419fdcf4e3182ade126ec52394
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR4_mono_+7.7dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61a2e2d4ead5d419eb70ebb166e2d500
+    m_Address: StoryNotes_fr
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-fr
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61fc57712c3c14f2fb6b67df4734f907
+    m_Address: Assets/GameAssets/Fonts/Literata/Literata-Italic SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63ee8c4823c6241cb9300bed7bd9d38f
+    m_Address: StoryNotes_pl
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-pl
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65003ce41ac8b43d78cb14cd009141d2
+    m_Address: Assets/GameAssets/Tools/Key/Key.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66104518864c5184d928fca8f73e06de
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_02_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 683044df5c0e443eebb7c610562ddc34
+    m_Address: Assets/GameAssets/Ticket/Sounds/paper-collect-2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 687524a7d67c04bd6813faf698f3473b
+    m_Address: Configs/CroupierConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a7cb0982c6c74aa6a094d49a28c50ba
+    m_Address: Assets/GameAssets/Levels/Casino/Casino.unity
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ab781d9a4842402db3de922eefdcaf7
+    m_Address: StoryNotes_en
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-en
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ae070e90ca6242279136c59510c9f51
+    m_Address: Configs/LocalizationConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b851037b4cd44dcd8bcbcc191fbf74c
+    m_Address: StoryNotes_es-ES
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-es-ES
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6badc82930e38c34891f46e1f01f63d3
+    m_Address: Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadDeniedd.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d333df87a88e4911978238936f6f8a9
+    m_Address: Upgrades_es-ES
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-es-ES
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d6894f4a44ebb24191feb36a992361e
+    m_Address: Assets/Plugins/Universal Sound FX/MONEY_CASH_CURRENCY/CASH_REGISTER_Cha-ching_03_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6dd7bf8bdf50e485184bc0bc23de7a7d
+    m_Address: Assets/GameAssets/Audio/Music/Paper_Napkin_Notes.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f803b501ab3b4b739cf4466bd40959b
+    m_Address: Assets/GameAssets/TicketScanners/Common/payout-medium.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72b8d33def8cd4f64811fdde51c75357
+    m_Address: Configs/TheMasksConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7371fbb91c0fb467faec5c712a1366f1
+    m_Address: Assets/GameAssets/TicketScanners/ScanBurst/TicketEpicScanBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78ff8055987904ed89a0ef2b3032cd69
+    m_Address: UI_ja
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ja
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 79de256383fc3d54499e16a90fedd7e7
+    m_Address: Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_02_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b2ff06c6375cc44597ebc2d9745939d
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_Animate_Noise_Glide_Disappear_stereo.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ca5a9710db4327439c9f8cb8204615e
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_05.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e5ec81a83a03432f96a6a1a6c74b105
+    m_Address: UI_de
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-de
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ec6ad8396f62e84c904a5300417d090
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_01_RR1_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f78cfafc24ac403b98500c99e8e2ad0
+    m_Address: UI_ru
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ru
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 810d121abe32ab54fb695e8576f92fe1
+    m_Address: Assets/Plugins/Universal Sound FX/ROBOTICS/Servos/ROBOTIC_Servo_Small_Movement_Short_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 812caa58482d33c479d26da5e903c569
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR6_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 834cd2f8ed27a4143b9b12ab4c89bea7
+    m_Address: Configs/BeginnersLuckConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8673b1a9404984d21b8c3ec370adbefd
+    m_Address: Assets/GameAssets/Levels/Casino/VaultLock/VaultLockBolt.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86d8a940229664c83b2aa8aa1873d9a1
+    m_Address: Upgrades_zh-Hans
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hans
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86faa99aee9aa4d33974034601af784f
+    m_Address: Configs/CurrenciesConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87ca62a73ff4c49578f2c11df37b1265
+    m_Address: Russian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8897b8abd15704a6393b59e97a9e0376
+    m_Address: Configs/StoryNotesConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88dc6af960e5e4a40bc532cee76eb4a9
+    m_Address: Assets/GameAssets/TicketScanners/ScanBurst/TicketLegendaryScanBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89aba069c59b8604382e7e236b4bfbfe
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Notifications/UI_Notification_Soft_Chime_01_stereo.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89d62380470be9e47ba7cf3f97105142
+    m_Address: Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadClick.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d05cde7e1bbd4069a1d76ecbb2795d7
+    m_Address: Assets/GameAssets/Ticket/RevealBurst/TicketCommonRevealBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d4b3d72f4b5048b9a2735ae7655225d
+    m_Address: Assets/GameAssets/Ticket/Sounds/swoosh_1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d8f93c00ad0143d78f196534bd35ad5
+    m_Address: DemoQuitPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8dabf7eac3d6c4e4f80fe639a0ca3461
+    m_Address: Configs/AchievementsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e13636de69594dfe870ee15a4ce3809
+    m_Address: Assets/GameAssets/Audio/Music/Last_Call_at_Three.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ee9f9e479154ec4ab47774be25169c4
+    m_Address: UI_Click_Tap_42_mono
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9070fbd91ef3d2546a73d7ccb6f1de23
+    m_Address: Assets/Plugins/Universal Sound FX/MECHANICS/MECHANICS_Wind_Up_Subtle_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 917b1a7ab355242f5874fe965addef4e
+    m_Address: Configs/ThePressConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 927620a4666a64300947a2dc4cce87ce
+    m_Address: Assets/GameAssets/Ticket/RevealBurst/TicketRareRevealBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 928dcd3054d914464992bad64f599200
+    m_Address: Italian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 944c5c4573b8402469f8080b148387e6
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_02_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94692aeac6e294853a9b552193081c47
+    m_Address: Assets/GameAssets/Ticket/Sounds/paper-collect-9.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94f1b1a8debd8504e85074f73ebc00a7
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_Animate_Noise_Glide_Appear_stereo.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 958f33c1e39564d0f972b07906ac9f5d
+    m_Address: Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes Shared Data.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 981c98b2fc5bd421d9a69cbc552a25e2
+    m_Address: Assets/GameAssets/TicketScanners/ScanBurst/TicketCommonScanBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 985a75cf5605e4eda98653ea06b1913e
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR2_mono_+4.4dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a48d2752d05a49ef96d8f821b772663
+    m_Address: Assets/GameAssets/Audio/Music/The_Last_Seat_Empty.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b0955ea1ef0442ab8c3514aff607e17
+    m_Address: Japanese
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9caeb404e455f4ecbab5a1b4e8e9ae37
+    m_Address: Configs/ScratchToolsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9cc84b0670dd2488c9af9b3de9d386d7
+    m_Address: UI_zh-Hans
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hans
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9df5f9f557e80494da045f24b6d7cbc9
+    m_Address: Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f12bf23d908a4ef2a9e87ef3d878a62
+    m_Address: Upgrades_en
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-en
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9fdedcc15af0846bb8e477d340c7207d
+    m_Address: Assets/GameAssets/Ticket/Sounds/reveal-rare-2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a00d9ec832e564a4bb97678917b8f545
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Shake_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a02a84c794a7141ccabf561b78ed108e
+    m_Address: Upgrades_de
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-de
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1648ef61f6704bccadd9c1a1e392080
+    m_Address: Assets/GameAssets/Fonts/SpaceMono/SpaceMono-Bold SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a16b717379ba94c818dd68b89cdfdfae
+    m_Address: UI_cs
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-cs
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3e8cb7b5619042b6acc64fb070c13d2
+    m_Address: UI_ko
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ko
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4129201f0aa0fe4e8d5bd252f3e835a
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Short_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a43198c20b64f414f970045e35713100
+    m_Address: HUD
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a465f4e2a2f3a354f927f77994a68a08
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_03.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a51094d284b9e4cbda3846ceb85ac596
+    m_Address: UI_en
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-en
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5c64d995bc0a784791bed88cf4a350e
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR2_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a914779a26aa34be39276fb48d952c38
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_04_mono_+13dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a918245ded2534f97905a3779d85c85f
+    m_Address: Configs/StreakBreakerConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a95f8734600852e449e59969e8f91ab2
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PEN_Ball_Point_Pen_Circle_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab5f1f7df1da0472c95d2b0f180b462f
+    m_Address: Configs/CubequadAnalyticsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acd225ad1a5e24944b94a0597221d4fb
+    m_Address: UI_es-ES
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-es-ES
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af4e25ecd9ab34351b601f42b22f4852
+    m_Address: Portuguese (Brazil)
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afd6310ed457e431d9ef8da8bff32298
+    m_Address: Upgrades_zh-Hant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1158edff1a534ea68b9dbc74a7a3874
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_3_Clicks_01_Appear_mono_+14dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1bd64778b8687a4488dd610a883c48f
+    m_Address: Assets/Plugins/Universal Sound FX/PUZZLES/PUZZLE_Success_Harp_Three_Note_Bright_Wet_stereo.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1d62030b4e8244d88265da91230ea7a
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR1_mono_+9.4dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b20db8aea9d0d4fbaa4e0d602625f22d
+    m_Address: Configs/PlayerConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b36fd925d439d4097aa9fada7ded3cb5
+    m_Address: Upgrades_tr
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-tr
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4291e06bb4913f4abb64f4fc6add2df
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b49bdea6b937d46b7b92405619ea7afa
+    m_Address: SettingsPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4de23394eb1c44009cb18a80510aadd
+    m_Address: French
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b84c4d3e4dd171b4b8ec3f6917ca7cc5
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Notifications/UI_Notification_Taps_01_x1_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b89852b59cc7bf149a1d852d61ceebbc
+    m_Address: CARDS_Deal_01_RR2_mono
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9439561dd7cc43d69bea9fe46217da7
+    m_Address: CurrencyAttractableParticlesPlayer
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b995bc1775ea83b4b8f861763e9a1424
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_07.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9f54ac0150fa458c8c2032fed5817ec
+    m_Address: Upgrades_ja
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ja
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: baa168114eb8b064b9814ff2a062b462
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Fold_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb48960eeb8e240cc938188a1174193f
+    m_Address: UI_fr
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-fr
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbcd95258374a455e978979543c15756
+    m_Address: Assets/GameAssets/Audio/Music/Velvet_Table_loop.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bec4508f385294f0b801fbb42b035efa
+    m_Address: Spanish (Spain)
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf2f9372db49d483cb00310b0f270e98
+    m_Address: Assets/GameAssets/Ticket/Sounds/reveal-rare.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf608a69ee9f247c5b5800d5f7c3f033
+    m_Address: Assets/GameAssets/Audio/Common/SoundVoice.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c08a4df108fd9d446b021575084a42f6
+    m_Address: Assets/Plugins/Universal Sound FX/USER_INTERFACES/Errors/UI_Error_Tone_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1a9e7c06015b4035a8714c77bdf601b
+    m_Address: TicketTierLettering/Legendary
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c32092efaebbb408180dd06e56343bc8
+    m_Address: Configs/EndlessVaultsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c32def1d5b1324495871fee867b2bef0
+    m_Address: Configs/EffectsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c32dfe67c404349a7b92391033fbd72b
+    m_Address: Assets/GameAssets/TicketScanners/PaidOutEffects/TicketEpicPaidOut.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4701f19c60904a3789d104fd13accb8
+    m_Address: Vignette
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c562306cb9a6b4a07a9b4fac2c275480
+    m_Address: Upgrades_ko
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ko
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5a8e0cfddbbd4830a70c8c06b816bf1
+    m_Address: DebugMenu
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6c877695bd8f49159702c9e0594a3aa
+    m_Address: English
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c78e5f09ce95d4c7fb74a4f5a0594b41
+    m_Address: Assets/GameAssets/Levels/Casino/VaultDoor/VaultWheelSpin.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c78f5a174625142859ea028577b0372e
+    m_Address: StoryNotes_pt-BR
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-pt-BR
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c86476186f357d44eb470d68a2986520
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_02.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbf9f03cd52ad40ac9552c48aedc12dd
+    m_Address: Configs/EndingConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd2e45f507c594506a847d60d19e8d56
+    m_Address: Configs/InputSystemActions.inputactions
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d068399cd8c78449ead3234cf0398ff7
+    m_Address: StoryNotes_uk
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-uk
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d077e62bf0bb5ae429f57fd90c9c9c9b
+    m_Address: Assets/Plugins/Universal Sound FX/MUSIC_EFFECTS/Solo_Harp/MUSIC_EFFECT_Solo_Harp_Positive_04_stereo.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0c62a89766b04e529d0b83b61772245
+    m_Address: Assets/GameAssets/Localization/Tables/UI/UI Shared Data.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d11b17f30a58c42b988755640b5d9213
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR3_mono_+8.3dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d13275c454633b14d8b81edabc78cc2b
+    m_Address: Assets/Plugins/Universal Sound FX/WHOOSHES/Classic/WHOOSH_Fast_02_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d15f7338d693f0343843a6b9096d27f6
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_08.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d19b7b3d5cb624e65890cb3607014c39
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR5_mono_+7.2dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1dbbdc0c4f7c46259ddb5454ecf6400
+    m_Address: Configs/SymbolStreaksConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d39a72b5dbe1d425b8a0bcd62f85e0a1
+    m_Address: Configs/SaveConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5111dc07754dcb4c96b311cb3bbb0de
+    m_Address: Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_03_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d523b3adf7fb84e2aa347feb435e2e98
+    m_Address: Assets/GameAssets/Levels/Casino/Common/hall_ambience.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5fd9d5c1098b420b909fc8347fd05b2
+    m_Address: Configs/EndingsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6664180d4cdf4c07920c01399db7d2d
+    m_Address: Configs/TicketTiersConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6c637e871115ad41a7a845906a4e8e4
+    m_Address: Assets/Plugins/Universal Sound FX/BUTTONS/BUTTON_Click_Compressor_Small_02_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6eaada7fac214ce0b8c2709f41a5201
+    m_Address: StoryNotes_ko
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ko
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d704c9ca4ef2147afaeb428a3c362e18
+    m_Address: Configs/VaultKeypadConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9f9b27161e09463fb4f762fffc79cfa
+    m_Address: Assets/GameAssets/Audio/Music/Five_O_Clock_Sunlight.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da003e16c01b54410adb5cd04cbc6519
+    m_Address: StoryNotes_tr
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-tr
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: daab865043cb8456484424af0d82fc62
+    m_Address: Turkish
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db2281b9de1863f409d62f9edf69c6cf
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_02.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db424b5b74d8e4565bee2d2a270231a2
+    m_Address: UI_zh-Hant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db76a880d94104cd7ac371a56365e675
+    m_Address: Configs/UIConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc389dabc482e4bc3958945aa9d805ed
+    m_Address: Assets/GameAssets/Fonts/Cinzel/Cinzel-Bold SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: deee943e4741d46c3a6842467ba2f937
+    m_Address: Configs/BugReportsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df32d8258869833499ac9a09d324a310
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR1_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df5dc84a3cff83b448f9c8a34284c2d5
+    m_Address: MainMenu
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e07bdf9b0ea7e43ba9e1bbe13b8f74a6
+    m_Address: Assets/GameAssets/TicketScanners/Common/payout-small.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1115c3843bb34528a4011aed45356e2
+    m_Address: Configs/TutorialsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1cb219272d95374f9af021efd04fad6
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/SCANNER/SCANNER_Scan_Fast_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e23f51a6ec17b4857b2839291d15f65d
+    m_Address: StoryNotes_cs
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-cs
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e44927f46b8e0ff4c91bbd5fe1b2e244
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/SCANNER/SCANNER_Scan_Fast_02_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e635fe0badf5945108ffa0db48fca353
+    m_Address: Configs/ScratchConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e64ed53d240b941d8884490ddd1685a0
+    m_Address: Upgrades_fr
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-fr
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6a4fe9a608804a45a92d9e8ec7c8c7b
+    m_Address: Configs/InputGlyphsConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7debde92c03a47d0be9d21a81c7a353
+    m_Address: MainAudioSource
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec0980d4b71f84c0baf9ddf3514fb8c0
+    m_Address: Configs/LuckyGlintConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec9166ea50f2d4d3e964b4ba01bd6668
+    m_Address: StoryNotes_ru
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ru
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edcfa5ae52b084ea0b887724d662a2fe
+    m_Address: Assets/GameAssets/Ticket/RevealBurst/TicketEpicRevealBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee9464d2b5c85684a994973f06d05041
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR1_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: efea7eaba7d334977a58c64538cf2b00
+    m_Address: Assets/GameAssets/Fonts/Literata/Literata-Regular SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f03c9c3804cf01343babf7e08f12c929
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_01_RR2_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f16a058e297fd4495846def97f7f8be8
+    m_Address: Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR3_mono_+8.4dB.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1e2d3c4b5a6978869504132a1b2c3d4
+    m_Address: Configs/InputConfig.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f42760acdd77d6c459020ab0f9db4f30
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_01.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5bda509111f64928a0e0162a95c1a82
+    m_Address: Assets/GameAssets/TicketScanners/ScanBurst/TicketRareScanBurst.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f65b8caedf0c89b4c9f6ea1408f5e362
+    m_Address: Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_03.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f665941efa0d048ada5552ef96e4448f
+    m_Address: DemoEndPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6becd5170e5115478fee4571a5c5eb9
+    m_Address: Assets/Plugins/Universal Sound FX/WHOOSHES/Classic/WHOOSH_Fast_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6f4a54778a754de094fa874072e3a79
+    m_Address: StoryNotes_it
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-it
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f80afa990c97d40d98bb03392c474f3e
+    m_Address: Upgrades_pl
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-pl
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb028ad9ec982470dbda5ace499d48f7
+    m_Address: Assets/GameAssets/Ticket/Sounds/paper-collect-4.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe55abb63d850174c9d36a812fc12f1c
+    m_Address: Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_01_mono.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe6cd6d3193e24ab88bc0bdcfae56ea3
+    m_Address: Assets/GameAssets/Fonts/SpecialElite/SpecialElite-Regular SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 99503301ac0384c419aa6e7316a53338, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4359de027e49b43e88c8d1773f101973, type: 2}
+    - {fileID: 11400000, guid: e2a7237bf9b6b4ee5bfa15e92be316e2, type: 2}

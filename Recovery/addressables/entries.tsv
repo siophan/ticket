@@ -1,0 +1,241 @@
+Assets/GameAssets/Audio/Common/SoundVoice.prefab	Assets/GameAssets/Audio/Common/SoundVoice.prefab	
+Assets/GameAssets/Audio/Music/Behind_Closed_Doors_loop.ogg	Assets/GameAssets/Audio/Music/Behind_Closed_Doors_loop.wav	
+Assets/GameAssets/Audio/Music/Five_O_Clock_Sunlight.ogg	Assets/GameAssets/Audio/Music/Five_O_Clock_Sunlight.mp3	
+Assets/GameAssets/Audio/Music/Last_Call_at_Three.ogg	Assets/GameAssets/Audio/Music/Last_Call_at_Three.mp3	
+Assets/GameAssets/Audio/Music/Paper_Napkin_Notes.ogg	Assets/GameAssets/Audio/Music/Paper_Napkin_Notes.mp3	
+Assets/GameAssets/Audio/Music/Shadows_on_the_Bar_Top.ogg	Assets/GameAssets/Audio/Music/Shadows_on_the_Bar_Top.mp3	
+Assets/GameAssets/Audio/Music/The_Last_Seat_Empty.ogg	Assets/GameAssets/Audio/Music/The_Last_Seat_Empty.mp3	
+Assets/GameAssets/Audio/Music/Velvet_Table_loop.ogg	Assets/GameAssets/Audio/Music/Velvet_Table_loop.wav	
+Assets/GameAssets/Common/Prefabs/MainAudioSource.prefab	MainAudioSource	
+Assets/GameAssets/Common/Prefabs/SoundEffect.prefab	SoundEffect	
+Assets/GameAssets/Configs/AchievementsConfig.asset	Configs/AchievementsConfig.asset	configs
+Assets/GameAssets/Configs/BeginnersLuckConfig.asset	Configs/BeginnersLuckConfig.asset	configs
+Assets/GameAssets/Configs/BrightnessConfig.asset	Configs/BrightnessConfig.asset	configs
+Assets/GameAssets/Configs/BugReportsConfig.asset	Configs/BugReportsConfig.asset	configs
+Assets/GameAssets/Configs/CameraShakesConfig.asset	Assets/GameAssets/Configs/CameraShakesConfig.asset	configs
+Assets/GameAssets/Configs/CroupierConfig.asset	Configs/CroupierConfig.asset	configs
+Assets/GameAssets/Configs/CubequadAnalyticsConfig.asset	Configs/CubequadAnalyticsConfig.asset	configs
+Assets/GameAssets/Configs/CurrenciesConfig.asset	Configs/CurrenciesConfig.asset	configs
+Assets/GameAssets/Configs/EffectsConfig.asset	Configs/EffectsConfig.asset	configs
+Assets/GameAssets/Configs/EndingConfig.asset	Configs/EndingConfig.asset	configs
+Assets/GameAssets/Configs/EndingsConfig.asset	Configs/EndingsConfig.asset	configs
+Assets/GameAssets/Configs/EndlessVaultsConfig.asset	Configs/EndlessVaultsConfig.asset	configs
+Assets/GameAssets/Configs/FlyingItemsConfig.asset	Configs/FlyingItemsConfig.asset	configs
+Assets/GameAssets/Configs/GameConfig.asset	Configs/GameConfig.asset	configs
+Assets/GameAssets/Configs/HeightLuckConfig.asset	Assets/GameAssets/Configs/HeightLuckConfig.asset	configs
+Assets/GameAssets/Configs/InputConfig.asset	Configs/InputConfig.asset	configs
+Assets/GameAssets/Configs/InputGlyphsConfig.asset	Configs/InputGlyphsConfig.asset	configs
+Assets/GameAssets/Configs/InputSystemActions.asset	Configs/InputSystemActions.inputactions	configs
+Assets/GameAssets/Configs/LadyLuckConfig.asset	Configs/LadyLuckConfig.asset	configs
+Assets/GameAssets/Configs/LevelsConfig.asset	Configs/LevelsConfig.asset	configs
+Assets/GameAssets/Configs/LocalizationConfig.asset	Configs/LocalizationConfig.asset	configs
+Assets/GameAssets/Configs/LuckyGlintConfig.asset	Configs/LuckyGlintConfig.asset	configs
+Assets/GameAssets/Configs/OwnersConfig.asset	Configs/OwnersConfig.asset	configs
+Assets/GameAssets/Configs/PaperDrapeConfig.asset	Configs/PaperDrapeConfig.asset	configs
+Assets/GameAssets/Configs/PlayerConfig.asset	Configs/PlayerConfig.asset	configs
+Assets/GameAssets/Configs/SaveConfig.asset	Configs/SaveConfig.asset	configs
+Assets/GameAssets/Configs/ScratchConfig.asset	Configs/ScratchConfig.asset	configs
+Assets/GameAssets/Configs/ScratchToolsConfig.asset	Configs/ScratchToolsConfig.asset	configs
+Assets/GameAssets/Configs/SettingsConfig.asset	Configs/SettingsConfig.asset	configs
+Assets/GameAssets/Configs/SoundsConfig.asset	Configs/SoundsConfig.asset	configs
+Assets/GameAssets/Configs/SteamConfig.asset	Configs/SteamConfig.asset	configs
+Assets/GameAssets/Configs/StoryNotesConfig.asset	Configs/StoryNotesConfig.asset	configs
+Assets/GameAssets/Configs/StreakBreakerConfig.asset	Configs/StreakBreakerConfig.asset	configs
+Assets/GameAssets/Configs/SymbolStreaksConfig.asset	Configs/SymbolStreaksConfig.asset	configs
+Assets/GameAssets/Configs/TheMasksConfig.asset	Configs/TheMasksConfig.asset	configs
+Assets/GameAssets/Configs/ThePressConfig.asset	Configs/ThePressConfig.asset	configs
+Assets/GameAssets/Configs/TicketPileCoreConfig.asset	Configs/TicketPileCoreConfig.asset	configs
+Assets/GameAssets/Configs/TicketScannerConfig.asset	Configs/TicketScannerConfig.asset	configs
+Assets/GameAssets/Configs/TicketTiersConfig.asset	Configs/TicketTiersConfig.asset	configs
+Assets/GameAssets/Configs/TutorialsConfig.asset	Configs/TutorialsConfig.asset	configs
+Assets/GameAssets/Configs/UIConfig.asset	Configs/UIConfig.asset	configs
+Assets/GameAssets/Configs/UpgradesConfig.asset	Configs/UpgradesConfig.asset	configs
+Assets/GameAssets/Configs/VaultCodeConfig.asset	Configs/VaultCodeConfig.asset	configs
+Assets/GameAssets/Configs/VaultKeypadConfig.asset	Configs/VaultKeypadConfig.asset	configs
+Assets/GameAssets/Configs/WallsAreATicketConfig.asset	Configs/WallsAreATicketConfig.asset	configs
+Assets/GameAssets/Endings/DemoEnd/DemoEndPopup.prefab	DemoEndPopup	
+Assets/GameAssets/Fonts/Cinzel/Cinzel-Bold SDF.asset	Assets/GameAssets/Fonts/Cinzel/Cinzel-Bold SDF.asset	
+Assets/GameAssets/Fonts/Literata/Literata-Italic SDF.asset	Assets/GameAssets/Fonts/Literata/Literata-Italic SDF.asset	
+Assets/GameAssets/Fonts/Literata/Literata-Regular SDF.asset	Assets/GameAssets/Fonts/Literata/Literata-Regular SDF.asset	
+Assets/GameAssets/Fonts/RobotoCondensed/RobotoCondensed-Black SDF.asset	Assets/GameAssets/Fonts/RobotoCondensed/RobotoCondensed-Black SDF.asset	
+Assets/GameAssets/Fonts/SpaceMono/SpaceMono-Bold SDF.asset	Assets/GameAssets/Fonts/SpaceMono/SpaceMono-Bold SDF.asset	
+Assets/GameAssets/Fonts/SpaceMono/SpaceMono-Regular SDF.asset	Assets/GameAssets/Fonts/SpaceMono/SpaceMono-Regular SDF.asset	
+Assets/GameAssets/Fonts/SpecialElite/SpecialElite-Regular SDF.asset	Assets/GameAssets/Fonts/SpecialElite/SpecialElite-Regular SDF.asset	
+Assets/GameAssets/Levels/Casino/Casino.unity	Assets/GameAssets/Levels/Casino/Casino.unity	
+Assets/GameAssets/Levels/Casino/Common/hall_ambience.ogg	Assets/GameAssets/Levels/Casino/Common/hall_ambience.wav	
+Assets/GameAssets/Levels/Casino/VaultDoor/VaultDoorCreak.wav	Assets/GameAssets/Levels/Casino/VaultDoor/VaultDoorCreak.wav	
+Assets/GameAssets/Levels/Casino/VaultDoor/VaultWheelSpin.wav	Assets/GameAssets/Levels/Casino/VaultDoor/VaultWheelSpin.wav	
+Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadClick.ogg	Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadClick.wav	
+Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadDeniedd.ogg	Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadDeniedd.wav	
+Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadGranted.ogg	Assets/GameAssets/Levels/Casino/VaultKeypad/Common/sfx_keypadGranted.wav	
+Assets/GameAssets/Levels/Casino/VaultLock/VaultLockBolt.wav	Assets/GameAssets/Levels/Casino/VaultLock/VaultLockBolt.wav	
+Assets/GameAssets/Localization/Locales/Chinese (Simplified) (zh-Hans).asset	Chinese (Simplified)	Locale
+Assets/GameAssets/Localization/Locales/Chinese (Traditional) (zh-Hant).asset	Chinese (Traditional)	Locale
+Assets/GameAssets/Localization/Locales/Czech (cs).asset	Czech	Locale
+Assets/GameAssets/Localization/Locales/English (en).asset	English	Locale
+Assets/GameAssets/Localization/Locales/French (fr).asset	French	Locale
+Assets/GameAssets/Localization/Locales/German (de).asset	German	Locale
+Assets/GameAssets/Localization/Locales/Italian (it).asset	Italian	Locale
+Assets/GameAssets/Localization/Locales/Japanese (ja).asset	Japanese	Locale
+Assets/GameAssets/Localization/Locales/Korean (ko).asset	Korean	Locale
+Assets/GameAssets/Localization/Locales/Polish (pl).asset	Polish	Locale
+Assets/GameAssets/Localization/Locales/Portuguese (Brazil) (pt-BR).asset	Portuguese (Brazil)	Locale
+Assets/GameAssets/Localization/Locales/Russian (ru).asset	Russian	Locale
+Assets/GameAssets/Localization/Locales/Spanish (Spain) (es-ES).asset	Spanish (Spain)	Locale
+Assets/GameAssets/Localization/Locales/Turkish (tr).asset	Turkish	Locale
+Assets/GameAssets/Localization/Locales/Ukrainian (uk).asset	Ukrainian	Locale
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes Shared Data.asset	Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes Shared Data.asset	
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_cs.asset	StoryNotes_cs	Locale-cs;Preload
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_de.asset	StoryNotes_de	Preload;Locale-de
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_en.asset	StoryNotes_en	Preload;Locale-en
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_es-ES.asset	StoryNotes_es-ES	Preload;Locale-es-ES
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_fr.asset	StoryNotes_fr	Preload;Locale-fr
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_it.asset	StoryNotes_it	Preload;Locale-it
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_ja.asset	StoryNotes_ja	Preload;Locale-ja
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_ko.asset	StoryNotes_ko	Preload;Locale-ko
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_pl.asset	StoryNotes_pl	Preload;Locale-pl
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_pt-BR.asset	StoryNotes_pt-BR	Preload;Locale-pt-BR
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_ru.asset	StoryNotes_ru	Preload;Locale-ru
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_tr.asset	StoryNotes_tr	Preload;Locale-tr
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_uk.asset	StoryNotes_uk	Preload;Locale-uk
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_zh-Hans.asset	StoryNotes_zh-Hans	Preload;Locale-zh-Hans
+Assets/GameAssets/Localization/Tables/StoryNotes/StoryNotes_zh-Hant.asset	StoryNotes_zh-Hant	Preload;Locale-zh-Hant
+Assets/GameAssets/Localization/Tables/UI/UI Shared Data.asset	Assets/GameAssets/Localization/Tables/UI/UI Shared Data.asset	
+Assets/GameAssets/Localization/Tables/UI/UI_cs.asset	UI_cs	Locale-cs;Preload
+Assets/GameAssets/Localization/Tables/UI/UI_de.asset	UI_de	Preload;Locale-de
+Assets/GameAssets/Localization/Tables/UI/UI_en.asset	UI_en	Preload;Locale-en
+Assets/GameAssets/Localization/Tables/UI/UI_es-ES.asset	UI_es-ES	Preload;Locale-es-ES
+Assets/GameAssets/Localization/Tables/UI/UI_fr.asset	UI_fr	Preload;Locale-fr
+Assets/GameAssets/Localization/Tables/UI/UI_it.asset	UI_it	Preload;Locale-it
+Assets/GameAssets/Localization/Tables/UI/UI_ja.asset	UI_ja	Preload;Locale-ja
+Assets/GameAssets/Localization/Tables/UI/UI_ko.asset	UI_ko	Preload;Locale-ko
+Assets/GameAssets/Localization/Tables/UI/UI_pl.asset	UI_pl	Preload;Locale-pl
+Assets/GameAssets/Localization/Tables/UI/UI_pt-BR.asset	UI_pt-BR	Preload;Locale-pt-BR
+Assets/GameAssets/Localization/Tables/UI/UI_ru.asset	UI_ru	Preload;Locale-ru
+Assets/GameAssets/Localization/Tables/UI/UI_tr.asset	UI_tr	Preload;Locale-tr
+Assets/GameAssets/Localization/Tables/UI/UI_uk.asset	UI_uk	Preload;Locale-uk
+Assets/GameAssets/Localization/Tables/UI/UI_zh-Hans.asset	UI_zh-Hans	Preload;Locale-zh-Hans
+Assets/GameAssets/Localization/Tables/UI/UI_zh-Hant.asset	UI_zh-Hant	Preload;Locale-zh-Hant
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades Shared Data.asset	Assets/GameAssets/Localization/Tables/Upgrades/Upgrades Shared Data.asset	
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_cs.asset	Upgrades_cs	Locale-cs;Preload
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_de.asset	Upgrades_de	Preload;Locale-de
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_en.asset	Upgrades_en	Preload;Locale-en
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_es-ES.asset	Upgrades_es-ES	Preload;Locale-es-ES
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_fr.asset	Upgrades_fr	Preload;Locale-fr
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_it.asset	Upgrades_it	Preload;Locale-it
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_ja.asset	Upgrades_ja	Preload;Locale-ja
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_ko.asset	Upgrades_ko	Preload;Locale-ko
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_pl.asset	Upgrades_pl	Preload;Locale-pl
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_pt-BR.asset	Upgrades_pt-BR	Preload;Locale-pt-BR
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_ru.asset	Upgrades_ru	Preload;Locale-ru
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_tr.asset	Upgrades_tr	Preload;Locale-tr
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_uk.asset	Upgrades_uk	Preload;Locale-uk
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_zh-Hans.asset	Upgrades_zh-Hans	Preload;Locale-zh-Hans
+Assets/GameAssets/Localization/Tables/Upgrades/Upgrades_zh-Hant.asset	Upgrades_zh-Hant	Preload;Locale-zh-Hant
+Assets/GameAssets/Ticket/Print/TierLettering/CommonTier/CommonTicketTierLettering.prefab	TicketTierLettering/Common	
+Assets/GameAssets/Ticket/Print/TierLettering/Epic/EpicTicketTierLettering.prefab	TicketTierLettering/Epic	
+Assets/GameAssets/Ticket/Print/TierLettering/Legendary/LegendaryTicketTierLettering.prefab	TicketTierLettering/Legendary	
+Assets/GameAssets/Ticket/Print/TierLettering/Rare/RareTicketTierLettering.prefab	TicketTierLettering/Rare	
+Assets/GameAssets/Ticket/RevealBurst/TicketCommonRevealBurst.prefab	Assets/GameAssets/Ticket/RevealBurst/TicketCommonRevealBurst.prefab	
+Assets/GameAssets/Ticket/RevealBurst/TicketEpicRevealBurst.prefab	Assets/GameAssets/Ticket/RevealBurst/TicketEpicRevealBurst.prefab	
+Assets/GameAssets/Ticket/RevealBurst/TicketLegendaryRevealBurst.prefab	Assets/GameAssets/Ticket/RevealBurst/TicketLegendaryRevealBurst.prefab	
+Assets/GameAssets/Ticket/RevealBurst/TicketRareRevealBurst.prefab	Assets/GameAssets/Ticket/RevealBurst/TicketRareRevealBurst.prefab	
+Assets/GameAssets/Ticket/Sounds/paper-collect-2.ogg	Assets/GameAssets/Ticket/Sounds/paper-collect-2.wav	
+Assets/GameAssets/Ticket/Sounds/paper-collect-3.ogg	Assets/GameAssets/Ticket/Sounds/paper-collect-3.wav	
+Assets/GameAssets/Ticket/Sounds/paper-collect-4.ogg	Assets/GameAssets/Ticket/Sounds/paper-collect-4.wav	
+Assets/GameAssets/Ticket/Sounds/paper-collect-7.ogg	Assets/GameAssets/Ticket/Sounds/paper-collect-7.wav	
+Assets/GameAssets/Ticket/Sounds/paper-collect-8.ogg	Assets/GameAssets/Ticket/Sounds/paper-collect-8.wav	
+Assets/GameAssets/Ticket/Sounds/paper-collect-9.ogg	Assets/GameAssets/Ticket/Sounds/paper-collect-9.wav	
+Assets/GameAssets/Ticket/Sounds/reveal-epic.ogg	Assets/GameAssets/Ticket/Sounds/reveal-epic.wav	
+Assets/GameAssets/Ticket/Sounds/reveal-legendary.ogg	Assets/GameAssets/Ticket/Sounds/reveal-legendary.wav	
+Assets/GameAssets/Ticket/Sounds/reveal-rare.ogg	Assets/GameAssets/Ticket/Sounds/reveal-rare.wav	
+Assets/GameAssets/Ticket/Sounds/reveal-rare-2.ogg	Assets/GameAssets/Ticket/Sounds/reveal-rare-2.wav	
+Assets/GameAssets/Ticket/Sounds/swoosh_1.ogg	Assets/GameAssets/Ticket/Sounds/swoosh_1.wav	
+Assets/GameAssets/TicketScanners/Common/payout-medium.ogg	Assets/GameAssets/TicketScanners/Common/payout-medium.mp3	
+Assets/GameAssets/TicketScanners/Common/payout-small.ogg	Assets/GameAssets/TicketScanners/Common/payout-small.mp3	
+Assets/GameAssets/TicketScanners/PaidOutEffects/TicketEpicPaidOut.prefab	Assets/GameAssets/TicketScanners/PaidOutEffects/TicketEpicPaidOut.prefab	
+Assets/GameAssets/TicketScanners/PaidOutEffects/TicketLegendaryPayoutFirework.prefab	Assets/GameAssets/TicketScanners/PaidOutEffects/TicketLegendaryPayoutFirework.prefab	
+Assets/GameAssets/TicketScanners/ScanBurst/TicketCommonScanBurst.prefab	Assets/GameAssets/TicketScanners/ScanBurst/TicketCommonScanBurst.prefab	
+Assets/GameAssets/TicketScanners/ScanBurst/TicketEpicScanBurst.prefab	Assets/GameAssets/TicketScanners/ScanBurst/TicketEpicScanBurst.prefab	
+Assets/GameAssets/TicketScanners/ScanBurst/TicketLegendaryScanBurst.prefab	Assets/GameAssets/TicketScanners/ScanBurst/TicketLegendaryScanBurst.prefab	
+Assets/GameAssets/TicketScanners/ScanBurst/TicketRareScanBurst.prefab	Assets/GameAssets/TicketScanners/ScanBurst/TicketRareScanBurst.prefab	
+Assets/GameAssets/Tools/Coin/Coin.prefab	Assets/GameAssets/Tools/Coin/Coin.prefab	
+Assets/GameAssets/Tools/Key/Key.prefab	Assets/GameAssets/Tools/Key/Key.prefab	
+Assets/GameAssets/Tools/Spoon/Spoon.prefab	Assets/GameAssets/Tools/Spoon/Spoon.prefab	
+Assets/GameAssets/UI/AttractableParticlesUI/CurrencyAttractableParticlesPlayer.prefab	CurrencyAttractableParticlesPlayer	
+Assets/GameAssets/UI/Common/Vignette.prefab	Vignette	
+Assets/GameAssets/UI/Popups/ConfirmPopup/ConfirmPopup.prefab	ConfirmPopup	
+Assets/GameAssets/UI/Popups/ConfirmPopup/DemoQuitPopup.prefab	DemoQuitPopup	
+Assets/GameAssets/UI/Windows/DebugMenu/Common/DebugMenu.prefab	DebugMenu	
+Assets/GameAssets/UI/Windows/DebugMenu/Report/CrashReportPopup.prefab	CrashReportPopup	
+Assets/GameAssets/UI/Windows/HUD.prefab	HUD	
+Assets/GameAssets/UI/Windows/MainMenu/MainMenu.prefab	MainMenu	
+Assets/GameAssets/UI/Windows/Pause/PausePopup.prefab	PausePopup	
+Assets/GameAssets/UI/Windows/Settings/Common/SettingsPopup.prefab	SettingsPopup	
+Assets/GameAssets/UI/Windows/UI.prefab	UI	
+Assets/GameAssets/Upgrades/UI/Common/UpgradeBoard.prefab	Assets/GameAssets/Upgrades/UI/Common/UpgradeBoard.prefab	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_01.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_01.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_02.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_02.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_03.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Land_03.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_01.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_01.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_02.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_02.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_03.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Jump/Footsteps_Tile_Jump_Start_03.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_05.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_05.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_06.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_06.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_07.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_07.wav	
+Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_08.ogg	Assets/Plugins/Footsteps - Essentials/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_08.wav	
+Assets/Plugins/Universal Sound FX/BUTTONS/BUTTON_Click_Compressor_Small_02_mono.ogg	Assets/Plugins/Universal Sound FX/BUTTONS/BUTTON_Click_Compressor_Small_02_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR1_mono_+9.4dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR1_mono_+9.4dB.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR2_mono.ogg	CARDS_Deal_01_RR2_mono	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR3_mono_+9.5dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR3_mono_+9.5dB.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR4_mono_+7.7dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR4_mono_+7.7dB.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_01_RR5_mono.ogg	CARDS_Deal_01_RR5_mono	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR1_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR1_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR2_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR2_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR3_mono_+8.4dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR3_mono_+8.4dB.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR4_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR4_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR5_mono_+7.2dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR5_mono_+7.2dB.wav	
+Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR6_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/CARDS_Deal_02_RR6_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_01_RR1_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_01_RR1_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_01_RR2_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_01_RR2_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR1_mono.ogg	Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR1_mono.wav	
+Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR2_mono_+4.4dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR2_mono_+4.4dB.wav	
+Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR3_mono_+8.3dB.ogg	Assets/Plugins/Universal Sound FX/CARDS/POKER_CHIP_02_RR3_mono_+8.3dB.wav	
+Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_01_mono.wav	Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_02_mono.wav	Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_02_mono.wav	
+Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_03_mono.wav	Assets/Plugins/Universal Sound FX/FABRIC_CLOTHING/FABRIC_Movement_Fast_03_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_01_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_02_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_02_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_03_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_03_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_04_mono_+13dB.wav	Assets/Plugins/Universal Sound FX/FOLEY/BOOKS/BOOK_Turn_Page_04_mono_+13dB.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Fold_01_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Fold_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_01_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_02_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_02_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_03_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Pad_Drop_03_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Shake_01_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PAPER_Shake_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PEN_Ball_Point_Pen_Circle_01_mono.wav	Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PEN_Ball_Point_Pen_Circle_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/PEN_PAPER/PEN_Ball_Point_Pen_Scribble_01_mono.wav	PEN_Ball_Point_Pen_Scribble_01_mono	
+Assets/Plugins/Universal Sound FX/FOLEY/SCANNER/SCANNER_Scan_Fast_01_mono.ogg	Assets/Plugins/Universal Sound FX/FOLEY/SCANNER/SCANNER_Scan_Fast_01_mono.wav	
+Assets/Plugins/Universal Sound FX/FOLEY/SCANNER/SCANNER_Scan_Fast_02_mono.ogg	Assets/Plugins/Universal Sound FX/FOLEY/SCANNER/SCANNER_Scan_Fast_02_mono.wav	
+Assets/Plugins/Universal Sound FX/LOCKS_KEYS/LOCK_Metal_Sliding_03_Dark_mono.wav	Assets/Plugins/Universal Sound FX/LOCKS_KEYS/LOCK_Metal_Sliding_03_Dark_mono.wav	
+Assets/Plugins/Universal Sound FX/MACHINES/Household_Appliances/APPLIANCE_Fridge_Hum_02_Exterior_Right_loop_mono.wav	Assets/Plugins/Universal Sound FX/MACHINES/Household_Appliances/APPLIANCE_Fridge_Hum_02_Exterior_Right_loop_mono.wav	
+Assets/Plugins/Universal Sound FX/MECHANICS/MECHANICS_Wind_Up_Subtle_01_mono.ogg	Assets/Plugins/Universal Sound FX/MECHANICS/MECHANICS_Wind_Up_Subtle_01_mono.wav	
+Assets/Plugins/Universal Sound FX/MONEY_CASH_CURRENCY/CASH_REGISTER_Cha-ching_01_mono.ogg	Assets/Plugins/Universal Sound FX/MONEY_CASH_CURRENCY/CASH_REGISTER_Cha-ching_01_mono.wav	
+Assets/Plugins/Universal Sound FX/MONEY_CASH_CURRENCY/CASH_REGISTER_Cha-ching_03_mono.ogg	Assets/Plugins/Universal Sound FX/MONEY_CASH_CURRENCY/CASH_REGISTER_Cha-ching_03_mono.wav	
+Assets/Plugins/Universal Sound FX/MUSIC_EFFECTS/Solo_Harp/MUSIC_EFFECT_Solo_Harp_Positive_04_stereo.wav	Assets/Plugins/Universal Sound FX/MUSIC_EFFECTS/Solo_Harp/MUSIC_EFFECT_Solo_Harp_Positive_04_stereo.wav	
+Assets/Plugins/Universal Sound FX/MUSIC_EFFECTS/Solo_Piano/MUSIC_EFFECT_Solo_Piano_Positive_10_stereo.wav	Assets/Plugins/Universal Sound FX/MUSIC_EFFECTS/Solo_Piano/MUSIC_EFFECT_Solo_Piano_Positive_10_stereo.wav	
+Assets/Plugins/Universal Sound FX/PUZZLES/PUZZLE_Success_Harp_Three_Note_Bright_Wet_stereo.wav	Assets/Plugins/Universal Sound FX/PUZZLES/PUZZLE_Success_Harp_Three_Note_Bright_Wet_stereo.wav	
+Assets/Plugins/Universal Sound FX/ROBOTICS/Servos/ROBOTIC_Servo_Small_Movement_Short_mono.wav	Assets/Plugins/Universal Sound FX/ROBOTICS/Servos/ROBOTIC_Servo_Small_Movement_Short_mono.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_3_Clicks_01_Appear_mono_+14dB.ogg	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_3_Clicks_01_Appear_mono_+14dB.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_Animate_Noise_Glide_Appear_stereo.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_Animate_Noise_Glide_Appear_stereo.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_Animate_Noise_Glide_Disappear_stereo.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Appear_Disappear/UI_Animate_Noise_Glide_Disappear_stereo.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_42_mono.wav	UI_Click_Tap_42_mono	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Knock_Subtle_Dark_mono.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Knock_Subtle_Dark_mono.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Short_mono.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Short_mono.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Subtle_Alternative_mono.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Clicks_Taps/UI_Click_Tap_Subtle_Alternative_mono.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Errors/UI_Error_Tone_01_mono.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Errors/UI_Error_Tone_01_mono.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Mechanical/UI_Mechanical_03_Dry_mono.wav	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Mechanical/UI_Mechanical_03_Dry_mono.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Notifications/UI_Notification_Soft_Chime_01_stereo.ogg	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Notifications/UI_Notification_Soft_Chime_01_stereo.wav	
+Assets/Plugins/Universal Sound FX/USER_INTERFACES/Notifications/UI_Notification_Taps_01_x1_mono.ogg	Assets/Plugins/Universal Sound FX/USER_INTERFACES/Notifications/UI_Notification_Taps_01_x1_mono.wav	
+Assets/Plugins/Universal Sound FX/WHOOSHES/Classic/WHOOSH_Fast_01_mono.wav	Assets/Plugins/Universal Sound FX/WHOOSHES/Classic/WHOOSH_Fast_01_mono.wav	
+Assets/Plugins/Universal Sound FX/WHOOSHES/Classic/WHOOSH_Fast_02_mono.wav	Assets/Plugins/Universal Sound FX/WHOOSHES/Classic/WHOOSH_Fast_02_mono.wav	

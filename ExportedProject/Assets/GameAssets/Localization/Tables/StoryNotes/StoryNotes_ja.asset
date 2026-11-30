@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_ja
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "今日もまた勝った。一枚目で二十、三枚目で五十だ。カウンターの男は声を上げて笑い、俺には才能があると言った。\n帰り道で、あの子が欲しがっていた赤い自転車を買ってやった。現金で払った。\nうちにもようやく運が向いてきたんだと思う。明日こそ"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "ぱぱ　これわ　わたしの　らっきーこいんだよ。\nおうかんが　ついてるのわ　ぱぱが　らっきーの　おうさま　だから。\nぽけっとに　いれておけば　まいかい　かてるよ。\nおかねもちに　なったら　かえさなきゃ　だめだよ。\nだいすき　わたしより"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "大切なお客様へ\nおめでとうございます！　当店のカウンター係から、お客様には才能がある、との報告を受けております。Lucky Ticketは、才能ある方に必ず報いてまいります。\nつきましては、ゴールド会員の資格と、当カジノでいつでもお削りいただける無料チケット十枚を、どうぞお受け取りください。当店の扉は常に開いております。最初のお飲み物は、当店からのサービスでございます。\n当店の金庫は、すべてのチケットに描かれております。削り続けていただければ、いつの日か、その扉はお客様のために開くことでしょう。\n真心を込めて\nオーナー一同"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  幸運は眠らない
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "山の上に行くほど、\n確率は高くなる。"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

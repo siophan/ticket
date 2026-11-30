@@ -1,0 +1,21 @@
+// [recovered:inferred] Hand-written replacement for the shipped PaperDrapeUpload compute shader
+// (the export only carried D3D11/Vulkan bytecode). Interface taken from its reflection data:
+// kernel CopyStagedSlots, numthreads(64,1,1), in _StagedSlots / _StagedNodes, out _Nodes,
+// $Globals { int _SlotStride }. PaperDrapeService dispatches one group per staged slot.
+#pragma kernel CopyStagedSlots
+
+StructuredBuffer<int> _StagedSlots;
+StructuredBuffer<float> _StagedNodes;
+RWStructuredBuffer<float> _Nodes;
+int _SlotStride;
+
+[numthreads(64, 1, 1)]
+void CopyStagedSlots(uint3 group : SV_GroupID, uint3 thread : SV_GroupThreadID)
+{
+    uint staged = group.x;
+    uint stride = (uint)_SlotStride;
+    uint src = staged * stride;
+    uint dst = (uint)_StagedSlots[staged] * stride;
+    for (uint i = thread.x; i < stride; i += 64)
+        _Nodes[dst + i] = _StagedNodes[src + i];
+}

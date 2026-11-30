@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_ja
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760557
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: あの子のコイン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: あの子のコイン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: 削り幅16mm・2回で削り切る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: 彼の娘からの贈り物。あなたが最初から手にしている唯一の道具です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: 幸運 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: 幸運 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: 幸運 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15085854720
+    m_Localized: チケットのレアリティは、手に取った瞬間に決まります。幸運が上がるほど、レア以上のチケットが出やすくなります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: 幸運 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: 幸運 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: 幸運 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15090049024
+    m_Localized: コモンが減り、クローバーとダイヤが増えます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: 幸運 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: 幸運 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: 幸運 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15094243331
+    m_Localized: どのチケットを手に取っても、確率がさらに上がります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: 幸運 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: 幸運 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: 幸運 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15094243335
+    m_Localized: レジェンドの星が、1回のプレイで一度しか見られないものではなくなります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: 幸運 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: 幸運 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: 幸運 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15098437634
+    m_Localized: チケットに望める最高の確率です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: 鍵
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: 鍵
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: 削り幅{0}mm・1回で削り切る
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15098437638
+    m_Localized: 古い鍵なら、2回かかっていた箔を1回で削り切れます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: スプーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: スプーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: 削り幅{0}mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15102631938
+    m_Localized: 鍵の2倍の幅があるので、どのチケットも削る回数が減ります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: メタルカード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: メタルカード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: 削り幅{0}mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15102631942
+    m_Localized: スプーンの2倍の幅があるので、チケットは2、3回こするだけで削り切れます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: 深いポケット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: 深いポケット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: '{0}枚まで持てる'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15102631946
+    m_Localized: 削り終えたチケットをより多く持てるので、スキャナーまで戻る回数が減ります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: もっと深いポケット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: もっと深いポケット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: '{0}枚まで持てる'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15102631950
+    m_Localized: スキャナーへ戻る前に、さらに多く持てます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: 底なしポケット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: 底なし
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: '{0}枚まで持てる'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15106826240
+    m_Localized: スキャナーへ向かうたびに、たっぷり持って行けます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: 肩掛けかばん
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: かばん
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: '{0}枚まで持てる'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15106826244
+    m_Localized: 大量のチケットも収まるかばん。スキャナーまで戻る回数がさらに減ります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: 2台目のスキャナー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: スキャナー II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: スキャナー{0}台が稼働
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15106826248
+    m_Localized: ロビーの床から2台目のスキャナーがせり上がり、チケットを受け付け始めます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: 3台目のスキャナー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: スキャナー III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: スキャナー{0}台が稼働
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15106826252
+    m_Localized: 3台目のスキャナーがせり上がります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: 4台目のスキャナー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: スキャナー IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: スキャナー{0}台が稼働
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15115214851
+    m_Localized: 4台目のスキャナーがせり上がります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: 5台目のスキャナー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: スキャナー V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: スキャナー全{0}台が稼働
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15115214855
+    m_Localized: ロビーに並ぶ5台のスキャナーのうち、最後の1台です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: 高速スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: 高速スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: 1回のスキャンが{0}秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15115214859
+    m_Localized: すべてのスキャナーが、より速くチケットをスキャンします。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: 超高速スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: 超高速スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: 1回のスキャンが{0}秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15119409155
+    m_Localized: さらに速くなります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: 最高速スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: 最高速スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: 1回のスキャンが{0}秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15119409159
+    m_Localized: まだまだ速くなります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: 瞬間スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: 瞬間スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: 1回のスキャンが{0}秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15119409163
+    m_Localized: ロビーで出せる最高のスキャン速度です。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: 長い行列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: 長い行列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: 1台につき{0}枚
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15123603457
+    m_Localized: 各スキャナーの行列に並べられるチケットが増え、1回でより多く送り込めます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: 扇
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: 扇
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: 1クリックでひとつかみ分を削り切る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: 一度に取ったチケットが扇のように横に広がり、ブレードでひとクリックすれば全部削り切れます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: ブレード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: ブレード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: 1クリックでチケットを削り切る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: もうこする必要はありません。箔にひと触れするだけで、すべてがはがれ落ちます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: まるごと一束
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: まるごと一束
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: 1クリックで束をまるごと送る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: チケットが、手の届く範囲にある空いた投入口すべてへ飛んでいきます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: 幸運のきらめき
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: 幸運のきらめき
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: きらめくチケットはレア以上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: 近くのチケットが一度に1枚だけきらめきます。山を登ってでも、取りに行く価値があります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: 連敗ストッパー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: 連敗ストッパー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: コモンの連続は最大{0}枚まで
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15127797771
+    m_Localized: コモンが続いたあとは、次のチケットがレア以上になります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: ジャックポット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: ジャックポット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: リールに×{0}の目が登場
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15127797775
+    m_Localized: スキャナーのリールにある×1の目がひとつ、ジャックポットに変わります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: グランドジャックポット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: グランドジャックポット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: ジャックポットが×{0}になる
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15131992064
+    m_Localized: リールで一番大きな目が2倍になります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: ひとつかみ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: ひとつかみ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: 一度に{0}枚取れる
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15131992068
+    m_Localized: 山を1回クリックすると、数枚をまとめて取ります。削り終えたチケットはひとりでにポケットへ入り、次の1枚が持ち上がります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: ひと抱え
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: ひと抱え
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: 一度に{0}枚取れる
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15136186369
+    m_Localized: 山をクリックするたびに、周りの埋もれていないチケットをさらに多く拾い上げます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: ひと山
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: ひと山
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: 一度に{0}枚取れる
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15140380674
+    m_Localized: 山をクリックするたびに、埋もれていないチケットがもっと多く手に入ります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: 黄金のスクレーパー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: 黄金のスクレーパー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: 一度に{0}枚取り、ひと削りで削り切る
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15140380678
+    m_Localized: 何もかも自分の手でやり遂げたご褒美。足取り・ポケット・まとめ取り・道具の強化をすべて手に入れると解放されます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: ランニングシューズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: ランニングシューズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Shiftを押すと秒速{0}mで走る
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15144574976
+    m_Localized: 最初は歩くことしかできません。ランニングシューズがあれば、Shiftを押し続けて走れます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: 軽い足取り
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: 軽い足取り
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: 歩きも走りも15%速くなる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: 歩く速さは秒速3.5mから4mに、走る速さは秒速6mから6.9mになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: 大きな歩幅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: 大きな歩幅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: 秒速{0}mで走る
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15144574984
+    m_Localized: ホールの端から端までの長い道のりも、短くなります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: クルピエ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: クルピエ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: クルピエ{0}体
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15148769283
+    m_Localized: あなたの代わりに、チケットを拾い、削り、届けてくれます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: 2体目のクルピエ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: クルピエ II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: クルピエ{0}体
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15152963585
+    m_Localized: 4体目のクルピエ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: クルピエ IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: クルピエ{0}体
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15152963588
+    m_Localized: 5体目のクルピエ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: クルピエ V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: クルピエ{0}体
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15152963591
+    m_Localized: 早業
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: 早業
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: 拾う速さ・削る速さ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15152963594
+    m_Localized: 大きなトレー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: 大きなトレー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: 1回の運搬で{0}枚
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15157157890
+    m_Localized: スキャナーへの往復が減ります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: トリプルパワー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: トリプルパワー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: クルピエ3体、全員×{0}の速さ
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 15157157894
+    m_Localized: 黄金のリール
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: 黄金のリール
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: どのスキャンも配当2倍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: 5台のスキャナーすべてのリールが金色に変わり、どの目も2倍になります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: 幸運の女神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: 幸運の女神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: コモンが出なくなる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: すべてのチケットが、レア、エピック、レジェンドのいずれかになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: 一括スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: 一括スキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: 1回で行列をまるごとスキャン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: 各スキャナーが、中で待っているチケットを1回ですべてスキャンし、配当をまとめて支払います。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: 全員集合
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: 全員集合
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: クルピエ6体、全員の走行速度×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 8377438017937408
+    m_Localized: 登山靴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: 登山靴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: 高さ{0}mまでジャンプ
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  - m_Id: 8377438122795008
+    m_Localized: 山に向かって歩くと、登れます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: あの子のコインをポケットにしまう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: 鍵をポケットにしまう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 鍵：2回でなく1回で削り切れる。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: スプーンをポケットにしまう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: スプーン：鍵の2倍の幅。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: メタルカードをポケットにしまう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: メタルカード：スプーンの2倍の幅。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: ブレードをポケットにしまう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: ブレード：1クリックでチケットを削り切る。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 黄金のスクレーパー：一度に{0}枚取り、ひと削りで削り切る。
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760557
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760557
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca090f5a9ba9f06d3dec3db194e467f6, type: 3}
+  m_Name: TicketPileCoreConfig
+  m_EditorClassIdentifier:
+  <SinkStep>k__BackingField: 0.02
+  <SinkDuration>k__BackingField: 1
+  <SinkEase>k__BackingField: 4
+  <MaxWaitForFalls>k__BackingField: 2
+  <SolidLayers>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 1
+  <TicketCount>k__BackingField: 100000
+  <PushedCardCount>k__BackingField: 6
+  <PushSpread>k__BackingField: 0.03
+  <PushInterval>k__BackingField: 0.12
+  <SlideDistance>k__BackingField: 0.9
+  <SlideDepth>k__BackingField: 0.4
+  <SlideAcceleration>k__BackingField: 4
+  <BareRays>k__BackingField: 4

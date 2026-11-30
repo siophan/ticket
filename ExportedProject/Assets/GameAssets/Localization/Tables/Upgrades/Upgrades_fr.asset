@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_fr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760545
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: Sa pièce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: Sa pièce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: Trait de 16 mm, deux passes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: Un cadeau de sa fille, et le seul outil dont vous disposez au départ.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: Chance I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: Chance I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: Chance {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15085854720
+    m_Localized: La rareté d’un ticket est tirée quand vous le prenez. La chance fait sortir plus souvent les tickets Rares ou mieux.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: Chance II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: Chance II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: Chance {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15090049024
+    m_Localized: Moins de Communs, plus de trèfles et de diamants.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: Chance III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: Chance III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: Chance {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15094243331
+    m_Localized: De meilleures chances sur chaque ticket que vous prenez.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: Chance IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: Chance IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: Chance {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15094243335
+    m_Localized: Les étoiles Légendaires se montrent bien plus d’une fois par session.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: Chance V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: Chance V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: Chance {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15098437634
+    m_Localized: Les meilleures chances que puissent offrir les tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: La Clé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: La Clé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: Trait de {0} mm, une seule passe
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15098437638
+    m_Localized: Une vieille clé retire la pellicule en une passe au lieu de deux.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: La Cuillère
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: La Cuillère
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: Trait de {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15102631938
+    m_Localized: 'Deux fois la largeur de la clé : chaque ticket demande moins de coups.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: La Carte en métal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: Carte en métal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: Trait de {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15102631942
+    m_Localized: 'Deux fois la largeur de la cuillère : un ticket ne demande que deux ou trois coups.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: Grandes poches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: Grandes poches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: Jusqu’à {0} tickets sur vous
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15102631946
+    m_Localized: 'Plus de place pour vos tickets grattés : vous retournez moins souvent aux machines.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: Poches profondes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: Poches profondes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: Jusqu’à {0} tickets sur vous
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15102631950
+    m_Localized: Encore plus de place avant le retour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: Poches sans fond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: Sans fond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: Jusqu’à {0} tickets sur vous
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15106826240
+    m_Localized: De la place pour un gros butin à chaque trajet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: Une sacoche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: Sacoche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: Jusqu’à {0} tickets sur vous
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15106826244
+    m_Localized: 'Une sacoche pour les plus gros butins : vous retournez encore moins souvent aux machines.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: Deuxième machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: Machine II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} machines en service'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15106826248
+    m_Localized: Un deuxième scanner surgit du sol du hall et commence à prendre des tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: Troisième machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: Machine III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} machines en service'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15106826252
+    m_Localized: Un troisième scanner surgit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: Quatrième machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: Machine IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} machines en service'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15115214851
+    m_Localized: Un quatrième scanner surgit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: Cinquième machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: Machine V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: Les {0} machines en service
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15115214855
+    m_Localized: Le dernier des cinq scanners du hall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: Scans rapides
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: Scans rapides
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: Un scan dure {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15115214859
+    m_Localized: Chaque machine scanne un ticket plus vite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: Scans plus rapides
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: Scans plus rapides
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: Un scan dure {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15119409155
+    m_Localized: Encore plus vite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: Scans éclair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: Scans éclair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: Un scan dure {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15119409159
+    m_Localized: Plus vite encore.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: Scans instantanés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: Scans instantanés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: Un scan dure {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15119409163
+    m_Localized: Le hall ne peut pas scanner plus vite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: Files plus longues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: Files plus longues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: '{0} tickets par machine'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15123603457
+    m_Localized: 'Chaque machine garde plus de tickets en attente : vous en déposez davantage à chaque visite.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: L’Éventail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: L’Éventail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: Un clic gratte toute votre poignée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: Les tickets pris ensemble s’étalent en éventail, côte à côte, et un clic avec La Lame les gratte tous.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: La Lame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: La Lame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: Un clic gratte un ticket entier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'Fini les coups : touchez la pellicule une fois et elle se détache tout entière.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: Toute la pile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: Toute la pile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: Un clic envoie toute la pile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: Les tickets s’envolent vers toutes les places libres à portée.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: Un éclat de chance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: Éclat de chance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: 'Tickets scintillants : Rares ou mieux'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: Une seule carte scintille près de vous à la fois. Elle vaut le détour, quitte à grimper.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: Brise-série
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: Brise-série
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: Jamais plus de {0} Communs d’affilée
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15127797771
+    m_Localized: Après une série de Communs, le ticket suivant est Rare ou mieux.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: Le Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: Un ×{0} sur le rouleau
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15127797775
+    m_Localized: Un ×1 du rouleau des scanners devient un jackpot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: Le Grand Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: Grand Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: Le jackpot passe à ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15131992064
+    m_Localized: La plus grosse case du rouleau double.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: Une poignée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: Une poignée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: '{0} cartes à la fois'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15131992068
+    m_Localized: Un clic sur un tas prend plusieurs cartes. Chaque ticket gratté tombe tout seul dans votre poche, et le suivant prend sa place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: Une brassée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: Une brassée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: '{0} cartes à la fois'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15136186369
+    m_Localized: Chaque clic sur un tas ramasse davantage de cartes en surface tout autour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: Un monceau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: Un monceau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: '{0} cartes à la fois'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15140380674
+    m_Localized: Encore plus de cartes en surface ramassées à chaque clic sur un tas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: Le Grattoir doré
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: Grattoir doré
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: '{0} cartes à la fois, grattées d’un seul trait'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15140380678
+    m_Localized: Votre récompense pour avoir tout fait vous-même. Elle se débloque une fois toutes les améliorations Marche, Poches, Poignées et Outils acquises.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: Chaussures de course
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: Chaussures de course
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Maj pour courir à {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15144574976
+    m_Localized: Au départ, vous marchez. Les chaussures de course vous permettent de courir en maintenant Maj.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: Pas léger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: Pas léger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: Marche et course 15 % plus rapides
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: La marche passe de 3,5 à 4 m/s et la course de 6 à 6,9 m/s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: Longue foulée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: Longue foulée
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: Course à {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15144574984
+    m_Localized: Même les plus longs trajets dans la salle raccourcissent.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: Un croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} croupier'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15148769283
+    m_Localized: Ramasse, gratte et livre les tickets à votre place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: Deuxième croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: Croupier II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15152963585
+    m_Localized: Quatrième croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: Croupier IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15152963588
+    m_Localized: Cinquième croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: Croupier V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15152963591
+    m_Localized: Mains agiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: Mains agiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: Ramassage et grattage ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15152963594
+    m_Localized: Grands plateaux
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: Grands plateaux
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: '{0} tickets par trajet'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15157157890
+    m_Localized: Moins de trajets jusqu’aux machines.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: Triple puissance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: Triple puissance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 croupiers, tous ×{0} plus rapides
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 15157157894
+    m_Localized: Rouleaux dorés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: Rouleaux dorés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: Chaque scan paie double
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: Les rouleaux des cinq scanners deviennent dorés et chaque case double.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: Dame Fortune
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: Dame Fortune
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: Fini les Communs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Chaque ticket est Rare, Épique ou Légendaire.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: Scans groupés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: Scans groupés
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: Toute la file scannée en un passage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Chaque machine scanne en un seul passage tout ce qui attend à l’intérieur, et paie le tout d’un coup.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: L’Équipe au complet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: Équipe au complet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 croupiers, tous roulent ×{0} plus vite
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 8377438017937408
+    m_Localized: Chaussures d'escalade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: Chaussures d'escalade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: Saut de {0} m
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  - m_Id: 8377438122795008
+    m_Localized: Avancez vers le tas pour l'escalader.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: Sa pièce va dans votre poche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: La clé va dans votre poche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'La Clé : une passe au lieu de deux.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: La cuillère va dans votre poche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'La Cuillère : deux fois la largeur de la clé.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: La carte en métal va dans votre poche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'La Carte en métal : deux fois la largeur de la cuillère.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: La lame va dans votre poche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'La Lame : un clic gratte un ticket entier.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'Le Grattoir doré : {0} cartes à la fois, grattées d’un seul trait.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760545
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760545
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

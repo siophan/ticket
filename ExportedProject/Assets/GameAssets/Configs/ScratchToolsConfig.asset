@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f8b6041a73a677a0566317211d08625, type: 3}
+  m_Name: ScratchToolsConfig
+  m_EditorClassIdentifier:
+  <HerCoin>k__BackingField:
+    m_AssetGUID: 154a25a26d9ac41cf83fb33ffa101232
+    m_SubObjectName:
+    m_SubObjectType:
+  <HerCoinPocketLine>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+    m_TableEntryReference:
+      m_KeyId: 10929129250611200
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <BoughtTools>k__BackingField:
+  - <Rank>k__BackingField:
+      <Id>k__BackingField: 2
+      <Level>k__BackingField: 1
+    <Prefab>k__BackingField:
+      m_AssetGUID: 65003ce41ac8b43d78cb14cd009141d2
+      m_SubObjectName:
+      m_SubObjectType:
+    <GainLine>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 10929129384828928
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <PocketLine>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 10929129380634624
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - <Rank>k__BackingField:
+      <Id>k__BackingField: 2
+      <Level>k__BackingField: 2
+    <Prefab>k__BackingField:
+      m_AssetGUID: 49b451be01c454fd686a3caabe9360f1
+      m_SubObjectName:
+      m_SubObjectType:
+    <GainLine>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 10929129384828930
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <PocketLine>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 10929129384828929
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <SwapMoveDuration>k__BackingField: 0.36
+  <OldToolShowDuration>k__BackingField: 0.35
+  <NewToolShowDuration>k__BackingField: 2
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7dfa2518ef292894342a54b4d7ce038, type: 3}
+  m_Name: VolumetricGodRaysFeature
+  m_EditorClassIdentifier:
+  m_Active: 1
+  shader: {fileID: 4800000, guid: 8047204364c94dd4ca071b8365b0153a, type: 3}
+  settings:
+    <RenderEvent>k__BackingField: 450
+    <Downsample>k__BackingField: 2
+    <StepCount>k__BackingField: 24
+    <Density>k__BackingField: 0.001
+    <Intensity>k__BackingField: 1
+    <Scattering>k__BackingField: 0.2
+    <MaxDistance>k__BackingField: 15
+    <HeightFalloff>k__BackingField: 0.02
+    <HeightStart>k__BackingField: 0
+    <Tint>k__BackingField: {r: 1, g: 0.9, b: 0.75, a: 1}
+    <BlurSize>k__BackingField: 2

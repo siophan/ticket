@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Unity (regenerated on open)
+/ExportedProject/[Ll]ibrary/
+/ExportedProject/[Tt]emp/
+/ExportedProject/[Oo]bj/
+/ExportedProject/[Ll]ogs/
+/ExportedProject/[Uu]ser[Ss]ettings/
+/ExportedProject/.vs/
+/ExportedProject/.idea/
+/ExportedProject/*.csproj
+/ExportedProject/*.sln
+/ExportedProject/*.slnx
+
+# Over GitHub's 100 MB limit: kept zipped in LargeFiles/, see large_files.sh
+/ExportedProject/Assets/GameAssets/Levels/Casino/Casino.unity
+
+# Build output (Mac app, Windows build and zip)
+/Build/
+
+# Third-party tools and intermediate exports (large, regenerable)
+/tools/
+/work/
+/Plugins/
+/Recovery/isil/
+/Recovery/recovered-assemblies/
+
+# Run / build logs
+/Recovery/*.log

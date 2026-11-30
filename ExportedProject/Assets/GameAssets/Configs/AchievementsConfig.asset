@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 937b8db94a6337f71bfb9012420dea27, type: 3}
+  m_Name: AchievementsConfig
+  m_EditorClassIdentifier:
+  <CheckInterval>k__BackingField: 1
+  <Achievements>k__BackingField:
+  - <SteamName>k__BackingField: BEGINNERS_LUCK
+    <Condition>k__BackingField: 0
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: FIRST_NOTE
+    <Condition>k__BackingField: 8
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: LUCKY_GLINT
+    <Condition>k__BackingField: 3
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: LUCKY_STAR
+    <Condition>k__BackingField: 2
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 3
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: FIRST_CROUPIER
+    <Condition>k__BackingField: 7
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 20
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: TICKETS_1000
+    <Condition>k__BackingField: 0
+    <Threshold>k__BackingField: 1000
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField: TICKETS_CLEARED
+  - <SteamName>k__BackingField: FIVE_MACHINES
+    <Condition>k__BackingField: 7
+    <Threshold>k__BackingField: 4
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 5
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: JACKPOT
+    <Condition>k__BackingField: 6
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: MILLIONAIRE
+    <Condition>k__BackingField: 4
+    <Threshold>k__BackingField: 1000000
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField: BILLS_EARNED
+  - <SteamName>k__BackingField: GLINTS_100
+    <Condition>k__BackingField: 3
+    <Threshold>k__BackingField: 100
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField: GLINTS_CAUGHT
+  - <SteamName>k__BackingField: HIGH_ROLLER
+    <Condition>k__BackingField: 5
+    <Threshold>k__BackingField: 25000
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: THE_BLADE
+    <Condition>k__BackingField: 7
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 9
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: TICKETS_10000
+    <Condition>k__BackingField: 0
+    <Threshold>k__BackingField: 10000
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField: TICKETS_CLEARED
+  - <SteamName>k__BackingField: CODE_PIECE
+    <Condition>k__BackingField: 10
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: BREAK_THE_BANK
+    <Condition>k__BackingField: 5
+    <Threshold>k__BackingField: 250000
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: FULL_CREW
+    <Condition>k__BackingField: 7
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 29
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: LADY_LUCK
+    <Condition>k__BackingField: 7
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 26
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: TICKETS_50000
+    <Condition>k__BackingField: 0
+    <Threshold>k__BackingField: 50000
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField: TICKETS_CLEARED
+  - <SteamName>k__BackingField: GOLDEN_SCRAPER
+    <Condition>k__BackingField: 7
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 18
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: TICKETS_100000
+    <Condition>k__BackingField: 1
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField: TICKETS_CLEARED
+  - <SteamName>k__BackingField: VAULT_OPENED
+    <Condition>k__BackingField: 11
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: LAST_NOTE
+    <Condition>k__BackingField: 9
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:
+  - <SteamName>k__BackingField: PILE_TOP
+    <Condition>k__BackingField: 12
+    <Threshold>k__BackingField: 1
+    <Tier>k__BackingField: 0
+    <Upgrade>k__BackingField: 0
+    <ProgressStat>k__BackingField:

@@ -1,0 +1,1874 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23f4d484461506fa866f5e93b7213829, type: 3}
+  m_Name: SoundsConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 1600000007000000420000004300000044000000450000004600000047000000490000004a0000004b0000004c0000004d0000004e0000004f000000500000005100000052000000530000005400000055000000560000005700000058000000590000005a0000005b0000005c000000600000006100000062000000630000006400000065000000660000006700000068000000690000006a0000006b0000007400000075000000760000007700000078000000790000007e0000007f000000800000008100000082000000830000008400000085000000860000008700000088000000890000008a0000008b0000008c0000008d0000008e0000008f00000090000000910000009500000096000000a3000000
+    valueData:
+    - <Id>k__BackingField: 22
+      <Clips>k__BackingField:
+      - m_AssetGUID: 8ee9f9e479154ec4ab47774be25169c4
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 7
+      <Clips>k__BackingField:
+      - m_AssetGUID: c08a4df108fd9d446b021575084a42f6
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.25
+      volumeRandom: {x: 0.5, y: 1}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 66
+      <Clips>k__BackingField:
+      - m_AssetGUID: b1d62030b4e8244d88265da91230ea7a
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: b89852b59cc7bf149a1d852d61ceebbc
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 444ad4f95bcdf49e1b617b9432da0660
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 6193f8419fdcf4e3182ade126ec52394
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 54d4f0a011b533a46801f1a1e654d6c6
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.8
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 67
+      <Clips>k__BackingField:
+      - m_AssetGUID: ee9464d2b5c85684a994973f06d05041
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: a5c64d995bc0a784791bed88cf4a350e
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: f16a058e297fd4495846def97f7f8be8
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 131a862a9ae84834eb41f349a767ec07
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: d19b7b3d5cb624e65890cb3607014c39
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 812caa58482d33c479d26da5e903c569
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.8
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 68
+      <Clips>k__BackingField:
+      - m_AssetGUID: 8d4b3d72f4b5048b9a2735ae7655225d
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.45
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 69
+      <Clips>k__BackingField:
+      - m_AssetGUID: 810d121abe32ab54fb695e8576f92fe1
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 70
+      <Clips>k__BackingField:
+      - m_AssetGUID: e1cb219272d95374f9af021efd04fad6
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: e44927f46b8e0ff4c91bbd5fe1b2e244
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.4
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 71
+      <Clips>k__BackingField:
+      - m_AssetGUID: 1c7f8c59c60b0e74d9cfdea1a5a2f94d
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 6d6894f4a44ebb24191feb36a992361e
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.6
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 2
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 73
+      <Clips>k__BackingField:
+      - m_AssetGUID: bf2f9372db49d483cb00310b0f270e98
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 9fdedcc15af0846bb8e477d340c7207d
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.55
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 74
+      <Clips>k__BackingField:
+      - m_AssetGUID: 5f069e57b71314c098b35d2cd6c72ac9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.6
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 75
+      <Clips>k__BackingField:
+      - m_AssetGUID: 060113743662f4220a1df390838ae0e1
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.65
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 76
+      <Clips>k__BackingField:
+      - m_AssetGUID: 348980b49fcc34140b5a164cec2537ef
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 77
+      <Clips>k__BackingField:
+      - m_AssetGUID: a4129201f0aa0fe4e8d5bd252f3e835a
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 78
+      <Clips>k__BackingField:
+      - m_AssetGUID: 11b00324187e8f24d8ca8c02e75fa99f
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 2
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 79
+      <Clips>k__BackingField:
+      - m_AssetGUID: d6c637e871115ad41a7a845906a4e8e4
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 1, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 2
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 80
+      <Clips>k__BackingField:
+      - m_AssetGUID: e07bdf9b0ea7e43ba9e1bbe13b8f74a6
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.55
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 2
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 81
+      <Clips>k__BackingField:
+      - m_AssetGUID: 6f803b501ab3b4b739cf4466bd40959b
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.6
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 2
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 82
+      <Clips>k__BackingField:
+      - m_AssetGUID: 89d62380470be9e47ba7cf3f97105142
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.4
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 83
+      <Clips>k__BackingField:
+      - m_AssetGUID: 54ccf978c7886364c980d9f84ff32bd3
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 1.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 84
+      <Clips>k__BackingField:
+      - m_AssetGUID: 6badc82930e38c34891f46e1f01f63d3
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 85
+      <Clips>k__BackingField:
+      - m_AssetGUID: b1bd64778b8687a4488dd610a883c48f
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 86
+      <Clips>k__BackingField:
+      - m_AssetGUID: b1158edff1a534ea68b9dbc74a7a3874
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 87
+      <Clips>k__BackingField:
+      - m_AssetGUID: 463d825e49e5ad4468176821cd8ffc12
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.6
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 88
+      <Clips>k__BackingField:
+      - m_AssetGUID: b4291e06bb4913f4abb64f4fc6add2df
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 944c5c4573b8402469f8080b148387e6
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 2a5b336430f9c67429e90ae1db361bb9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 89
+      <Clips>k__BackingField:
+      - m_AssetGUID: fe55abb63d850174c9d36a812fc12f1c
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 66104518864c5184d928fca8f73e06de
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 2f91d55a6f5a62a428ac392346db78ad
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: a914779a26aa34be39276fb48d952c38
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 90
+      <Clips>k__BackingField:
+      - m_AssetGUID: 8673b1a9404984d21b8c3ec370adbefd
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 0.85
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 10
+      <MaxDistance>k__BackingField: 50
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 91
+      <Clips>k__BackingField:
+      - m_AssetGUID: c78e5f09ce95d4c7fb74a4f5a0594b41
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 0.8
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 10
+      <MaxDistance>k__BackingField: 50
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 92
+      <Clips>k__BackingField:
+      - m_AssetGUID: 12c5d038d272b43f991d00e59e558f53
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 0.9
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 10
+      <MaxDistance>k__BackingField: 50
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 96
+      <Clips>k__BackingField:
+      - m_AssetGUID: a00d9ec832e564a4bb97678917b8f545
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 97
+      <Clips>k__BackingField:
+      - m_AssetGUID: 944c5c4573b8402469f8080b148387e6
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 98
+      <Clips>k__BackingField:
+      - m_AssetGUID: d9f9b27161e09463fb4f762fffc79cfa
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 8e13636de69594dfe870ee15a4ce3809
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 6dd7bf8bdf50e485184bc0bc23de7a7d
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 327e1d366b79f493eb34a1956e8e4b10
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 9a48d2752d05a49ef96d8f821b772663
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 1
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300012, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.12
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 0
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 99
+      <Clips>k__BackingField:
+      - m_AssetGUID: 7ca5a9710db4327439c9f8cb8204615e
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 14ae706fef2303e4cb71112dbd5d250b
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: b995bc1775ea83b4b8f861763e9a1424
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: d15f7338d693f0343843a6b9096d27f6
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 1
+      volume: 0.6
+      volumeRandom: {x: 0.6, y: 0.7}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 1.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 100
+      <Clips>k__BackingField:
+      - m_AssetGUID: 683044df5c0e443eebb7c610562ddc34
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 40e9806e1d030433c96c98594acb6261
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: fb028ad9ec982470dbda5ace499d48f7
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 39579f13de2004cae9fd2e88018120d7
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 2c43a7bd57ae04777931961d94c8d170
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 94692aeac6e294853a9b552193081c47
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 101
+      <Clips>k__BackingField:
+      - m_AssetGUID: b4291e06bb4913f4abb64f4fc6add2df
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 944c5c4573b8402469f8080b148387e6
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 102
+      <Clips>k__BackingField:
+      - m_AssetGUID: 4c1a1f47545ab1445aecb3cb26b3a1f9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.75
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 103
+      <Clips>k__BackingField:
+      - m_AssetGUID: a95f8734600852e449e59969e8f91ab2
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.3
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 104
+      <Clips>k__BackingField:
+      - m_AssetGUID: 4c1a1f47545ab1445aecb3cb26b3a1f9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.75
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 105
+      <Clips>k__BackingField:
+      - m_AssetGUID: a95f8734600852e449e59969e8f91ab2
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.3
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 106
+      <Clips>k__BackingField:
+      - m_AssetGUID: 4c1a1f47545ab1445aecb3cb26b3a1f9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.75
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 107
+      <Clips>k__BackingField:
+      - m_AssetGUID: a95f8734600852e449e59969e8f91ab2
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.3
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 116
+      <Clips>k__BackingField:
+      - m_AssetGUID: 7ec6ad8396f62e84c904a5300417d090
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.45
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 117
+      <Clips>k__BackingField:
+      - m_AssetGUID: f03c9c3804cf01343babf7e08f12c929
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 118
+      <Clips>k__BackingField:
+      - m_AssetGUID: baa168114eb8b064b9814ff2a062b462
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.25
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 12
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 160
+    - <Id>k__BackingField: 119
+      <Clips>k__BackingField:
+      - m_AssetGUID: a00d9ec832e564a4bb97678917b8f545
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.3
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 12
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 120
+      <Clips>k__BackingField:
+      - m_AssetGUID: 9070fbd91ef3d2546a73d7ccb6f1de23
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.4
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 12
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 121
+      <Clips>k__BackingField:
+      - m_AssetGUID: b84c4d3e4dd171b4b8ec3f6917ca7cc5
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.8
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 3
+      <MaxDistance>k__BackingField: 12
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 126
+      <Clips>k__BackingField:
+      - m_AssetGUID: d523b3adf7fb84e2aa347feb435e2e98
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300008, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.04
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 0
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 127
+      <Clips>k__BackingField:
+      - m_AssetGUID: 3eaa5a48cda3607489eb1a9d49bfac88
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 1
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.1
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 128
+      <Clips>k__BackingField:
+      - m_AssetGUID: a4129201f0aa0fe4e8d5bd252f3e835a
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 1
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1.122
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 129
+      <Clips>k__BackingField:
+      - m_AssetGUID: 9df5f9f557e80494da045f24b6d7cbc9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.45
+      volumeRandom: {x: 0.45, y: 0.45}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 130
+      <Clips>k__BackingField:
+      - m_AssetGUID: 79de256383fc3d54499e16a90fedd7e7
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.7
+      volumeRandom: {x: 0.45, y: 0.45}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 131
+      <Clips>k__BackingField:
+      - m_AssetGUID: 66104518864c5184d928fca8f73e06de
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.4
+      volumeRandom: {x: 0.4, y: 0.4}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 132
+      <Clips>k__BackingField:
+      - m_AssetGUID: 2f91d55a6f5a62a428ac392346db78ad
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.35, y: 0.35}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 133
+      <Clips>k__BackingField:
+      - m_AssetGUID: f6becd5170e5115478fee4571a5c5eb9
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 0
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.6, y: 0.6}
+      useRandomPitch: 1
+      pitch: 0.97
+      pitchRandom: {x: 0.97, y: 1.03}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 134
+      <Clips>k__BackingField:
+      - m_AssetGUID: d13275c454633b14d8b81edabc78cc2b
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.6, y: 0.6}
+      useRandomPitch: 1
+      pitch: 0.97
+      pitchRandom: {x: 0.97, y: 1.03}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 135
+      <Clips>k__BackingField:
+      - m_AssetGUID: 94f1b1a8debd8504e85074f73ebc00a7
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.5, y: 0.5}
+      useRandomPitch: 1
+      pitch: 0.97
+      pitchRandom: {x: 0.97, y: 1.03}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 136
+      <Clips>k__BackingField:
+      - m_AssetGUID: 7b2ff06c6375cc44597ebc2d9745939d
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 1
+      volumeRandom: {x: 0.5, y: 0.5}
+      useRandomPitch: 1
+      pitch: 0.97
+      pitchRandom: {x: 0.97, y: 1.03}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 137
+      <Clips>k__BackingField:
+      - m_AssetGUID: d5111dc07754dcb4c96b311cb3bbb0de
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.45
+      volumeRandom: {x: 0.45, y: 0.45}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 138
+      <Clips>k__BackingField:
+      - m_AssetGUID: 79de256383fc3d54499e16a90fedd7e7
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.7
+      volumeRandom: {x: 0.45, y: 0.45}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 139
+      <Clips>k__BackingField:
+      - m_AssetGUID: 498955e166d27e94ca3e040fb6093292
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.45
+      volumeRandom: {x: 0.15, y: 0.15}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 160
+    - <Id>k__BackingField: 140
+      <Clips>k__BackingField:
+      - m_AssetGUID: df32d8258869833499ac9a09d324a310
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 985a75cf5605e4eda98653ea06b1913e
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: d11b17f30a58c42b988755640b5d9213
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.5
+      volumeRandom: {x: 0.25, y: 0.25}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.08}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 160
+    - <Id>k__BackingField: 141
+      <Clips>k__BackingField:
+      - m_AssetGUID: d077e62bf0bb5ae429f57fd90c9c9c9b
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.25
+      volumeRandom: {x: 0.25, y: 0.25}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 1, y: 1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 142
+      <Clips>k__BackingField:
+      - m_AssetGUID: f42760acdd77d6c459020ab0f9db4f30
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: db2281b9de1863f409d62f9edf69c6cf
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: a465f4e2a2f3a354f927f77994a68a08
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 1
+      volume: 1
+      volumeRandom: {x: 0.9, y: 1}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 1.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 143
+      <Clips>k__BackingField:
+      - m_AssetGUID: 304f2bf2228cba94e91cd22803e54bcf
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: c86476186f357d44eb470d68a2986520
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: f65b8caedf0c89b4c9f6ea1408f5e362
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 1
+      volume: 0.9
+      volumeRandom: {x: 0.8, y: 0.9}
+      useRandomPitch: 1
+      pitch: 0.95
+      pitchRandom: {x: 0.95, y: 1.05}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 1.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 144
+      <Clips>k__BackingField:
+      - m_AssetGUID: 89aba069c59b8604382e7e236b4bfbfe
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.2
+      volumeRandom: {x: 0.2, y: 0.2}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 1, y: 1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 145
+      <Clips>k__BackingField:
+      - m_AssetGUID: 0c0a081494a87fe448319bcba545f208
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.35, y: 0.35}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 1, y: 1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 96
+    - <Id>k__BackingField: 149
+      <Clips>k__BackingField:
+      - m_AssetGUID: 58117993c5f4347798fd4321f16d9263
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300012, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.12
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 0
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 150
+      <Clips>k__BackingField:
+      - m_AssetGUID: bbcd95258374a455e978979543c15756
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 1
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300012, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.12
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 0
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 0
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+    - <Id>k__BackingField: 163
+      <Clips>k__BackingField:
+      - m_AssetGUID: f03c9c3804cf01343babf7e08f12c929
+        m_SubObjectName:
+        m_SubObjectType:
+      <PlayOrderType>k__BackingField: 0
+      <IsPlaylist>k__BackingField: 0
+      sourceType: 0
+      <Prewarm>k__BackingField: 1
+      <PlayOnAwake>k__BackingField: 0
+      <Loop>k__BackingField: 0
+      <RandomizeStartTime>k__BackingField: 0
+      <Output>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+      <IsFullGameOnly>k__BackingField: 0
+      useRandomVolume: 0
+      volume: 0.35
+      volumeRandom: {x: 0.4, y: 0.5}
+      useRandomPitch: 1
+      pitch: 1
+      pitchRandom: {x: 0.9, y: 1.1}
+      isSpatial: 1
+      <MinDistance>k__BackingField: 0.5
+      <MaxDistance>k__BackingField: 5
+      <Rolloff>k__BackingField: 0
+      <Priority>k__BackingField: 128
+  <MainAudioSourcePrefab>k__BackingField:
+    m_AssetGUID: e7debde92c03a47d0be9d21a81c7a353
+    m_SubObjectName:
+    m_SubObjectType:
+  <SoundEffectPrefab>k__BackingField:
+    m_AssetGUID: 366ad8f76baf5412b8c9c572d1488652
+    m_SubObjectName:
+    m_SubObjectType:
+  <SoundVoicePrefab>k__BackingField:
+    m_AssetGUID: bf608a69ee9f247c5b5800d5f7c3f033
+    m_SubObjectName:
+    m_SubObjectType:
+  <MuteAllSounds>k__BackingField: 0
+  <Mixer>k__BackingField: {fileID: 24100000, guid: b10383682195346439aed8c215d7e939, type: 2}
+  <MainSourceOutput>k__BackingField: {fileID: 24300000, guid: b10383682195346439aed8c215d7e939, type: 2}
+  <MixerVolumes>k__BackingField:
+  - <Setting>k__BackingField: 1
+    <ExposedParameter>k__BackingField: MasterVolume
+  - <Setting>k__BackingField: 2
+    <ExposedParameter>k__BackingField: MusicVolume
+  - <Setting>k__BackingField: 3
+    <ExposedParameter>k__BackingField: EffectsVolume
+  - <Setting>k__BackingField: 4
+    <ExposedParameter>k__BackingField: AmbienceVolume

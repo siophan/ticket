@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_pl
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760564
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: Jej monetka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: Jej monetka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: Szerokość 16 mm, dwa przejścia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: Prezent od jego córki i jedyne narzędzie, z jakim zaczynasz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: Szczęście I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: Szczęście I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: Szczęście {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15085854720
+    m_Localized: Klasa losu rozstrzyga się w chwili, gdy go bierzesz. Dzięki szczęściu losy co najmniej rzadkie trafiają się częściej.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: Szczęście II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: Szczęście II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: Szczęście {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15090049024
+    m_Localized: Mniej zwykłych, więcej koniczyn i diamentów.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: Szczęście III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: Szczęście III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: Szczęście {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15094243331
+    m_Localized: Lepsze szanse przy każdym losie, który bierzesz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: Szczęście IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: Szczęście IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: Szczęście {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15094243335
+    m_Localized: Legendarne gwiazdy przestają być gratką raz na sesję.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: Szczęście V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: Szczęście V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: Szczęście {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15098437634
+    m_Localized: Najlepsze szanse, jakie mogą dać losy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: Klucz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: Klucz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: Szerokość {0} mm, wystarczy jedno przejście
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15098437638
+    m_Localized: Stary klucz zdrapuje folię za jednym przejściem zamiast dwóch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: Łyżka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: Łyżka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: Szerokość {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15102631938
+    m_Localized: Dwa razy szersza od klucza, więc każdy los wymaga mniej pociągnięć.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: Metalowa karta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: Metalowa karta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: Szerokość {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15102631942
+    m_Localized: Dwa razy szersza od łyżki, więc los wymaga tylko dwóch, trzech pociągnięć.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: Głębokie kieszenie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: Głębokie kieszenie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: Możesz nosić {0} {0:plural:los|losy|losów|losu}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15102631946
+    m_Localized: Miejsce na więcej zdrapanych losów, więc rzadziej wracasz do maszyn.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: Głębsze kieszenie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: Głębsze kieszenie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: Możesz nosić {0} {0:plural:los|losy|losów|losu}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15102631950
+    m_Localized: Miejsce na jeszcze więcej przed powrotem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: Bezdenne kieszenie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: Bezdenne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: Możesz nosić {0} {0:plural:los|losy|losów|losu}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15106826240
+    m_Localized: Miejsce na pokaźny łup przy każdym kursie.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: Torba na ramię
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: Torba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: Możesz nosić {0} {0:plural:los|losy|losów|losu}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15106826244
+    m_Localized: Torba na największe łupy, więc do maszyn wracasz jeszcze rzadziej.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: Druga maszyna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: Maszyna II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: 'Działające maszyny: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15106826248
+    m_Localized: Z podłogi holu wyłania się drugi skaner i zaczyna przyjmować losy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: Trzecia maszyna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: Maszyna III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: 'Działające maszyny: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15106826252
+    m_Localized: Wyłania się trzeci skaner.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: Czwarta maszyna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: Maszyna IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: 'Działające maszyny: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15115214851
+    m_Localized: Wyłania się czwarty skaner.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: Piąta maszyna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: Maszyna V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: 'Działają wszystkie maszyny: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15115214855
+    m_Localized: Ostatni z pięciu skanerów w holu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: Szybkie skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: Szybkie skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: Skan trwa {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15115214859
+    m_Localized: Każda maszyna skanuje los szybciej.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: Szybsze skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: Szybsze skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: Skan trwa {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15119409155
+    m_Localized: Znów szybciej.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: Najszybsze skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: Najszybsze skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: Skan trwa {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15119409159
+    m_Localized: Jeszcze szybciej.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: Błyskawiczne skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: Błyskawiczne skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: Skan trwa {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15119409163
+    m_Localized: Najszybsze skanowanie, na jakie stać hol.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: Dłuższe kolejki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: Dłuższe kolejki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: '{0} {0:plural:los|losy|losów|losu} na maszynę'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15123603457
+    m_Localized: Każda maszyna mieści więcej czekających losów, więc przy jednej wizycie oddasz ich więcej.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: Wachlarz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: Wachlarz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: Jedno kliknięcie zdziera folię z całej garści
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: Losy wzięte naraz rozkładają się w wachlarz, a jedno kliknięcie Ostrzem zdziera folię ze wszystkich.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: Ostrze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: Ostrze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: Jedno kliknięcie zdziera całą folię
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'Koniec z pociągnięciami: dotknij folii raz, a cała zejdzie.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: Cały stos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: Cały stos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: Jedno kliknięcie wysyła cały stos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: Losy lecą do każdego wolnego miejsca w zasięgu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: Szczęśliwy błysk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: Szczęśliwy błysk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: Błyszczące losy są co najmniej rzadkie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: Naraz błyszczy tylko jeden los w pobliżu. Warto po niego sięgnąć, nawet jeśli trzeba się wspiąć.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: Koniec złej passy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: Koniec złej passy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: Nigdy więcej niż {0} {0:plural:zwykły|zwykłe|zwykłych|zwykłego} z rzędu
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15127797771
+    m_Localized: Po serii zwykłych następny los jest co najmniej rzadki.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: Pole ×{0} na bębnie
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15127797775
+    m_Localized: Jedno pole ×1 na bębnie skanerów zmienia się w jackpot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: Wielki jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: Wielki jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: Jackpot rośnie do ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15131992064
+    m_Localized: Największe pole na bębnie się podwaja.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: Garść losów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: Garść losów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: '{0} {0:plural:los|losy|losów|losu} naraz'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15131992068
+    m_Localized: Jedno kliknięcie w stertę zgarnia kilka losów. Każdy zdrapany los sam wpada ci do kieszeni, a w górę unosi się następny.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: Naręcze losów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: Naręcze losów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: '{0} {0:plural:los|losy|losów|losu} naraz'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15136186369
+    m_Localized: Każde kliknięcie w stertę zgarnia więcej losów leżących wokół na wierzchu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: Góra losów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: Góra losów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: '{0} {0:plural:los|losy|losów|losu} naraz'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15140380674
+    m_Localized: Z każdym kliknięciem w stertę unosi się jeszcze więcej losów z wierzchu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: Złoty skrobak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: Złoty skrobak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: '{0} naraz, wszystkie jednym pociągnięciem'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15140380678
+    m_Localized: Nagroda za pracę własnych rąk. Odblokowuje się, gdy masz już każde ulepszenie z rzędów Spacer, Kieszenie, Garście i Narzędzia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: Buty do biegania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: Buty do biegania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: 'Bieg z Shiftem: {0} m/s'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15144574976
+    m_Localized: Na początku tylko chodzisz. Buty do biegania pozwalają biec z wciśniętym Shiftem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: Lekki krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: Lekki krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: Chodzisz i biegasz o 15% szybciej
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: Chód przyspiesza z 3,5 do 4 m/s, a bieg z 6 do 6,9 m/s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: Długi krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: Długi krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: 'Bieg: {0} m/s'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15144574984
+    m_Localized: Nawet najdłuższe kursy przez salę się skracają.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: Krupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: Krupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} {0:plural:krupier|krupierów|krupierów|krupiera}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15148769283
+    m_Localized: Zbiera, zdrapuje i dostarcza losy za ciebie.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: Drugi krupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: Krupier II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} {0:plural:krupier|krupierów|krupierów|krupiera}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15152963585
+    m_Localized: Czwarty krupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: Krupier IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} {0:plural:krupier|krupierów|krupierów|krupiera}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15152963588
+    m_Localized: Piąty krupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: Krupier V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} {0:plural:krupier|krupierów|krupierów|krupiera}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15152963591
+    m_Localized: Zwinne ręce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: Zwinne ręce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: Zbieranie i zdrapywanie ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15152963594
+    m_Localized: Duże tace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: Duże tace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: '{0} {0:plural:los|losy|losów|losu} na kurs'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15157157890
+    m_Localized: Mniej kursów do maszyn.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: Potrójna moc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: Potrójna moc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 krupierów, wszyscy ×{0} szybsi
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 15157157894
+    m_Localized: Złote bębny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: Złote bębny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: Każdy skan wypłaca podwójnie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: Bębny we wszystkich pięciu skanerach złocą się, a każde pole się podwaja.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: Pani Fortuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: Pani Fortuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: Koniec ze zwykłymi losami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Każdy los jest rzadki, epicki lub legendarny.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: Hurtowe skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: Hurtowe skany
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: Maszyna skanuje całą kolejkę naraz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Każda maszyna skanuje za jednym razem wszystko, co w niej czeka, i od razu za wszystko płaci.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: Pełna załoga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: Pełna załoga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 krupierów, wszyscy jeżdżą ×{0} szybciej
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 8377438017937408
+    m_Localized: Buty wspinaczkowe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: Buty wspinaczkowe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: 'Skok: {0} m'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  - m_Id: 8377438122795008
+    m_Localized: Idź prosto na stertę, a wespniesz się na nią.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: Jej monetka trafia do twojej kieszeni.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: Klucz trafia do twojej kieszeni.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'Klucz: jedno przejście zamiast dwóch.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: Łyżka trafia do twojej kieszeni.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'Łyżka: dwa razy szersza od klucza.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: Metalowa karta trafia do twojej kieszeni.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'Metalowa karta: dwa razy szersza od łyżki.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: Ostrze trafia do twojej kieszeni.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'Ostrze: jedno kliknięcie zdziera całą folię.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'Złoty skrobak: {0} naraz, wszystkie jednym pociągnięciem.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760564
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760564
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

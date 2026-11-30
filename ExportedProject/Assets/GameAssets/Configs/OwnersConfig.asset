@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75f0729441a5b4681cce76e17ec14701, type: 3}
+  m_Name: OwnersConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 01000000020000000300000004000000
+    valueData:
+    - <Mask>k__BackingField: {fileID: 2800000, guid: 2620f09053e708c4389222c3967b4141, type: 3}
+    - <Mask>k__BackingField: {fileID: 2800000, guid: 2b512ce0c22874e4d9645f48e7709e67, type: 3}
+    - <Mask>k__BackingField: {fileID: 2800000, guid: b060ab20d59331544a1c26efaf5ac57f, type: 3}
+    - <Mask>k__BackingField: {fileID: 2800000, guid: 853a0f9255a45cc49b183aaa013a7437, type: 3}

@@ -1,0 +1,2059 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 932971380af23d8fbc07ca659e3fa5b0, type: 3}
+  m_Name: InputGlyphsConfig
+  m_EditorClassIdentifier:
+  <Glyphs>k__BackingField:
+  - <ControlPath>k__BackingField: '<Keyboard>/escape'
+    <Label>k__BackingField: ESC
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216721911808
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8e1dea8acf3d1404390e4d4784279fcf, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/space'
+    <Label>k__BackingField: SPACE
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106112
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 6b1b4afa8ace59c4eb391177681298c8, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/enter'
+    <Label>k__BackingField: ENTER
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106113
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8c398dd51c565384c946cec80664e47b, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/tab'
+    <Label>k__BackingField: TAB
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106114
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: fc9b67af311e18d4e89c6a5f84c417d2, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/backquote'
+    <Label>k__BackingField: '`'
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0eafd61989e32114db366948778849eb, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/quote'
+    <Label>k__BackingField: ''''
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 77745e32fc73f344d994275edf0d8b80, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/semicolon'
+    <Label>k__BackingField: ;
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f8dfd6ac623303940b42f1a6971a439e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/comma'
+    <Label>k__BackingField: ','
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 33dbcba17264ce14181e12921b936d92, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/period'
+    <Label>k__BackingField: .
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ff7aee0d461a40a469c3cbcca4d0e538, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/slash'
+    <Label>k__BackingField: /
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d06d635d453dcfe4d97025f614bb8582, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/backslash'
+    <Label>k__BackingField: \
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 11b4a1b3667ef8447aa64c4b7aabb858, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftBracket'
+    <Label>k__BackingField: '['
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 9b2c71ee8c4e0f444ba303f71d21f9a5, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightBracket'
+    <Label>k__BackingField: ']'
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 3efdd68788920d8439cc6c4a48c93b01, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/minus'
+    <Label>k__BackingField: −
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ffbae39d39f3ce34f868ec267af14712, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/equals'
+    <Label>k__BackingField: =
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8368d09223185aa4bae2486fdc6c9398, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/upArrow'
+    <Label>k__BackingField: up
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106115
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8d7fdb5787167fc4e9b0d9cb10780936, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/downArrow'
+    <Label>k__BackingField: down
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106116
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7ef7dc99af363da44ac1f4ddff17da2a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftArrow'
+    <Label>k__BackingField: left
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106117
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a772e9d3810a99b4582af0b97ff1f988, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightArrow'
+    <Label>k__BackingField: right
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106118
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 903ba13a3176e3b449bb240cb1ddf81c, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/a'
+    <Label>k__BackingField: A
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0441003db19a06f4884993f925e0d1a5, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/b'
+    <Label>k__BackingField: B
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0a3f88b53b7cdf1499ee7773eb37b14f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/c'
+    <Label>k__BackingField: C
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e83536457f1f3bb4bbfcdfbec3ac3bef, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/d'
+    <Label>k__BackingField: D
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 3d1ec1d8c118f464888de93aa1e72743, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/e'
+    <Label>k__BackingField: E
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: b7c0a2bc04a24ac49802cbf4029452fd, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f'
+    <Label>k__BackingField: F
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 59c4daeed4e43d34bb0552028c6c5381, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/g'
+    <Label>k__BackingField: G
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a2fd16acfdb5dd147aacd7a88fd390ee, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/h'
+    <Label>k__BackingField: H
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 011176681ccf5794f90db0fa8f32a3d8, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/i'
+    <Label>k__BackingField: I
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7a17a0b51794c8843bb375d704a5be7d, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/j'
+    <Label>k__BackingField: J
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 601357dfdc067d443ad4bbe0033ce79f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/k'
+    <Label>k__BackingField: K
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d8c7c736c4dd58649bffda53f61133b6, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/l'
+    <Label>k__BackingField: L
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 56026db04d2484a40af68818c69fbe2e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/m'
+    <Label>k__BackingField: M
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: fbcb3ea7269c14547b41273edbc738e3, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/n'
+    <Label>k__BackingField: N
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d3f884663427e7b4a834a76a847cddce, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/o'
+    <Label>k__BackingField: O
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e53cb6f3397a9544e8d9c0726d2e20d9, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/p'
+    <Label>k__BackingField: P
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f1cbbe2ae1d810c458174199e4cdc9ee, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/q'
+    <Label>k__BackingField: Q
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 6cd0f93ad5076114cb27915b233f8fed, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/r'
+    <Label>k__BackingField: R
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c79b190094857fc4bb3693942927ffc3, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/s'
+    <Label>k__BackingField: S
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: acf53f2ee681c70439062c3711f4c40e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/t'
+    <Label>k__BackingField: T
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c14cec3af9b4a6645bc5458c641ef914, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/u'
+    <Label>k__BackingField: U
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 23852b9afe4dc8649bf1fb7ed95c6c61, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/v'
+    <Label>k__BackingField: V
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 444b3b2bd9791b346a8cf85bda302bee, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/w'
+    <Label>k__BackingField: W
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f450149f5ada1984e999e4564a905ed8, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/x'
+    <Label>k__BackingField: X
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ce67bb8a73d55534ba03862575571275, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/y'
+    <Label>k__BackingField: Y
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c9fcb9a7655e69549a357d50a8724ae1, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/z'
+    <Label>k__BackingField: Z
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e8a0bb2a5b06c2143b19c06dc88ca65a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/1'
+    <Label>k__BackingField: 1
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 063ceeea63126304fb8d98f5888f3641, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/2'
+    <Label>k__BackingField: 2
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: b35b8e2049ddede499eb62996cf77ef8, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/3'
+    <Label>k__BackingField: 3
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8c07e50d30efbb1488649b846f0b46f9, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/4'
+    <Label>k__BackingField: 4
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e2aae44a38f47f74497e0e70ed565950, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/5'
+    <Label>k__BackingField: 5
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 34bf9d793438c834bafb362a89ebac3d, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/6'
+    <Label>k__BackingField: 6
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 6f669b3e43122154492adfe7b84788d4, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/7'
+    <Label>k__BackingField: 7
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 36e809b73b0305248970d3f375678fd6, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/8'
+    <Label>k__BackingField: 8
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 54f3c905deeb30748bf7ba55c5fcaf3a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/9'
+    <Label>k__BackingField: 9
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f55e5b3eadb3f1b4596fa7a021843965, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/0'
+    <Label>k__BackingField: 0
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 99a5c816e05b49a40bf7a53ec4b55055, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftShift'
+    <Label>k__BackingField: SHIFT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216730300416
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: b2b55e4c3d0116442bfd926b1824d9bb, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightShift'
+    <Label>k__BackingField: SHIFT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216730300416
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0903801d93fec214198c01a4213c9b7f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftAlt'
+    <Label>k__BackingField: ALT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494720
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 131501820dba24c459eda33efae86ae2, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightAlt'
+    <Label>k__BackingField: ALT GR
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494721
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e24ca8ca4c4428142b9d3a7ce9d013bc, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftCtrl'
+    <Label>k__BackingField: CTRL
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494722
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: be160a7dc8f57d64e913e6018e3b5699, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightCtrl'
+    <Label>k__BackingField: CTRL
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494722
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 85ea9a0733403274faf33ff7234b442f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftMeta'
+    <Label>k__BackingField: META
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e502a78b5eed5ca4daa277bc4581c98d, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightMeta'
+    <Label>k__BackingField: META
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f9334a6919dbc8b4abf807a9fad2e13c, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/contextMenu'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 600958b877fe1e7418b1683bdf279fb0, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/backspace'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: af0361723a86c7943afbef12af35a747, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/pageDown'
+    <Label>k__BackingField: PG DN
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494723
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: bef209c834da2a0438cc7edb95e164a2, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/pageUp'
+    <Label>k__BackingField: PG UP
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494724
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a6b49625ab509e1419a814debfea97fd, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/home'
+    <Label>k__BackingField: HOME
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494725
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: cc31fe024a5705d47921c0807f8d6b82, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/end'
+    <Label>k__BackingField: END
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689024
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a85ae41959ba1374daccb643c85ec126, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/insert'
+    <Label>k__BackingField: INS
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689025
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 598016dfe1573dd45b6daa599936b41c, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/delete'
+    <Label>k__BackingField: DEL
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689026
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d49d9ccfabfd99d45820c24998ce7a4b, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/capsLock'
+    <Label>k__BackingField: CAPS
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689027
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 67ced41fae2907b42b0ead59190bc9d8, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numLock'
+    <Label>k__BackingField: NUM
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 90c8dab953b45a54da3f89196c690673, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/printScreen'
+    <Label>k__BackingField: PRT SC
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689028
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ef0691cafd6f7e240a2815cb1f328718, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/scrollLock'
+    <Label>k__BackingField: SCR LK
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689029
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7143a0e541fb7704d98fdb2f81dafdb8, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/pause'
+    <Label>k__BackingField: PAUSE
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216738689030
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 02e8295fc862e1042b7f8859fa435b8d, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadEnter'
+    <Label>k__BackingField: ENTER
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216726106113
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e0ca622d91566434e8e6890aef0d90a4, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadDivide'
+    <Label>k__BackingField: /
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 9c024285c27f5bc459a05e62ff68a975, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadMultiply'
+    <Label>k__BackingField: ×
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 4d4ee8915dec8274390e5afc8d4ad091, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadPlus'
+    <Label>k__BackingField: +
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f4793e94525bb004facc0b71859d14db, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadMinus'
+    <Label>k__BackingField: −
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ce2d3cce0f47f05429e4d2623876e94e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadPeriod'
+    <Label>k__BackingField: .
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: be4b4c4e9b164a84d81df08afe29ffad, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpadEquals'
+    <Label>k__BackingField: =
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: eca36eddd6bf88441acd5db97fb58203, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad1'
+    <Label>k__BackingField: 1
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 28ec5c96076a6384d856d3bffc66ecca, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad2'
+    <Label>k__BackingField: 2
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f8880002d42b02f44b0405f0292b409a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad3'
+    <Label>k__BackingField: 3
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 20624debaa8ba8a488b4686ce95739e1, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad4'
+    <Label>k__BackingField: 4
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1ff97a269da4aa84b8d7d4990935f0aa, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad5'
+    <Label>k__BackingField: 5
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f0feac168bdb7114f874cda2d760d644, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad6'
+    <Label>k__BackingField: 6
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c448872259f64ae4394add46f6c16ec5, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad7'
+    <Label>k__BackingField: 7
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: cdd63997fe4b4b34fa0073975536562c, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad8'
+    <Label>k__BackingField: 8
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e4047d6b41d46cd41973bb2611714692, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad9'
+    <Label>k__BackingField: 9
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: b6a124bbcf9ac6e4d89e5c47658d7e02, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/numpad0'
+    <Label>k__BackingField: 0
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0bad3ce0fb04a814bb9f7f609b9def8f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f1'
+    <Label>k__BackingField: F1
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: feb78cb01bde696478bcdc9986f8ef10, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f2'
+    <Label>k__BackingField: F2
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d1bf8befef830b0489a60e5873190a10, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f3'
+    <Label>k__BackingField: F3
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: aa67e5071939a0f41ab16b7cc94df437, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f4'
+    <Label>k__BackingField: F4
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ea34f73e62ea4274b83705ff9dae604a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f5'
+    <Label>k__BackingField: F5
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: b2742e9baed601048b2f1ad118b9c40c, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f6'
+    <Label>k__BackingField: F6
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: cd21e5bbca0ac10488513ce27d5e6c26, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f7'
+    <Label>k__BackingField: F7
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e1626ef574575af478379354e3c90352, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f8'
+    <Label>k__BackingField: F8
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ad2451a08188bc541b3948323879781a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f9'
+    <Label>k__BackingField: F9
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: f066f0a9242570840a8ebb1198453e55, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f10'
+    <Label>k__BackingField: F10
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 4d8dc5f81a9005b4ebc853487dd65086, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f11'
+    <Label>k__BackingField: F11
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7048aa28d78b33645898f5b25ada3009, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f12'
+    <Label>k__BackingField: F12
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 9ef2d8f9b0c1f9942be3224281958bc7, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/OEM1'
+    <Label>k__BackingField: OEM 1
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 38839822e9ec8da4eb98bef4e622c7d9, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/OEM2'
+    <Label>k__BackingField: OEM 2
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: dd538df527fc04e4aa158e13a268c904, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/OEM3'
+    <Label>k__BackingField: OEM 3
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5816ccb4ebe655d4ab54a7a207ac15ac, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/OEM4'
+    <Label>k__BackingField: OEM 4
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2b72a4ef65a053b47942a8dbe578a38d, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/OEM5'
+    <Label>k__BackingField: OEM 5
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 9a8d09ac4d9262e4483fea46a35ae967, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f13'
+    <Label>k__BackingField: F13
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e76c9d8f362e0f840bf1be600542539e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f14'
+    <Label>k__BackingField: F14
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d719ce6c5d636d7488147180c63c553e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f15'
+    <Label>k__BackingField: F15
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a46ba61651a17754aae9bd8793a5f558, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f16'
+    <Label>k__BackingField: F16
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5d292b27d117ab7439e47e67aa64671a, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f17'
+    <Label>k__BackingField: F17
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 106698d5e21b55f4ab12a31d39215e85, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f18'
+    <Label>k__BackingField: F18
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 6ad18f4930e8c7e43b5f19ade51a98f1, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f19'
+    <Label>k__BackingField: F19
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c1f1e222fe3af5c4a8e5864c3985af78, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f20'
+    <Label>k__BackingField: F20
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e579bd5d682e16f43b111e3c1e854677, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f21'
+    <Label>k__BackingField: F21
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7d230ebc0fa768148a3d978e7ad8e332, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f22'
+    <Label>k__BackingField: F22
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7c22e9a580d5e634dbb9b8ead427dd5f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f23'
+    <Label>k__BackingField: F23
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1890adf9e54778f41a2344b7975dcb3c, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/f24'
+    <Label>k__BackingField: F24
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7a6e65eb16041954ea31fd205a6ef165, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/mediaPlayPause'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: cb9bff039dcaab4479580a20448b41f5, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/mediaRewind'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c8668be59998c744d9e805a08e63e783, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/mediaForward'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 67406f2e3d12cfa49b28c9a30e39a01f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/anyKey'
+    <Label>k__BackingField: ANY
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: ce900341c31e65b4aac7ff500adbe98f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/shift'
+    <Label>k__BackingField: SHIFT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216730300416
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 18f8979b50683df47bb963f34a8d285e, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/ctrl'
+    <Label>k__BackingField: CTRL
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494722
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 3f4ea75edb2a41a408c517648d0f31fc, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/alt'
+    <Label>k__BackingField: ALT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494720
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7b61d471b92999743b8050833018acb5, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftMeta'
+    <Label>k__BackingField: CMD
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216747077632
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 728497c6cd18d2e4a93e70ad4ca607c2, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightMeta'
+    <Label>k__BackingField: CMD
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216747077632
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 926520fc7793fc8428aa81f2d549e1c2, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftAlt'
+    <Label>k__BackingField: OPT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216751271936
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: c785610b71bb0464196d2c9b70b6bffb, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightAlt'
+    <Label>k__BackingField: OPT
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216751271936
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 48a439a8b80ed4340a43a0ad80a3123f, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/leftMeta'
+    <Label>k__BackingField: SYS
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 414659bd5d305a34cb0993f7281228d3, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightMeta'
+    <Label>k__BackingField: SYS
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 58f1b231455b0f74798758f02ee2ec07, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/rightAlt'
+    <Label>k__BackingField: ALT GR
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+      m_TableEntryReference:
+        m_KeyId: 47216734494721
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5fb8fe1dfd6c6d648857de5431a9a7ae, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/IMESelected'
+    <Label>k__BackingField: IME
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1637a558c21871c40bd322b250212c55, type: 2}
+  - <ControlPath>k__BackingField: '<Keyboard>/contextMenu'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: d4994da6d7c18514989e675622883887, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/leftButton'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 3991b3b173a729746807352e1a8648b3, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/rightButton'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1c6f5c5e5ebff1843a1777f08da2d8bf, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/middleButton'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a74558ac6a7589247bbb28f8aba6e129, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/backButton'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: a2a24a39c18c96a47999b7de1f4edef3, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/forwardButton'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 4669d84ccc71f174db48c1d85f85a597, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/scroll/up'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 36b125166d4420644b9fdddc506da25e, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/scroll/down'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: eb5fac941d140c14c8b522ca0ac0d92a, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/scroll'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 6b033ac649e963a48a742a1fe56df566, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/delta'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e37594f485e834e49bcb47e73c53e9e4, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/position'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: e37594f485e834e49bcb47e73c53e9e4, type: 2}
+  - <ControlPath>k__BackingField: '<Mouse>/press'
+    <Label>k__BackingField:
+    <LocalizedLabel>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: de22041976441b74eabc73dfb029b056, type: 2}
+  <GamepadGlyphs>k__BackingField:
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/buttonSouth'
+    <Icon>k__BackingField: {fileID: 21300000, guid: dabcfdad087fec948a94af1eebf79858, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/buttonEast'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2b7b6e4842e2ca9498cbf061104c428e, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/buttonWest'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 37fd158eac7d3b54197ac09cd7cc2b31, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/buttonNorth'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 692a10b9f72c0e84588ff936338451df, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftShoulder'
+    <Icon>k__BackingField: {fileID: 21300000, guid: f67fb57589e9c7740bccb89d2336b2bd, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightShoulder'
+    <Icon>k__BackingField: {fileID: 21300000, guid: d7a9ac69ddb429848a3b61db54e67524, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftTrigger'
+    <Icon>k__BackingField: {fileID: 21300000, guid: f5670958f484126408ff94b63fb5b8c5, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightTrigger'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1cc4aa4402304d947a9b96827bf6c13c, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftStickPress'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2533f83ad742c3f4e9f85cd6916e98be, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightStickPress'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 90400e1a1f75bc345aaac5214b88c472, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/start'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 020da794938104945bf62918280e7f52, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/select'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5a10b890e382dd140b5c1a5029349e27, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/dpad'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1611ea43e9498d34db341c5c60a5dbda, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2552c92bface75046824d7cd68cc8198, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 095d2b16695920a429f69fc19a0ec63c, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fe9c443c27a3f0a4a950f783476cfc96, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: ea13793697d6fb849bc9bebd93492329, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 472349098c2a0274bb8ba7ce2a2e70e4, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0093e745b6af80a409dd3d21dcb1a8f1, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5b519ae72dc9c6a4885ef009e97da5df, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fc72ab9b90b070843b8ac1e0498f9e8c, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 625055fef269c774bbf190660411fc65, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8e640377799d20c408e9f1a75921c63b, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 83f72b9509c97e44590efa219a29c279, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: c3e978f554dbf9448ba900e9292036bc, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: e4731c72ee725e0439aa14c943816225, type: 2}
+  - <Style>k__BackingField: 0
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 782c05ba4c51fdc44ad15ce2076c4fab, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/buttonSouth'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 52f16e1e0028df24885c5489d6edb57d, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/buttonEast'
+    <Icon>k__BackingField: {fileID: 21300000, guid: d401ec92f9dbcb54f81aa1cb8a364582, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/buttonWest'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0c635a30929a3334da08174ecc8a8214, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/buttonNorth'
+    <Icon>k__BackingField: {fileID: 21300000, guid: b5922781c689ee9479838aeddb547ca7, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftShoulder'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0ff7b2379c5c49142bfb5c47f38fd886, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightShoulder'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7625597002ef21149adbf476201f44d4, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftTrigger'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 825cb2a2bf0e752458579c6e63b318a3, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightTrigger'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5cdd27b0df1acc34688cff6c63ccc55b, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftStickPress'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 98a4f3c5db46b9747b2b11ebd461089d, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightStickPress'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 48480f50e8790f445b0159cc04eacf36, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/start'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 83708d33f4ebcb240960e5bda9b222b2, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/select'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 376dbddf849a4284f8a63306055e03b8, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<DualShockGamepad>/touchpadButton'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5f80e66415a14144e902c81114e2ac95, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/dpad'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1611ea43e9498d34db341c5c60a5dbda, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2552c92bface75046824d7cd68cc8198, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 095d2b16695920a429f69fc19a0ec63c, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fe9c443c27a3f0a4a950f783476cfc96, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: ea13793697d6fb849bc9bebd93492329, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 472349098c2a0274bb8ba7ce2a2e70e4, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0093e745b6af80a409dd3d21dcb1a8f1, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5b519ae72dc9c6a4885ef009e97da5df, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fc72ab9b90b070843b8ac1e0498f9e8c, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 625055fef269c774bbf190660411fc65, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8e640377799d20c408e9f1a75921c63b, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 83f72b9509c97e44590efa219a29c279, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: c3e978f554dbf9448ba900e9292036bc, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: e4731c72ee725e0439aa14c943816225, type: 2}
+  - <Style>k__BackingField: 1
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 782c05ba4c51fdc44ad15ce2076c4fab, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/buttonSouth'
+    <Icon>k__BackingField: {fileID: 21300000, guid: db61674337072cd44967034749a5ffe6, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/buttonEast'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 43861194896ce2e46b13970d43d2b8b5, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/buttonWest'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8c6bb3d39d68a8b47827260103626e27, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/buttonNorth'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 96e6a4b1fc8e9ab45aab00360b218cf6, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftShoulder'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0b062708c1159de41942495d35274657, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightShoulder'
+    <Icon>k__BackingField: {fileID: 21300000, guid: d520b2c7b8914a444973e13267e141b6, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftTrigger'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 9384ba8365bbd8247a000ea78ff8bdb0, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightTrigger'
+    <Icon>k__BackingField: {fileID: 21300000, guid: c29f5f3a8568f534f84fd07970153c18, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftStickPress'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 76cb6e1969dfaf942a1c1d82878b8176, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightStickPress'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 30c3d358ac866ec468ceb207559562b4, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/start'
+    <Icon>k__BackingField: {fileID: 21300000, guid: ce46d161380a12242b48a2f952184daf, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/select'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fce562b941215ce46af7f5f3493fe824, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<SwitchProControllerHID>/home'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 6a5554d26f687734eb3444db29450464, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<SwitchProControllerHID>/capture'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7b9aa49ea1b112642a68ca885e1c8b20, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/dpad'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1611ea43e9498d34db341c5c60a5dbda, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2552c92bface75046824d7cd68cc8198, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 095d2b16695920a429f69fc19a0ec63c, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fe9c443c27a3f0a4a950f783476cfc96, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/dpad/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: ea13793697d6fb849bc9bebd93492329, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 472349098c2a0274bb8ba7ce2a2e70e4, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0093e745b6af80a409dd3d21dcb1a8f1, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5b519ae72dc9c6a4885ef009e97da5df, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: fc72ab9b90b070843b8ac1e0498f9e8c, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/leftStick/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 625055fef269c774bbf190660411fc65, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8e640377799d20c408e9f1a75921c63b, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/up'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 83f72b9509c97e44590efa219a29c279, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/down'
+    <Icon>k__BackingField: {fileID: 21300000, guid: c3e978f554dbf9448ba900e9292036bc, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/left'
+    <Icon>k__BackingField: {fileID: 21300000, guid: e4731c72ee725e0439aa14c943816225, type: 2}
+  - <Style>k__BackingField: 2
+    <ControlPath>k__BackingField: '<Gamepad>/rightStick/right'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 782c05ba4c51fdc44ad15ce2076c4fab, type: 2}
+  references:
+    version: 2
+    RefIds: []

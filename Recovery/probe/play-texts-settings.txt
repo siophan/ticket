@@ -1,0 +1,150 @@
+    char0='打' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=19 ci.scale=0.2969 glyphRect=61x59 metrics=60.21875x58.54688 glyphScale=1 elemScale=1 bl=(72.14, -9.06, 0.00) tr=(90.76, 9.06, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/PrivacyPolicy/Button/Label
+    screen=(1470,-243)-(1690,-202) rect=(220.00, 40.00) lossy=0.001 font=Literata-Regular SDF size=19 auto=False [18..72] overflow=Overflow canvasScale=1 text="打开"
+    char0='画' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=62x61 metrics=60.73438x59.70313 glyphScale=1 elemScale=1 bl=(-146.77, -11.66, 0.00) tr=(-123.06, 11.66, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/VideoSettingsTab/Label
+    screen=(216,762)-(510,814) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="画面"
+    char0='动' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=62x61 metrics=60.79688x60.23438 glyphScale=1 elemScale=1 bl=(-302.30, -12.77, 0.00) tr=(-276.59, 12.72, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/MotionBlur/Label
+    screen=(590,-46)-(1195,33) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="动态模糊"
+    char0='v' asset=SpaceMono-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.48 ci.pointSize=10 ci.scale=0.125 glyphRect=41x40 metrics=40x39.6875 glyphScale=1 elemScale=1 bl=(0.39, 3.45, 0.00) tr=(5.71, 8.73, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/VersionTag
+    screen=(24,15)-(354,42) rect=(220.00, 18.00) lossy=0.002 font=SpaceMono-Regular SDF size=10 auto=False [18..72] overflow=Overflow canvasScale=1 text="v1.0 | 试玩版"
+    char0='一' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=12 ci.scale=0.1875 glyphRect=59x8 metrics=58.29688x7.421875 glyphScale=1 elemScale=1 bl=(-64.22, -0.65, 0.00) tr=(-52.82, 1.21, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/TitleBlock/Tagline/Text
+    screen=(540,639)-(1380,669) rect=(560.00, 20.00) lossy=0.002 font=SpaceMono-Regular SDF size=12 auto=False [18..72] overflow=Overflow canvasScale=1 text="一张不落，全部刮开"
+    char0='试' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=11 ci.scale=0.1719 glyphRect=61x60 metrics=59.76563x59.26563 glyphScale=1 elemScale=1 bl=(7.41, -5.98, 0.00) tr=(18.12, 4.63, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoBadge/Label
+    screen=(935,585)-(1016,621) rect=(54.00, 24.00) lossy=0.002 font=SpaceMono-Regular SDF size=11 auto=False [18..72] overflow=Overflow canvasScale=1 text="试玩版"
+    char0='开' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=61x60 metrics=60.28125x58.875 glyphScale=1 elemScale=1 bl=(-19.75, -9.59, 0.00) tr=(-0.13, 9.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/MotionBlur/State
+    screen=(1638,-26)-(1690,14) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="开"
+    char0='恢' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=19 ci.scale=0.2969 glyphRect=62x59 metrics=60.60938x58.60938 glyphScale=1 elemScale=1 bl=(34.12, -8.99, 0.00) tr=(52.86, 9.16, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/Header/ResetButton/Label
+    screen=(1470,842)-(1690,878) rect=(220.00, 36.00) lossy=0.001 font=Literata-Regular SDF size=19 auto=False [18..72] overflow=Overflow canvasScale=1 text="恢复默认"
+    char0='游' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=42 ci.scale=0.6563 glyphRect=62x61 metrics=61.10938x60.21875 glyphScale=1 elemScale=1 bl=(0.36, -53.03, 0.00) tr=(42.10, -11.87, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/Header/Title
+    screen=(590,828)-(1350,884) rect=(760.00, 56.00) lossy=0.001 font=Cinzel-Bold SDF size=42 auto=False [18..72] overflow=Overflow canvasScale=1 text="游戏设置"
+    char0='加' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=18 ci.scale=0.2813 glyphRect=60x59 metrics=59.1875x58.29688 glyphScale=1 elemScale=1 bl=(-35.85, 15.46, 0.00) tr=(-18.51, 32.56, 0.00) atlas=1024x1024
+Bootstraper/LoadingCurtain/Canvas/Text
+    screen=(0,113)-(1920,188) rect=(1280.00, 50.00) lossy=1.5 font=Literata-Regular SDF size=18 auto=False [18..72] overflow=Overflow canvasScale=1.5 text="加载中..."
+    char0='手' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=62x61 metrics=60.9375x59.96875 glyphScale=1 elemScale=1 bl=(-146.85, -11.71, 0.00) tr=(-123.06, 11.71, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/ControllerSettingsTab/Label
+    screen=(216,514)-(510,566) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="手柄"
+    char0='1' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=20 ci.scale=0.25 glyphRect=26x58 metrics=24.71875x57.125 glyphScale=1 elemScale=1 bl=(-48.77, -7.29, 0.00) tr=(-41.97, 7.61, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/HudScale/Value
+    screen=(1610,269)-(1690,309) rect=(80.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="100%"
+    char0='简' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=22 ci.scale=0.3438 glyphRect=62x61 metrics=60.15625x60.60938 glyphScale=1 elemScale=1 bl=(-44.08, -11.97, 0.00) tr=(-22.54, 9.72, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/Language/Stepper/Value
+    screen=(1438,648)-(1642,684) rect=(204.00, 36.00) lossy=0.001 font=Cinzel-Bold SDF size=22 auto=True [16..22] overflow=Overflow canvasScale=1 text="简体中文"
+    char0='显' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=61x57 metrics=59.45313x56 glyphScale=1 elemScale=1 bl=(-301.87, -11.17, 0.00) tr=(-276.70, 12.60, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/DisplayHud/Label
+    screen=(590,407)-(1195,486) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="显示界面"
+    char0='复' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=19 ci.scale=0.2969 glyphRect=58x60 metrics=57.40625x58.625 glyphScale=1 elemScale=1 bl=(72.65, -9.07, 0.00) tr=(90.44, 9.07, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/AnalyticsId/Button/Label
+    screen=(1470,-322)-(1690,-281) rect=(220.00, 40.00) lossy=0.001 font=Literata-Regular SDF size=19 auto=False [18..72] overflow=Overflow canvasScale=1 text="复制"
+    char0='操' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=62x61 metrics=61.5625x60.10938 glyphScale=1 elemScale=1 bl=(-302.51, -12.69, 0.00) tr=(-276.49, 12.74, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ControlHints/Label
+    screen=(590,328)-(1195,407) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="操作提示"
+    char0='制' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=61x60 metrics=60.10938x59.59375 glyphScale=1 elemScale=1 bl=(-146.85, -10.88, 0.00) tr=(-123.37, 12.41, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/CreditsSettingsTab/Label
+    screen=(216,452)-(510,504) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="制作人员"
+    char0='设' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=61x60 metrics=60.60938x59.53125 glyphScale=1 elemScale=1 bl=(-23.87, -13.01, 0.00) tr=(-0.20, 10.25, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/Menu/SettingsMenuButton/Label
+    screen=(705,306)-(1215,372) rect=(340.00, 44.00) lossy=0.002 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="设置"
+    char0='控' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=62x61 metrics=61.5625x59.89063 glyphScale=1 elemScale=1 bl=(-147.06, -11.67, 0.00) tr=(-123.04, 11.72, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/ControlsSettingsTab/Label
+    screen=(216,638)-(510,690) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="控制"
+    char0='试' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=11 ci.scale=0.1719 glyphRect=61x60 metrics=59.76563x59.26563 glyphScale=1 elemScale=1 bl=(-75.44, -14.57, 0.00) tr=(-64.74, -3.96, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Heading
+    screen=(1410,279)-(1860,306) rect=(300.00, 18.00) lossy=0.002 font=SpaceMono-Regular SDF size=11 auto=False [18..72] overflow=Overflow canvasScale=1 text="试玩版 · 完整版即将推出"
+    char0='试' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=13 ci.scale=0.2031 glyphRect=61x60 metrics=59.76563x59.26563 glyphScale=1 elemScale=1 bl=(-77.75, -17.07, 0.00) tr=(-65.10, -4.53, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Line
+    screen=(1410,243)-(1860,273) rect=(300.00, 20.00) lossy=0.002 font=Literata-Italic SDF size=13 auto=False [18..72] overflow=Overflow canvasScale=1 text="试玩进度将继承至完整版。"
+    char0='键' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=62x61 metrics=61.25x59.70313 glyphScale=1 elemScale=1 bl=(-146.85, -11.69, 0.00) tr=(-122.94, 11.64, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/KeyboardSettingsTab/Label
+    screen=(216,576)-(510,628) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="键盘"
+    char0='游' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=22 ci.scale=0.3438 glyphRect=61x60 metrics=59.57813x58.8125 glyphScale=1 elemScale=1 bl=(0.47, -27.56, 0.00) tr=(21.81, -6.48, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/Header/Subtitle
+    screen=(592,792)-(1492,826) rect=(900.00, 34.00) lossy=0.001 font=Literata-Italic SDF size=22 auto=False [18..72] overflow=Overflow canvasScale=1 text="游戏中的所见所感。"
+    char0='共' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=63x64 metrics=62.78125x62.78125 glyphScale=1 elemScale=1 bl=(-302.15, -13.50, 0.00) tr=(-275.63, 13.03, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ShareGameplayData/Label
+    screen=(590,-183)-(1195,-104) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="共享游戏数据"
+    char0='加' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=60x59 metrics=59.1875x58.29688 glyphScale=1 elemScale=1 bl=(-79.16, -8.48, 0.00) tr=(-63.17, 6.72, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Buttons/WishlistButton/Label
+    screen=(1433,132)-(1838,201) rect=(270.00, 46.00) lossy=0.002 font=Literata-Regular SDF size=16 auto=True [13..16] overflow=Overflow canvasScale=1 text="加入 Steam 愿望单"
+    char0='报' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=61x62 metrics=60.42188x60.34375 glyphScale=1 elemScale=1 bl=(-146.96, -11.96, 0.00) tr=(-123.37, 11.60, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/ReportBugSettingsTab/Label
+    screen=(216,390)-(510,442) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="报告问题"
+    char0='新' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=62x61 metrics=60.85938x60.10938 glyphScale=1 elemScale=1 bl=(-36.27, -12.99, 0.00) tr=(-12.52, 10.49, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/Menu/NewGameButton/Label
+    screen=(705,381)-(1215,447) rect=(340.00, 44.00) lossy=0.002 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="新游戏"
+    char0='设' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=38 ci.scale=0.5938 glyphRect=61x60 metrics=60.60938x59.53125 glyphScale=1 elemScale=1 bl=(0.58, -43.47, 0.00) tr=(38.06, -6.64, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Title
+    screen=(252,923)-(672,973) rect=(420.00, 50.00) lossy=0.001 font=Cinzel-Bold SDF size=38 auto=False [18..72] overflow=Overflow canvasScale=1 text="设置"
+    char0='A' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=26 ci.scale=0.325 glyphRect=63x58 metrics=61.82813x57.59375 glyphScale=1 elemScale=1 bl=(-430.13, -9.60, 0.00) tr=(-409.23, 9.94, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/AnalyticsId/Label
+    screen=(590,-341)-(1448,-262) rect=(858.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="Analytics ID"
+    char0='隐' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=65x61 metrics=63.10938x60.23438 glyphScale=1 elemScale=1 bl=(-548.85, -20.47, 0.00) tr=(-528.35, -0.87, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/PrivacyHeader/Label
+    screen=(590,-94)-(1690,-46) rect=(1100.00, 48.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="隐私"
+    char0='开' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=61x60 metrics=60.28125x58.875 glyphScale=1 elemScale=1 bl=(-19.75, -9.59, 0.00) tr=(-0.13, 9.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ShareGameplayData/State
+    screen=(1638,-163)-(1690,-123) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="开"
+    char0='语' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=63x61 metrics=61.5625x59.76563 glyphScale=1 elemScale=1 bl=(-302.28, -12.69, 0.00) tr=(-276.25, 12.61, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/Language/Label
+    screen=(590,623)-(1195,702) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="语言"
+    char0='开' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=61x60 metrics=60.28125x58.875 glyphScale=1 elemScale=1 bl=(-19.75, -9.59, 0.00) tr=(-0.13, 9.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/HeadBob/State
+    screen=(1638,132)-(1690,172) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="开"
+    char0='减' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=62x63 metrics=60.9375x61.76563 glyphScale=1 elemScale=1 bl=(-302.34, -13.12, 0.00) tr=(-276.56, 12.99, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ReduceScreenShake/Label
+    screen=(590,33)-(1195,112) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="减弱屏幕震动"
+    char0='关' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=62x61 metrics=60.54688x59.89063 glyphScale=1 elemScale=1 bl=(-19.87, -9.75, 0.00) tr=(-0.17, 9.75, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ReduceScreenShake/State
+    screen=(1638,52)-(1690,93) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="关"
+    char0='开' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=61x60 metrics=60.28125x58.875 glyphScale=1 elemScale=1 bl=(-19.75, -9.59, 0.00) tr=(-0.13, 9.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/DisplayHud/State
+    screen=(1638,427)-(1690,467) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="开"
+    char0='音' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=60x61 metrics=58.75x60.15625 glyphScale=1 elemScale=1 bl=(-146.41, -11.11, 0.00) tr=(-123.45, 12.38, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/AudioSettingsTab/Label
+    screen=(216,700)-(510,752) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="音频"
+    char0='舒' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=64x61 metrics=62.78125x60.03125 glyphScale=1 elemScale=1 bl=(-550.19, -20.43, 0.00) tr=(-529.79, -0.89, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ComfortHeader/Label
+    screen=(590,201)-(1690,249) rect=(1100.00, 48.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="舒适度"
+    char0='隐' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=65x61 metrics=63.10938x60.23438 glyphScale=1 elemScale=1 bl=(-301.01, -11.84, 0.00) tr=(-274.35, 13.65, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/PrivacyPolicy/Label
+    screen=(590,-262)-(1195,-183) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="隐私政策"
+    char0='镜' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=63x61 metrics=61.76563x60.60938 glyphScale=1 elemScale=1 bl=(-302.46, -12.26, 0.00) tr=(-276.35, 13.38, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/HeadBob/Label
+    screen=(590,112)-(1195,191) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="镜头晃动"
+    char0='退' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=61x60 metrics=59.96875x58.9375 glyphScale=1 elemScale=1 bl=(-48.44, -12.84, 0.00) tr=(-25.02, 10.20, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/Menu/QuitGameButton/Label
+    screen=(705,231)-(1215,297) rect=(340.00, 44.00) lossy=0.002 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="退出游戏"
+    char0='开' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=61x60 metrics=60.28125x58.875 glyphScale=1 elemScale=1 bl=(-19.75, -9.59, 0.00) tr=(-0.13, 9.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/TutorialHints/State
+    screen=(1638,564)-(1690,604) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="开"
+    char0='游' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=62x61 metrics=61.10938x60.21875 glyphScale=1 elemScale=1 bl=(-146.79, -11.51, 0.00) tr=(-122.94, 12.01, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Tabs/GameSettingsTab/Label
+    screen=(216,824)-(510,876) rect=(294.00, 52.00) lossy=0.001 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="游戏"
+    char0='界' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=62x61 metrics=60.21875x60.03125 glyphScale=1 elemScale=1 bl=(-549.81, -20.49, 0.00) tr=(-530.21, -0.95, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/HUDHeader/Label
+    screen=(590,496)-(1690,544) rect=(1100.00, 48.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="界面"
+    char0='界' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=62x61 metrics=60.21875x60.03125 glyphScale=1 elemScale=1 bl=(-302.25, -12.74, 0.00) tr=(-276.77, 12.66, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/HudScale/Label
+    screen=(590,249)-(1195,328) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="界面缩放"
+    char0='开' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=61x60 metrics=60.28125x58.875 glyphScale=1 elemScale=1 bl=(-19.75, -9.59, 0.00) tr=(-0.13, 9.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/ControlHints/State
+    screen=(1638,348)-(1690,388) rect=(52.00, 40.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=True [12..20] overflow=Overflow canvasScale=1 text="开"
+    char0='教' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=26 ci.scale=0.4063 glyphRect=63x61 metrics=62.14063x59.90625 glyphScale=1 elemScale=1 bl=(-302.54, -12.69, 0.00) tr=(-276.28, 12.66, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/TutorialHints/Label
+    screen=(590,544)-(1195,623) rect=(605.00, 79.00) lossy=0.001 font=Cinzel-Bold SDF size=26 auto=False [18..72] overflow=Overflow canvasScale=1 text="教学提示"
+    char0='继' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=24 ci.scale=0.375 glyphRect=64x60 metrics=63.17188x59.01563 glyphScale=1 elemScale=1 bl=(-48.71, -12.84, 0.00) tr=(-24.08, 10.23, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/Menu/ContinueButton/Label
+    screen=(705,456)-(1215,522) rect=(340.00, 44.00) lossy=0.002 font=Cinzel-Bold SDF size=24 auto=False [18..72] overflow=Overflow canvasScale=1 text="继续游戏"
+    char0='提' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=62x59 metrics=60.21875x58.60938 glyphScale=1 elemScale=1 bl=(-33.79, -8.48, 0.00) tr=(-17.55, 6.80, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/MainMenu(Clone)/SafeArea/DemoNote/Buttons/FeedbackButton/Label
+    screen=(1433,51)-(1838,120) rect=(270.00, 46.00) lossy=0.002 font=Literata-Regular SDF size=16 auto=True [13..16] overflow=Overflow canvasScale=1 text="提供反馈"
+    char0='常' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=20 ci.scale=0.3125 glyphRect=62x61 metrics=60.34375x60.03125 glyphScale=1 elemScale=1 bl=(-549.81, -20.45, 0.00) tr=(-530.17, -0.91, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/SettingsPopup(Clone)/Window/Pages/GameSettingsPage/ScrollView/Viewport/Content/Basic SettingsHeader/Label
+    screen=(590,712)-(1690,760) rect=(1100.00, 48.00) lossy=0.001 font=Cinzel-Bold SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="常规"

@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_de
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760541
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: Ihre Münze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: Ihre Münze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: 16-mm-Strich, zwei Durchgänge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: Ein Geschenk seiner Tochter – und das einzige Werkzeug, mit dem du beginnst.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: Glück I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: Glück I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: Glück {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15085854720
+    m_Localized: Die Stufe eines Loses wird erst ausgelost, wenn du es nimmst. Glück lässt Lose der Stufe Selten oder besser öfter auftauchen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: Glück II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: Glück II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: Glück {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15090049024
+    m_Localized: Weniger Gewöhnliche, mehr Kleeblätter und Diamanten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: Glück III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: Glück III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: Glück {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15094243331
+    m_Localized: Bessere Chancen bei jedem Los, das du nimmst.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: Glück IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: Glück IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: Glück {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15094243335
+    m_Localized: Legendäre Sterne siehst du nicht mehr nur einmal pro Sitzung.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: Glück V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: Glück V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: Glück {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15098437634
+    m_Localized: Bessere Chancen geben die Lose nicht her.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: Der Schlüssel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: Der Schlüssel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: '{0}-mm-Strich, ein Durchgang genügt'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15098437638
+    m_Localized: Ein alter Schlüssel entfernt die Rubbelschicht in einem Durchgang statt in zweien.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: Der Löffel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: Der Löffel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: '{0}-mm-Strich'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15102631938
+    m_Localized: Doppelt so breit wie der Schlüssel, also braucht jedes Los weniger Striche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: Die Metallkarte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: Metallkarte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: '{0}-mm-Strich'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15102631942
+    m_Localized: Doppelt so breit wie der Löffel, also braucht ein Los nur zwei, drei Striche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: Tiefe Taschen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: Tiefe Taschen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: Platz für {0} Lose
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15102631946
+    m_Localized: Platz für mehr aufgedeckte Lose. So musst du seltener zurück zu den Automaten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: Tiefere Taschen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: Tiefere Taschen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: Platz für {0} Lose
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15102631950
+    m_Localized: Platz für noch mehr vor dem Rückweg.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: Bodenlose Taschen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: Bodenlos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: Platz für {0} Lose
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15106826240
+    m_Localized: Platz für reiche Ausbeute auf jeder Tour.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: Eine Umhängetasche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: Umhängetasche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: Platz für {0} Lose
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15106826244
+    m_Localized: Eine Umhängetasche für die größte Ausbeute. So musst du noch seltener zurück zu den Automaten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: Ein zweiter Automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: Automat II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} Automaten in Betrieb'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15106826248
+    m_Localized: Ein zweiter Scanner steigt aus dem Boden der Lobby und nimmt Lose an.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: Ein dritter Automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: Automat III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} Automaten in Betrieb'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15106826252
+    m_Localized: Ein dritter Scanner steigt empor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: Ein vierter Automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: Automat IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} Automaten in Betrieb'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15115214851
+    m_Localized: Ein vierter Scanner steigt empor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: Ein fünfter Automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: Automat V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: Alle {0} Automaten in Betrieb
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15115214855
+    m_Localized: Der letzte der fünf Scanner in der Lobby.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: Schnelle Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: Schnelle Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: Ein Scan dauert {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15115214859
+    m_Localized: Jeder Automat scannt ein Los schneller.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: Schnellere Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: Schnellere Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: Ein Scan dauert {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15119409155
+    m_Localized: Noch einmal schneller.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: Schnellste Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: Schnellste Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: Ein Scan dauert {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15119409159
+    m_Localized: Noch schneller.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: Sofort-Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: Sofort-Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: Ein Scan dauert {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15119409163
+    m_Localized: Schneller scannt die Lobby nicht.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: Längere Schlangen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: Längere Schlangen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: '{0} Lose pro Automat'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15123603457
+    m_Localized: Jeder Automat fasst mehr wartende Lose. So kannst du pro Besuch mehr abladen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: Der Fächer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: Der Fächer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: Ein Klick legt deine Handvoll frei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: Die Lose, die du auf einmal nimmst, fächern sich nebeneinander auf, und ein Klick mit der Klinge legt alle frei.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: Die Klinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: Die Klinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: Ein Klick legt ein ganzes Los frei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'Keine Striche mehr: Berühre die Rubbelschicht einmal, und sie löst sich ganz ab.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: Der ganze Stapel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: Ganzer Stapel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: Ein Klick schickt den ganzen Stapel ab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: Die Lose fliegen zu jedem freien Platz in Reichweite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: Ein Glücksfunkeln
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: Glücksfunkeln
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: Funkelnde Lose sind Selten oder besser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: Es funkelt immer nur eine Karte in deiner Nähe. Der Weg lohnt sich, auch wenn du dafür klettern musst.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: Serienbrecher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: Serienbrecher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: Nie mehr als {0} Gewöhnliche in Folge
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15127797771
+    m_Localized: Nach einer Serie von Gewöhnlichen ist das nächste Los Selten oder besser.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: Der Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: Ein ×{0} auf der Walze
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15127797775
+    m_Localized: Ein ×1 auf der Walze der Scanner wird zum Jackpot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: Der Riesen-Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: Riesen-Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: Der Jackpot wird zu ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15131992064
+    m_Localized: Das höchste Feld der Walze verdoppelt sich.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: Eine Handvoll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: Eine Handvoll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: '{0} Karten auf einmal'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15131992068
+    m_Localized: Ein Klick auf einen Berg holt mehrere Karten. Jedes Los, das du aufdeckst, wandert von selbst in deine Tasche, und das nächste rückt nach.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: Ein Armvoll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: Ein Armvoll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: '{0} Karten auf einmal'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15136186369
+    m_Localized: Jeder Klick auf einen Berg holt mehr von den obenliegenden Karten ringsum.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: Ein Haufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: Ein Haufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: '{0} Karten auf einmal'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15140380674
+    m_Localized: Mit jedem Klick auf einen Berg kommen noch mehr obenliegende Karten mit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: Der goldene Schaber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: Goldener Schaber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: '{0} auf einmal, ein Strich legt sie frei'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15140380678
+    m_Localized: Der Lohn dafür, dass du alles selbst machst. Er wird freigeschaltet, sobald du alle Upgrades aus Laufen, Taschen, Handvoll und Werkzeuge besitzt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: Laufschuhe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: Laufschuhe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: 'Rennen mit Umschalt: {0} m/s'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15144574976
+    m_Localized: Am Anfang gehst du nur. Mit Laufschuhen rennst du, solange du Umschalt gedrückt hältst.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: Leichter Schritt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: Leichter Schritt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: Gehen und Rennen 15 % schneller
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: Das Gehtempo steigt von 3,5 auf 4 m/s, das Renntempo von 6 auf 6,9 m/s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: Langer Schritt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: Langer Schritt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: 'Rennen: {0} m/s'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15144574984
+    m_Localized: Selbst die längsten Wege durch den Saal werden kürzer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: Ein Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} Croupier'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15148769283
+    m_Localized: Holt Lose für dich, rubbelt sie frei und liefert sie ab.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: Ein zweiter Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: Croupier II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} Croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15152963585
+    m_Localized: Ein vierter Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: Croupier IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} Croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15152963588
+    m_Localized: Ein fünfter Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: Croupier V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} Croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15152963591
+    m_Localized: Flinke Hände
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: Flinke Hände
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: Holen und Rubbeln ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15152963594
+    m_Localized: Grosse Tabletts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: Grosse Tabletts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: '{0} Lose pro Fahrt'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15157157890
+    m_Localized: Weniger Fahrten zu den Automaten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: Dreifache Kraft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: Dreifache Kraft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 Croupiers, alle ×{0} schneller
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 15157157894
+    m_Localized: Goldene Walzen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: Goldene Walzen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: Jeder Scan zahlt doppelt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: Die Walzen aller fünf Scanner werden golden, und jedes Feld verdoppelt sich.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: Frau Fortuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: Frau Fortuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: Keine Gewöhnlichen mehr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Jedes Los ist Selten, Episch oder Legendär.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: Massenscans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: Massenscans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: Ein Durchgang scannt die ganze Warteschlange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Jeder Automat scannt alles, was in ihm wartet, in einem Durchgang und zahlt alles auf einmal aus.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: Die volle Besetzung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: Volle Besetzung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 Croupiers, alle mit Fahrtempo ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 8377438017937408
+    m_Localized: Kletterstiefel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: Kletterstiefel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: 'Sprunghöhe: {0} m'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  - m_Id: 8377438122795008
+    m_Localized: Lauf gegen den Berg, um ihn hinaufzuklettern.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: Ihre Münze wandert in deine Tasche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: Der Schlüssel wandert in deine Tasche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'Der Schlüssel: ein Durchgang statt zwei.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: Der Löffel wandert in deine Tasche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'Der Löffel: doppelt so breit wie der Schlüssel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: Die Metallkarte wandert in deine Tasche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'Die Metallkarte: doppelt so breit wie der Löffel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: Die Klinge wandert in deine Tasche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'Die Klinge: Ein Klick legt ein ganzes Los frei.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'Der goldene Schaber: {0} auf einmal, ein Strich legt sie frei.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760541
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760541
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

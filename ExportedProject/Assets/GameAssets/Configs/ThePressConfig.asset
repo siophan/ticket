@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 928b3ccfbfc0f2566b855464be92663f, type: 3}
+  m_Name: ThePressConfig
+  m_EditorClassIdentifier:
+  <LevelRiseSpeed>k__BackingField: 0.105
+  <StartFlowShare>k__BackingField: 0.15
+  <FullFlowTime>k__BackingField: 5
+  <FlowEase>k__BackingField: 5
+  <HeapSlope>k__BackingField: 30
+  <SpreadSlope>k__BackingField: 10
+  <SpreadTime>k__BackingField: 8
+  <SpreadEase>k__BackingField: 4
+  <LiftSpeed>k__BackingField: 0.05
+  <WadingSpeedByDepth>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.6
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0.35
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1.25
+      value: 0.2
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <JumpDepth>k__BackingField: 0.3
+  <EyeCoverGap>k__BackingField: 0.05
+  <CoverTime>k__BackingField: 0.35
+  <BuriedVolumeShare>k__BackingField: 0.4
+  <BuriedFadeOutTime>k__BackingField: 3

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de640fe3d0db1804a85f9fc8f5cadab6, type: 3}
+  m_Name: DefaultRenderer
+  m_EditorClassIdentifier:
+  debugShaders:
+    debugReplacementPS: {fileID: 4800000, guid: cf852408f2e174538bcd9b7fda1c5ae7, type: 3}
+    hdrDebugViewPS: {fileID: 4800000, guid: 573620ae32aec764abd4d728906d2587, type: 3}
+  probeVolumeResources:
+    probeVolumeDebugShader: {fileID: 0}
+    probeVolumeFragmentationDebugShader: {fileID: 0}
+    probeVolumeOffsetDebugShader: {fileID: 0}
+    probeVolumeSamplingDebugShader: {fileID: 0}
+    probeSamplingDebugMesh: {fileID: 0}
+    probeSamplingDebugTexture: {fileID: 0}
+    probeVolumeBlendStatesCS: {fileID: 0}
+  m_RendererFeatures:
+  - {fileID: 11400000, guid: d84a2a0d5face144980c83d7c832c50c, type: 2}
+  - {fileID: 11400000, guid: a7a7919896d12da418a09045e8cff2b8, type: 2}
+  - {fileID: 11400000, guid: 5552a5468c952124d9187cf52ffcb8d2, type: 2}
+  - {fileID: 11400000, guid: ee54f927f059ab84d9f449254af9f1e2, type: 2}
+  - {fileID: 11400000, guid: 8475482a4a0b1e640931d6ebac3d9cb8, type: 2}
+  - {fileID: 11400000, guid: 73badf482b766f446b86e56f3d1ca2a3, type: 2}
+  - {fileID: 11400000, guid: e0295d49d91789248b371c7bb2effae8, type: 2}
+  - {fileID: 11400000, guid: dc96ae00ee72b3a418e4c5c203aaf234, type: 2}
+  m_RendererFeatureMap: dd1dbdf80b5bbd7c1ec1cc4ced9600cd0a2edb12bc122472da2833fa291b1ef6dad81c171c8160cb3a4837314972877692b6111cbdde74369b9ec09a975f0fc7
+  xrSystemData: {fileID: 0}
+  postProcessData: {fileID: 11400000, guid: 6a9ee6d331790e94396377f99565f166, type: 2}
+  m_AssetVersion: 3
+  m_PrepassLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_OpaqueLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_TransparentLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_DefaultStencilState:
+    overrideStencilState: 0
+    stencilReference: 0
+    stencilCompareFunction: 8
+    passOperation: 2
+    failOperation: 0
+    zFailOperation: 0
+  m_ShadowTransparentReceive: 1
+  m_RenderingMode: 2
+  m_DepthPrimingMode: 0
+  m_CopyDepthMode: 1
+  m_DepthAttachmentFormat: 0
+  m_DepthTextureFormat: 0
+  m_AccurateGbufferNormals: 0
+  m_IntermediateTextureMode: 1
+  m_TileOnlyMode: 0

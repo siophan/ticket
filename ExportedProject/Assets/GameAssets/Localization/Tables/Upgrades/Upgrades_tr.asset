@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_tr
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760553
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: UĞURLU PARASI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: UĞURLU PARASI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: 16 MM'LİK İZ, İKİ GEÇİŞ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: Kızından bir hediye ve başlangıçtaki tek aletiniz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: ŞANS I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: ŞANS I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: ŞANS {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15085854720
+    m_Localized: Bir biletin nadirliği, aldığınız anda belirlenir. Şans, Nadir ve üstü biletlerin daha sık çıkmasını sağlar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: ŞANS II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: ŞANS II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: ŞANS {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15090049024
+    m_Localized: Daha az Sıradan bilet, daha çok yonca ve elmas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: ŞANS III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: ŞANS III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: ŞANS {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15094243331
+    m_Localized: Aldığınız her bilette daha iyi olasılıklar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: ŞANS IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: ŞANS IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: ŞANS {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15094243335
+    m_Localized: Efsanevi yıldızlar artık oturumda bir kez görülmekle kalmaz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: ŞANS V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: ŞANS V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: ŞANS {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15098437634
+    m_Localized: Biletlerin verebileceği en iyi olasılıklar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: ANAHTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: ANAHTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: '{0} MM''LİK İZ, TEK GEÇİŞTE TAMAMEN KAZIR'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15098437638
+    m_Localized: Eski bir anahtar, kaplamayı iki yerine tek geçişte tamamen kazır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: KAŞIK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: KAŞIK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: '{0} MM''LİK İZ'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15102631938
+    m_Localized: Anahtarın iki katı genişlikte; böylece her bilet daha az hamlede biter.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: METAL KART
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: METAL KART
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: '{0} MM''LİK İZ'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15102631942
+    m_Localized: Kaşığın iki katı genişlikte; bir bilet iki üç hamlede biter.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: DERİN CEPLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: DERİN CEPLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: '{0} BİLET TAŞIYABİLİRSİNİZ'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15102631946
+    m_Localized: Kazınmış biletler için daha çok yer; böylece makinelere daha seyrek dönersiniz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: DAHA DERİN CEPLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: DAHA DERİN CEPLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: '{0} BİLET TAŞIYABİLİRSİNİZ'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15102631950
+    m_Localized: Geri dönmeden önce daha da fazla yer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: DİPSİZ CEPLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: DİPSİZ CEPLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: '{0} BİLET TAŞIYABİLİRSİNİZ'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15106826240
+    m_Localized: Her yola çıkışta koca bir vurguna yer var.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: BİR ÇANTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: ÇANTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: '{0} BİLET TAŞIYABİLİRSİNİZ'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15106826244
+    m_Localized: En büyük vurgunlar için bir çanta; böylece makinelere daha da seyrek dönersiniz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: İKİNCİ MAKİNE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: MAKİNE II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} MAKİNE ÇALIŞIYOR'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15106826248
+    m_Localized: Lobinin zemininden ikinci bir tarayıcı yükselir ve bilet almaya başlar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: ÜÇÜNCÜ MAKİNE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: MAKİNE III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} MAKİNE ÇALIŞIYOR'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15106826252
+    m_Localized: Üçüncü bir tarayıcı yükselir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: DÖRDÜNCÜ MAKİNE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: MAKİNE IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} MAKİNE ÇALIŞIYOR'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15115214851
+    m_Localized: Dördüncü bir tarayıcı yükselir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: BEŞİNCİ MAKİNE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: MAKİNE V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: '{0} MAKİNENİN HEPSİ ÇALIŞIYOR'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15115214855
+    m_Localized: Lobideki beş tarayıcının sonuncusu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: HIZLI TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: HIZLI TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: TARAMA {0} SN SÜRER
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15115214859
+    m_Localized: Her makine bir bileti daha hızlı tarar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: DAHA HIZLI TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: DAHA HIZLI TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: TARAMA {0} SN SÜRER
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15119409155
+    m_Localized: Daha da hızlı.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: EN HIZLI TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: EN HIZLI TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: TARAMA {0} SN SÜRER
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15119409159
+    m_Localized: Çok daha hızlı.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: ANINDA TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: ANINDA TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: TARAMA {0} SN SÜRER
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15119409163
+    m_Localized: Lobinin ulaşabileceği en yüksek tarama hızı.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: DAHA UZUN KUYRUKLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: DAHA UZUN KUYRUKLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: MAKİNE BAŞINA {0} BİLET
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15123603457
+    m_Localized: Her makinede daha çok bilet bekleyebilir; tek seferde daha fazlasını bırakabilirsiniz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: YELPAZE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: YELPAZE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: TEK TIK AVUCUNUZDAKİLERİ TAMAMEN KAZIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: Birlikte aldığınız biletler yelpaze gibi yan yana dizilir ve Bıçak ile tek tıkta hepsi tamamen kazınır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: BIÇAK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: BIÇAK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: TEK TIK BİR BİLETİ TAMAMEN KAZIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'Artık hamle yok: kaplamaya bir kez dokunun, tamamı kalkıp gider.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: BÜTÜN DESTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: BÜTÜN DESTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: TEK TIK BÜTÜN DESTEYİ GÖNDERİR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: Biletler, menzilinizdeki her boş yuvaya uçar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: UĞURLU BİR PARILTI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: UĞURLU PARILTI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: 'PARILDAYAN BİLET: NADİR VE ÜSTÜ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: Yakınınızda aynı anda tek bir kart parıldar. Tırmanmanız gerekse bile peşine düşmeye değer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: SERİ BOZUCU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: SERİ BOZUCU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: ART ARDA EN FAZLA {0} SIRADAN BİLET
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15127797771
+    m_Localized: Bir Sıradan bilet serisinin ardından gelen bilet Nadir ve üstü olur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: BÜYÜK İKRAMİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: BÜYÜK İKRAMİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: ÇARKTA BİR ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15127797775
+    m_Localized: Tarayıcıların çarkındaki ×1'lerden biri büyük ikramiyeye dönüşür.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: DEV İKRAMİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: DEV İKRAMİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: BÜYÜK İKRAMİYE ×{0} OLUR
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15131992064
+    m_Localized: Çarktaki en büyük dilim ikiye katlanır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: BİR AVUÇ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: BİR AVUÇ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: AYNI ANDA {0} BİLET
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15131992068
+    m_Localized: Yığına tek tıklamayla birkaç kart alırsınız. Kazınmış her bilet kendiliğinden cebinize düşer ve sıradaki öne gelir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: BİR KUCAK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: BİR KUCAK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: AYNI ANDA {0} BİLET
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15136186369
+    m_Localized: Yığına her tıkladığınızda, çevresinde açıkta duran kartlardan daha fazlası gelir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: BİR YIĞIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: BİR YIĞIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: AYNI ANDA {0} BİLET
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15140380674
+    m_Localized: Yığına her tıklayışta açıkta duran kartlardan daha da fazlası gelir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: ALTIN KAZIYICI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: ALTIN KAZIYICI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: AYNI ANDA {0} BİLET; HEPSİ TEK HAMLEDE KAZINIR
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15140380678
+    m_Localized: Her şeyi kendi başınıza yapmanın ödülü. Tüm Yürüyüş, Cep, Avuç ve Alet yükseltmelerine sahip olunca açılır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: KOŞU AYAKKABISI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: KOŞU AYAKKABISI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: SHIFT İLE {0} M/SN KOŞU
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15144574976
+    m_Localized: Yürüyerek başlarsınız. Koşu ayakkabısıyla Shift'i basılı tutarak koşabilirsiniz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: HAFİF ADIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: HAFİF ADIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: '%15 DAHA HIZLI YÜRÜYÜŞ VE KOŞU'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: Yürüme hızı 3,5'ten 4 m/sn'ye, koşu hızı 6'dan 6,9 m/sn'ye çıkar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: UZUN ADIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: UZUN ADIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: '{0} M/SN KOŞU'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15144574984
+    m_Localized: Salonu boydan boya geçen en uzun yollar bile kısalır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: BİR KRUPİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: KRUPİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} KRUPİYE'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15148769283
+    m_Localized: Sizin yerinize bilet toplar, kazır ve teslim eder.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: İKİNCİ KRUPİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: KRUPİYE II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} KRUPİYE'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15152963585
+    m_Localized: DÖRDÜNCÜ KRUPİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: KRUPİYE IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} KRUPİYE'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15152963588
+    m_Localized: BEŞİNCİ KRUPİYE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: KRUPİYE V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} KRUPİYE'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15152963591
+    m_Localized: HIZLI ELLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: HIZLI ELLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: TOPLAMA VE KAZIMA ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15152963594
+    m_Localized: BÜYÜK TEPSİLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: BÜYÜK TEPSİLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: SEFER BAŞINA {0} BİLET
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15157157890
+    m_Localized: Makinelere daha az sefer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: ÜÇLÜ GÜÇ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: ÜÇLÜ GÜÇ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 KRUPİYE, HEPSİ ×{0} HIZLI
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 15157157894
+    m_Localized: ALTIN ÇARKLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: ALTIN ÇARKLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: HER TARAMA İKİ KAT ÖDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: Beş tarayıcının hepsinde çarklar altına dönüşür ve her dilim ikiye katlanır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: ŞANS TANRIÇASI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: ŞANS TANRIÇASI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: ARTIK SIRADAN BİLET YOK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Her bilet Nadir, Destansı ya da Efsanevi olur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: TOPLU TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: TOPLU TARAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: TEK GEÇİŞ, MAKİNENİN TÜM KUYRUĞUNU TARAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Her makine içinde bekleyen her şeyi tek geçişte tarar ve hepsinin parasını bir anda öder.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: TAM KADRO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: TAM KADRO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 KRUPİYE, SÜRÜŞ HIZI ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 8377438017937408
+    m_Localized: TIRMANIŞ BOTLARI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: TIRMANIŞ BOTLARI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: '{0} M YÜKSEĞE ZIPLAMA'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  - m_Id: 8377438122795008
+    m_Localized: Yığına doğru yürüyerek ona tırmanabilirsiniz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: Uğurlu parası cebinize giriyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: Anahtar cebinize giriyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'Anahtar: iki yerine tek geçiş.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: Kaşık cebinize giriyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'Kaşık: anahtarın iki katı genişlikte.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: Metal kart cebinize giriyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'Metal kart: kaşığın iki katı genişlikte.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: Bıçak cebinize giriyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'Bıçak: tek tık bir bileti tamamen kazır.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'Altın kazıyıcı: aynı anda {0} bilet; hepsi tek hamlede kazınır.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760553
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760553
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

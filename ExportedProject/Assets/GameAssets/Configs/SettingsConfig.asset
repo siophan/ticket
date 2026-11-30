@@ -1,0 +1,1914 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4778392af2709e1340c35f4f753b2d49, type: 3}
+  m_Name: SettingsConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f0000001000000011000000120000001300000014000000150000001700000018000000190000001a0000001b000000160000001c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000003d0000003e0000003f0000004000000041000000
+    valueData:
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20626530304
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20668473344
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20672667648
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20672667649
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0.25
+      <MaxValue>k__BackingField: 3
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 1
+      <Format>k__BackingField: 1
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0.75
+      <MaxValue>k__BackingField: 1.25
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20685250560
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444864
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 10969757011402752
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 3
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 1
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 60
+      defaultChoice: 0
+      <MinValue>k__BackingField: 50
+      <MaxValue>k__BackingField: 90
+      <Step>k__BackingField: 1
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 2
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444865
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444866
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField:
+      - 1
+      - 3
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 3
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 3
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 3
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: -1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 2
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444867
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444868
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444869
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444870
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444871
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444872
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField:
+      - 30
+      - 60
+      - 120
+      - 144
+      - 240
+      - -1
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 20
+        <Value>k__BackingField: 1
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 4
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444873
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444874
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444875
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444876
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444877
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 2
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444878
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444879
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444880
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444881
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField:
+      - 0
+      - 1
+      - 2
+      - 3
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444882
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444883
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444884
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField:
+      - 0
+      - 1
+      - 2
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 23
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 5
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444886
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444887
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444888
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444889
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444890
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444891
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField:
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 23
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 24
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 25
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 26
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 27
+          <Value>k__BackingField: 0
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 23
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 24
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 25
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 26
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 27
+          <Value>k__BackingField: 0
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 23
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 24
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 25
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 26
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 27
+          <Value>k__BackingField: 0
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 23
+          <Value>k__BackingField: 2
+        - <Id>k__BackingField: 24
+          <Value>k__BackingField: 2
+        - <Id>k__BackingField: 25
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 26
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 27
+          <Value>k__BackingField: 1
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 23
+          <Value>k__BackingField: 3
+        - <Id>k__BackingField: 24
+          <Value>k__BackingField: 2
+        - <Id>k__BackingField: 25
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 26
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 27
+          <Value>k__BackingField: 1
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 23
+          <Value>k__BackingField: 4
+        - <Id>k__BackingField: 24
+          <Value>k__BackingField: 2
+        - <Id>k__BackingField: 25
+          <Value>k__BackingField: 0
+        - <Id>k__BackingField: 26
+          <Value>k__BackingField: 1
+        - <Id>k__BackingField: 27
+          <Value>k__BackingField: 1
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444885
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 50
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 100
+      <Step>k__BackingField: 1
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 2
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField:
+      - <Values>k__BackingField:
+        - <Id>k__BackingField: 10
+          <Value>k__BackingField: 0
+      - <Values>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 150
+      defaultChoice: 0
+      <MinValue>k__BackingField: 60
+      <MaxValue>k__BackingField: 540
+      <Step>k__BackingField: 5
+      <IsGeometric>k__BackingField: 1
+      <Format>k__BackingField: 2
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 150
+      defaultChoice: 0
+      <MinValue>k__BackingField: 60
+      <MaxValue>k__BackingField: 540
+      <Step>k__BackingField: 5
+      <IsGeometric>k__BackingField: 1
+      <Format>k__BackingField: 2
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 1.6
+      defaultChoice: 0
+      <MinValue>k__BackingField: 1
+      <MaxValue>k__BackingField: 2
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 1
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0.1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 0.4
+      <Step>k__BackingField: 0.01
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0.1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 0.4
+      <Step>k__BackingField: 0.01
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 1
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 1
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 0
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 1
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 300
+      defaultChoice: 0
+      <MinValue>k__BackingField: 100
+      <MaxValue>k__BackingField: 600
+      <Step>k__BackingField: 10
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 2
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 62
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 1
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 1
+      <IsPerComputer>k__BackingField: 1
+      defaultOn: 0
+      defaultValue: 1
+      defaultChoice: 0
+      <MinValue>k__BackingField: 0.1
+      <MaxValue>k__BackingField: 1.5
+      <Step>k__BackingField: 0.05
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 27
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+    - <Kind>k__BackingField: 2
+      <IsPerComputer>k__BackingField: 0
+      defaultOn: 0
+      defaultValue: 0
+      defaultChoice: 2
+      <MinValue>k__BackingField: 0
+      <MaxValue>k__BackingField: 1
+      <Step>k__BackingField: 0
+      <IsGeometric>k__BackingField: 0
+      <Format>k__BackingField: 0
+      <MinValueLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceLabels>k__BackingField:
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20685250560
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 20689444864
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      - m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 10969757011402752
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <ChoiceValues>k__BackingField: []
+      <SettingsPerChoice>k__BackingField: []
+      <CustomChoiceLabel>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <UnavailableWhile>k__BackingField:
+        <Id>k__BackingField: 0
+        <Value>k__BackingField: 0
+      <RequiresHdrDisplay>k__BackingField: 0
+      <KeepOnReset>k__BackingField: 0
+  references:
+    version: 2
+    RefIds: []

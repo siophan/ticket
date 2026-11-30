@@ -1,0 +1,42 @@
+{
+  "timestampUtc": "2026-11-28T21:17:13.0287160Z",
+  "unity": "6000.6.9f1",
+  "graphicsDevice": "Metal",
+  "scriptCompilationFailed": false,
+  "gameScriptsAssemblyCompiled": true,
+  "renderPipeline": "Ultra",
+  "scenes": [
+    {
+      "path": "Assets/GameAssets/Levels/Casino/Casino.unity",
+      "gameObjects": 93755,
+      "components": 280984,
+      "missingScripts": 0,
+      "missingScriptObjects": [],
+      "cameras": [],
+      "topGameScriptsComponents": {"GameScripts.TicketPiles.PileTicket": 46417, "GameScripts.Vaults.VaultKeypadKey": 12, "GameScripts.AttractAttentionAnimations.AttractAnimationPunchScale": 10, "GameScripts.Vaults.NumeralPlate": 8, "GameScripts.TicketPiles.TicketPile": 5, "GameScripts.TicketScanners.Common.TicketScanner": 5, "GameScripts.TicketScanners.Common.TicketScannerFeedback": 5, "GameScripts.TicketScanners.Common.TicketScannerArrival": 5, "GameScripts.TicketScanners.Common.TicketScannerTierGlow": 5, "GameScripts.TicketScanners.Common.TicketScannerSlotGlow": 5, "GameScripts.TicketScanners.Display.TicketScannerDisplay": 5, "GameScripts.TicketScanners.Display.TicketScannerScreenGlass": 5, "GameScripts.TicketScanners.Display.TicketScannerMessageView": 5, "GameScripts.TicketScanners.Display.TicketScannerScanView": 5, "GameScripts.UI.ProgressBars.ProgressBar": 5, "GameScripts.TicketScanners.Display.TicketScannerMultiplierReel": 5, "GameScripts.TicketScanners.Display.TicketScannerMultiplierReelFeedback": 5, "GameScripts.TicketScanners.Display.TicketScannerMultiplierReelGold": 5, "GameScripts.TicketScanners.Display.TicketScannerWinView": 5, "GameScripts.TicketScanners.Display.TicketScannerQueueView": 5, "GameScripts.Vaults.VaultLock": 4, "GameScripts.Levels.AmbientParticleField": 4, "GameScripts.PrizeBoards.PrizeBoardTier": 4, "GameScripts.Vaults.CodeStandSlot": 4, "GameScripts.Owners.OwnerPortrait": 4},
+      "screenshot": "see top-level screenshots"
+    },
+    {
+      "path": "Assets/GameAssets/Scenes/Main.unity",
+      "gameObjects": 29,
+      "components": 97,
+      "missingScripts": 0,
+      "missingScriptObjects": [],
+      "cameras": ["Bootstraper/LoadingCurtain/LoadingTicketStage/Camera (enabled=True)", "Bootstraper/MainCamera (enabled=True)", "Bootstraper/MainCamera/UICamera (enabled=True)"],
+      "topGameScriptsComponents": {"GameScripts.Cameras.CameraOutline": 2, "GameScripts.Core.Common.Bootstrapper": 1, "GameScripts.Core.States.GameStateMachine": 1, "GameScripts.Core.Services.ServicesProvider": 1, "GameScripts.Services.CoroutineRunner.CoroutineRunner": 1, "GameScripts.Services.InputService.InputService": 1, "GameScripts.Services.VibrationsService.VibrationsService": 1, "GameScripts.Services.SaveGameService.SaveGameService": 1, "GameScripts.Services.EffectsFactory.EffectsFactory": 1, "GameScripts.Services.LoadingCurtainService.LoadingCurtainService": 1, "GameScripts.Services.UpdateProvider.UpdateProvider": 1, "GameScripts.Services.AudioService.AudioService": 1, "GameScripts.Services.LoadingCurtainService.LoadingCurtain": 1, "GameScripts.UI.Common.Loader": 1, "GameScripts.Services.LoadingCurtainService.LoadingTicketStage": 1, "GameScripts.Cameras.CameraAgent": 1, "GameScripts.Cameras.CameraDepthOfField": 1, "GameScripts.Cameras.CameraForeground": 1, "GameScripts.Utilities.Common.CameraFovSnapper": 1, "GameScripts.Cameras.CameraMotionBlur": 1},
+      "screenshot": "see top-level screenshots"
+    },
+    {
+      "path": "Assets/GameAssets/Scenes/Initial.unity",
+      "gameObjects": 29,
+      "components": 97,
+      "missingScripts": 0,
+      "missingScriptObjects": [],
+      "cameras": ["Bootstraper/LoadingCurtain/LoadingTicketStage/Camera (enabled=True)", "Bootstraper/MainCamera (enabled=True)", "Bootstraper/MainCamera/UICamera (enabled=True)"],
+      "topGameScriptsComponents": {"GameScripts.Cameras.CameraOutline": 2, "GameScripts.Core.Common.Bootstrapper": 1, "GameScripts.Core.States.GameStateMachine": 1, "GameScripts.Core.Services.ServicesProvider": 1, "GameScripts.Services.CoroutineRunner.CoroutineRunner": 1, "GameScripts.Services.InputService.InputService": 1, "GameScripts.Services.VibrationsService.VibrationsService": 1, "GameScripts.Services.SaveGameService.SaveGameService": 1, "GameScripts.Services.EffectsFactory.EffectsFactory": 1, "GameScripts.Services.LoadingCurtainService.LoadingCurtainService": 1, "GameScripts.Services.UpdateProvider.UpdateProvider": 1, "GameScripts.Services.AudioService.AudioService": 1, "GameScripts.Services.LoadingCurtainService.LoadingCurtain": 1, "GameScripts.UI.Common.Loader": 1, "GameScripts.Services.LoadingCurtainService.LoadingTicketStage": 1, "GameScripts.Cameras.CameraAgent": 1, "GameScripts.Cameras.CameraDepthOfField": 1, "GameScripts.Cameras.CameraForeground": 1, "GameScripts.Utilities.Common.CameraFovSnapper": 1, "GameScripts.Cameras.CameraMotionBlur": 1},
+      "screenshot": "see top-level screenshots"
+    }
+  ],
+  "shaderErrors": [],
+  "screenshots": "vcam Player/Head/PlayerCamera pos=(0.00, 1.42, -2.20) fov=60 | /Users/ezreal/Documents/game/tickets_project/Recovery/probe/casino-maincamera.png via Bootstraper/MainCamera | /Users/ezreal/Documents/game/tickets_project/Recovery/probe/casino-maincamera-nopost.png via Bootstraper/MainCamera | /Users/ezreal/Documents/game/tickets_project/Recovery/probe/casino-overview.png via RecoveryOverviewCamera bounds=(0.00, 12.72, 21.47)/(31.11, 36.24, 54.26)"
+}

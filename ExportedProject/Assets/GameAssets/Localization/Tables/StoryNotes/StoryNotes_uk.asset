@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_uk
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: uk
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "Знову виграв. Двадцять на першому, п’ятдесят на третьому, а касир засміявся й сказав, що в мене дар.\nКупив їй червоний велосипед. Готівкою.\nЗдається, удача повернулася. Завтра я"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "ТАТУСЮ ЦЕ МОЯ ЩАСЛИВА МОНЕТКА.\nНА НІЙ КОРОНА БО ТИ КОРОЛЬ УДАЧІ.\nНОСИ ЇЇ В КИШЕНІ І ТИ БУДЕШ ВИГРАВАТИ КОЖЕН РАЗ.\nТИ МАЄШ ЇЇ ВІДДАТИ КОЛИ БУДЕШ БАГАТИЙ.\nЗ ЛЮБОВ’Ю ВІД МЕНЕ"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "Вельмишановний гостю!\nВітаємо! Наші касири кажуть, що у Вас дар, а Lucky Ticket завжди винагороджує дар.\nПрийміть Золоте членство й десять подарункових квитків — їх можна стерти в нашому казино будь-коли. Наші двері завжди відчинені, а перший келих — за рахунок закладу.\nНаше сховище — на кожному квитку. Стирайте далі, і одного дня воно відчиниться для Вас.\nЗ найтеплішими побажаннями,\nВласники"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  УДАЧА НІКОЛИ НЕ СПИТЬ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "Що вище на купі,\nто кращі шанси."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a2df5dbdd42360e2dc303aa4c3a6947, type: 3}
+  m_Name: TutorialsConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 0100000002000000030000000400000005000000
+    valueData:
+    - <Id>k__BackingField: 1
+      <Script>k__BackingField:
+        rid: 6095875239762985053
+      <Message>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 47216663191552
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <BlockingTutorials>k__BackingField: 03000000
+    - <Id>k__BackingField: 2
+      <Script>k__BackingField:
+        rid: 6095875399205519512
+      <Message>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 47216663191553
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <BlockingTutorials>k__BackingField:
+    - <Id>k__BackingField: 3
+      <Script>k__BackingField:
+        rid: 6095875399205519513
+      <Message>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 47216663191554
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <BlockingTutorials>k__BackingField: 02000000
+    - <Id>k__BackingField: 4
+      <Script>k__BackingField:
+        rid: 6095875399205519878
+      <Message>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 47216663191552
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <BlockingTutorials>k__BackingField: 01000000
+    - <Id>k__BackingField: 5
+      <Script>k__BackingField:
+        rid: 3575567985421058142
+      <Message>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+        m_TableEntryReference:
+          m_KeyId: 5519041790730240
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      <BlockingTutorials>k__BackingField: 04000000
+  <SkipAllTutorialsInEditor>k__BackingField: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 3575567985421058142
+      type: {class: PlaceCodeTicketTutorial, ns: GameScripts.Tutorials, asm: GameScripts.Runtime}
+      data:
+        action: {fileID: 11400000, guid: 79b707976c52f6f44b717d5e3f16eb0b, type: 2}
+        settleDelay: 0.5
+    - rid: 6095875239762985053
+      type: {class: UpgradeBoardTutorial, ns: GameScripts.Tutorials, asm: GameScripts.Runtime}
+      data:
+        rank:
+          <Id>k__BackingField: 2
+          <Level>k__BackingField: 1
+        boardAction: {fileID: 11400000, guid: d38fbbbaeebf0bd418acaf2c0ac9ac34, type: 2}
+        settleDelay: 1
+    - rid: 6095875399205519512
+      type: {class: TakeTicketTutorial, ns: GameScripts.Tutorials, asm: GameScripts.Runtime}
+      data:
+        action: {fileID: 11400000, guid: 79b707976c52f6f44b717d5e3f16eb0b, type: 2}
+        settleDelay: 1
+    - rid: 6095875399205519513
+      type: {class: SendTicketTutorial, ns: GameScripts.Tutorials, asm: GameScripts.Runtime}
+      data:
+        action: {fileID: 11400000, guid: 79b707976c52f6f44b717d5e3f16eb0b, type: 2}
+        settleDelay: 0.5
+    - rid: 6095875399205519878
+      type: {class: UpgradeBoardTutorial, ns: GameScripts.Tutorials, asm: GameScripts.Runtime}
+      data:
+        rank:
+          <Id>k__BackingField: 5
+          <Level>k__BackingField: 1
+        boardAction: {fileID: 11400000, guid: d38fbbbaeebf0bd418acaf2c0ac9ac34, type: 2}
+        settleDelay: 1

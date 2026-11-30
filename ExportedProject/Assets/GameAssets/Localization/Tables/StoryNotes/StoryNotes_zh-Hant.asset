@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_zh-Hant
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-Hant
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "今天又贏了。第一張就中了二十，第三張又中了五十，櫃檯那個男人笑著跟我說，我有天分。\n\n回家的路上，我給她買了那台紅色腳踏車。現金付清。\n\n\n我想，我們終於轉運了。明天我就"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "爸爸這是我的幸運硬幣。\n上面有王冠因為你是幸運國王。\n把它放在口袋裡你就會每次都贏。\n等你發財了要還給我喔。\n愛你的我"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "親愛的尊榮貴賓：\n恭喜您！櫃檯同仁告訴我們，您有天分，而 Lucky Ticket 向來重賞天分。\n敬請笑納金卡會員資格，以及本店致贈的十張彩券，歡迎隨時蒞臨刮開。我們的大門永遠敞開，第一杯酒由本店招待。\n每一張彩券上，都印著我們的金庫。請繼續刮下去，總有一天，金庫會為您開啟。\n謹致最溫暖的祝福\n主人 敬上"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  好運永不打烊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "彩券堆越往上，\n勝算越高。"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

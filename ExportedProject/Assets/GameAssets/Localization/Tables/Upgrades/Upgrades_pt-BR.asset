@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760549
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: A moeda dela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: A moeda dela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: Traço de 16 mm, duas passadas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: Um presente da filha dele e a única ferramenta com que você começa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: Sorte I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: Sorte I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: Sorte {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15085854720
+    m_Localized: A raridade de um bilhete é sorteada quando você o pega. A sorte faz bilhetes Raros ou superiores aparecerem mais vezes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: Sorte II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: Sorte II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: Sorte {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15090049024
+    m_Localized: Menos Comuns, mais trevos e diamantes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: Sorte III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: Sorte III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: Sorte {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15094243331
+    m_Localized: Melhores chances em cada bilhete que você pegar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: Sorte IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: Sorte IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: Sorte {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15094243335
+    m_Localized: As estrelas Lendárias deixam de aparecer só uma vez por sessão.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: Sorte V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: Sorte V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: Sorte {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15098437634
+    m_Localized: As melhores chances que os bilhetes podem dar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: A Chave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: A Chave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: Traço de {0} mm que raspa numa só passada
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15098437638
+    m_Localized: Uma chave velha tira a película numa só passada, em vez de duas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: A Colher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: A Colher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: Traço de {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15102631938
+    m_Localized: 'O dobro da largura da chave: cada bilhete pede menos passadas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: O Cartão de Metal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: Cartão de Metal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: Traço de {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15102631942
+    m_Localized: 'O dobro da largura da colher: um bilhete sai em duas ou três passadas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: Bolsos Fundos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: Bolsos Fundos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: Cabem {0} bilhetes
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15102631946
+    m_Localized: Espaço para mais bilhetes revelados, assim você volta menos vezes às máquinas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: Bolsos Mais Fundos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: Bolsos Mais Fundos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: Cabem {0} bilhetes
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15102631950
+    m_Localized: Espaço para ainda mais antes de voltar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: Bolsos Sem Fundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: Sem Fundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: Cabem {0} bilhetes
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15106826240
+    m_Localized: Espaço para uma bela leva a cada viagem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: Uma Bolsa a Tiracolo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: Bolsa a Tiracolo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: Cabem {0} bilhetes
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15106826244
+    m_Localized: Uma bolsa para as maiores levas, assim você volta às máquinas ainda menos vezes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: Uma Segunda Máquina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: Máquina II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} máquinas funcionando'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15106826248
+    m_Localized: Um segundo scanner surge do piso do saguão e começa a receber bilhetes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: Uma Terceira Máquina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: Máquina III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} máquinas funcionando'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15106826252
+    m_Localized: Surge um terceiro scanner.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: Uma Quarta Máquina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: Máquina IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} máquinas funcionando'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15115214851
+    m_Localized: Surge um quarto scanner.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: Uma Quinta Máquina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: Máquina V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: Todas as {0} máquinas funcionando
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15115214855
+    m_Localized: O último dos cinco scanners do saguão.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: Leitura Rápida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: Leitura Rápida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: Uma leitura leva {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15115214859
+    m_Localized: Toda máquina escaneia um bilhete mais rápido.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: Leitura Mais Rápida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: Leitura Mais Rápida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: Uma leitura leva {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15119409155
+    m_Localized: Mais rápida outra vez.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: Leitura Rapidíssima
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: Leitura Rapidíssima
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: Uma leitura leva {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15119409159
+    m_Localized: Ainda mais rápida.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: Leitura Instantânea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: Leitura Instantânea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: Uma leitura leva {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15119409163
+    m_Localized: O mais rápido que o saguão consegue escanear.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: Filas Maiores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: Filas Maiores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: '{0} bilhetes por máquina'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15123603457
+    m_Localized: Cada máquina comporta mais bilhetes na fila, então você descarrega mais numa só visita.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: O Leque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: O Leque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: Um clique raspa todo o punhado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: Os bilhetes que você pega juntos se abrem em leque, lado a lado, e um clique com a Lâmina raspa todos eles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: A Lâmina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: A Lâmina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: Um clique raspa um bilhete inteiro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'Chega de passadas: toque na película uma vez e ela sai inteira.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: A Pilha Inteira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: Pilha Inteira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: Um clique envia a pilha inteira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: Os bilhetes voam para todas as vagas livres ao seu alcance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: Um Brilho de Sorte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: Brilho de Sorte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: Todo bilhete que brilha é Raro ou superior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: Um bilhete por vez brilha perto de você. Vale a pena ir atrás dele, mesmo que precise escalar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: Quebra-Sequência
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: Quebra-Sequência
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: No máximo {0} Comuns seguidos
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15127797771
+    m_Localized: Depois de uma sequência de Comuns, o próximo bilhete é Raro ou superior.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: O Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: Um ×{0} no rolo
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15127797775
+    m_Localized: Um ×1 no rolo dos scanners vira jackpot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: O Grande Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: Grande Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: O jackpot vira ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15131992064
+    m_Localized: O maior valor do rolo dobra.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: Um Punhado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: Um Punhado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: '{0} bilhetes de uma vez'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15131992068
+    m_Localized: Um clique num monte pega vários bilhetes. Cada um que você revela cai sozinho no bolso, e o próximo sobe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: Uma Braçada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: Uma Braçada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: '{0} bilhetes de uma vez'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15136186369
+    m_Localized: Cada clique num monte traz junto mais bilhetes soltos ao redor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: Um Montão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: Um Montão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: '{0} bilhetes de uma vez'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15140380674
+    m_Localized: Ainda mais bilhetes soltos vêm junto a cada clique num monte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: O Raspador Dourado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: Raspador Dourado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: '{0} bilhetes de uma vez, raspados num só traço'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15140380678
+    m_Localized: O prêmio por fazer tudo sozinho. É desbloqueado quando você tiver todas as melhorias de Passos, Bolsos, Punhados e Raspagem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: Tênis de Corrida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: Tênis de Corrida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: 'Shift: corrida a {0} m/s'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15144574976
+    m_Localized: Você começa andando. Com tênis de corrida, segure Shift para correr.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: Passo Leve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: Passo Leve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: Anda e corre 15% mais rápido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: A caminhada vai de 3,5 para 4 m/s e a corrida, de 6 para 6,9 m/s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: Passo Largo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: Passo Largo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: Corrida a {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15144574984
+    m_Localized: Até os trajetos mais longos pelo salão ficam mais curtos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: Um Crupiê
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: Crupiê
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} crupiê'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15148769283
+    m_Localized: Pega, raspa e entrega bilhetes por você.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: Um Segundo Crupiê
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: Crupiê II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} crupiês'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15152963585
+    m_Localized: Um Quarto Crupiê
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: Crupiê IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} crupiês'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15152963588
+    m_Localized: Um Quinto Crupiê
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: Crupiê V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} crupiês'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15152963591
+    m_Localized: Mãos Rápidas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: Mãos Rápidas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: Pega e raspa ×{0} mais rápido
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15152963594
+    m_Localized: Bandejas Grandes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: Bandejas Grandes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: '{0} bilhetes por viagem'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15157157890
+    m_Localized: Menos viagens até as máquinas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: Poder Triplo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: Poder Triplo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 crupiês, todos ×{0} mais rápidos
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 15157157894
+    m_Localized: Rolos Dourados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: Rolos Dourados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: Toda leitura paga o dobro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: Os rolos dos cinco scanners ficam dourados e todos os valores dobram.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: Dama da Sorte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: Dama da Sorte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: Chega de Comuns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Todo bilhete é Raro, Épico ou Lendário.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: Leitura em Lote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: Leitura em Lote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: Escaneia toda a fila da máquina de uma vez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Cada máquina escaneia de uma só vez tudo o que espera dentro dela e paga tudo junto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: A Equipe Completa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: Equipe Completa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 crupiês, todos rodam ×{0} mais rápido
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 8377438017937408
+    m_Localized: Botas de Escalada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: Botas de Escalada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: Salto de {0} m
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  - m_Id: 8377438122795008
+    m_Localized: Ande em direção ao monte para escalá-lo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: A moeda dela vai para o seu bolso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: A chave vai para o seu bolso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'A Chave: uma passada em vez de duas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: A colher vai para o seu bolso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'A Colher: o dobro da largura da chave.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: O cartão de metal vai para o seu bolso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'O Cartão de Metal: o dobro da largura da colher.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: A lâmina vai para o seu bolso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'A Lâmina: um clique raspa um bilhete inteiro.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'O Raspador Dourado: {0} bilhetes de uma vez, raspados num só traço.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760549
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760549
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

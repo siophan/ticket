@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_ko
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760559
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: 딸의 동전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: 딸의 동전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: 긁는 폭 16mm, 두 번에 벗겨짐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: 그의 딸이 준 선물이자, 처음부터 가진 유일한 도구입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: 행운 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: 행운 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: 행운 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15085854720
+    m_Localized: 복권의 등급은 집는 순간 정해집니다. 행운이 높을수록 희귀 이상 복권이 더 자주 나옵니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: 행운 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: 행운 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: 행운 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15090049024
+    m_Localized: 일반 복권은 줄고, 클로버와 다이아몬드는 늘어납니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: 행운 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: 행운 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: 행운 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15094243331
+    m_Localized: 집는 복권마다 확률이 더 좋아집니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: 행운 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: 행운 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: 행운 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15094243335
+    m_Localized: 전설 등급 별을 플레이할 때마다 한 번 볼까 말까 하던 시절은 끝났습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: 행운 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: 행운 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: 행운 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15098437634
+    m_Localized: 복권이 줄 수 있는 최고의 확률입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: 열쇠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: 열쇠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: 긁는 폭 {0}mm, 한 번에 벗겨짐
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15098437638
+    m_Localized: 낡은 열쇠는 은박을 두 번이 아니라 한 번에 벗겨 냅니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: 숟가락
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: 숟가락
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: 긁는 폭 {0}mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15102631938
+    m_Localized: 열쇠보다 폭이 두 배라서, 복권마다 긁는 횟수가 줄어듭니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: 금속 카드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: 금속 카드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: 긁는 폭 {0}mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15102631942
+    m_Localized: 숟가락보다 폭이 두 배라서, 복권 한 장을 두세 번만 긁으면 됩니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: 깊은 주머니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: 깊은 주머니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: 복권 {0}장까지 소지
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15102631946
+    m_Localized: 다 긁은 복권을 더 많이 담을 수 있어, 기계로 돌아가는 횟수가 줄어듭니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: 더 깊은 주머니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: 더 깊은 주머니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: 복권 {0}장까지 소지
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15102631950
+    m_Localized: 기계로 돌아가기 전에 훨씬 더 많이 담을 수 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: 끝없는 주머니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: 끝없는 주머니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: 복권 {0}장까지 소지
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15106826240
+    m_Localized: 오갈 때마다 한 보따리씩 담아 나를 수 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: 가죽 가방
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: 가죽 가방
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: 복권 {0}장까지 소지
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15106826244
+    m_Localized: 엄청난 양도 담을 수 있는 가죽 가방입니다. 기계로 돌아가는 일이 한층 더 줄어듭니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: 두 번째 기계
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: 기계 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: 기계 {0}대 가동 중
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15106826248
+    m_Localized: 로비 바닥에서 두 번째 스캐너가 솟아올라 복권을 받기 시작합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: 세 번째 기계
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: 기계 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: 기계 {0}대 가동 중
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15106826252
+    m_Localized: 세 번째 스캐너가 솟아오릅니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: 네 번째 기계
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: 기계 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: 기계 {0}대 가동 중
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15115214851
+    m_Localized: 네 번째 스캐너가 솟아오릅니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: 다섯 번째 기계
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: 기계 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: 기계 {0}대 모두 가동 중
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15115214855
+    m_Localized: 로비에 있는 스캐너 다섯 대 중 마지막 한 대입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: 빠른 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: 빠른 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: 스캔 한 번에 {0}초
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15115214859
+    m_Localized: 모든 기계가 복권을 더 빨리 스캔합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: 더 빠른 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: 더 빠른 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: 스캔 한 번에 {0}초
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15119409155
+    m_Localized: 한층 더 빨라집니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: 가장 빠른 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: 가장 빠른 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: 스캔 한 번에 {0}초
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15119409159
+    m_Localized: 더욱더 빨라집니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: 즉시 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: 즉시 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: 스캔 한 번에 {0}초
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15119409163
+    m_Localized: 로비에서 낼 수 있는 가장 빠른 스캔 속도입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: 더 긴 대기열
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: 더 긴 대기열
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: 기계당 복권 {0}장
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15123603457
+    m_Localized: 기계마다 대기열에 복권을 더 많이 넣어 둘 수 있어, 한 번 들를 때 더 많이 내려놓을 수 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: 부채꼴 펼치기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: 부채꼴 펼치기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: 클릭 한 번에 한 움큼이 모두 벗겨짐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: 한꺼번에 집은 복권이 나란히 부채꼴로 펼쳐지고, 칼날로 한 번 클릭하면 전부 벗겨집니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: 칼날
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: 칼날
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: 클릭 한 번에 복권 한 장이 다 벗겨짐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 더는 긁을 필요가 없습니다. 은박에 한 번만 닿아도 전부 벗겨져 나갑니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: 뭉치 통째로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: 뭉치 통째로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: 클릭 한 번에 뭉치를 통째로 보냄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: 손이 닿는 범위의 모든 빈자리로 복권이 날아갑니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: 행운의 반짝임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: 행운의 반짝임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: 반짝이는 복권은 희귀 이상
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: 가까이 있는 복권 중 한 번에 한 장이 반짝입니다. 더미를 올라가야 하더라도 노려 볼 만합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: 불운 끊기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: 불운 끊기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: 일반 복권 연속 최대 {0}장
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15127797771
+    m_Localized: 일반 복권이 연달아 나오면 다음 복권은 희귀 이상입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: 잭팟
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: 잭팟
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: 릴에 ×{0} 추가
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15127797775
+    m_Localized: 스캐너 릴의 ×1 한 칸이 잭팟으로 바뀝니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: 그랜드 잭팟
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: 그랜드 잭팟
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: 잭팟 배율 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15131992064
+    m_Localized: 릴에서 가장 큰 칸이 두 배가 됩니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: 한 움큼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: 한 움큼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: 한 번에 {0}장씩 집음
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15131992068
+    m_Localized: 더미를 한 번 클릭하면 복권을 여러 장 집습니다. 다 긁은 복권은 저절로 주머니에 들어가고, 다음 복권이 올라옵니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: 한 아름
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: 한 아름
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: 한 번에 {0}장씩 집음
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15136186369
+    m_Localized: 더미를 클릭할 때마다 그 주변에서 겉에 놓인 복권을 더 많이 집어 올립니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: 한 무더기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: 한 무더기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: 한 번에 {0}장씩 집음
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15140380674
+    m_Localized: 더미를 클릭할 때마다 겉에 놓인 복권이 훨씬 더 많이 딸려 옵니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: 황금 긁개
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: 황금 긁개
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: 한 번에 {0}장씩 집고, 한 번 긁으면 모두 벗겨짐
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15140380678
+    m_Localized: 모든 일을 손수 해 온 보상입니다. ‘걸음’, ‘주머니’, ‘한 움큼’, ‘도구’ 업그레이드를 모두 갖추면 열립니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: 운동화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: 운동화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Shift 달리기 속도 {0}m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15144574976
+    m_Localized: 처음에는 걷기만 할 수 있습니다. 운동화를 신으면 Shift를 누르고 있는 동안 달립니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: 가벼운 발걸음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: 가벼운 발걸음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: 걷기·달리기 속도 15% 증가
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: 걷기 속도는 3.5에서 4m/s로, 달리기 속도는 6에서 6.9m/s로 오릅니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: 큰 보폭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: 큰 보폭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: 달리기 속도 {0}m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15144574984
+    m_Localized: 홀을 가로지르는 가장 먼 길도 짧아집니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: 크루피어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: 크루피어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: 크루피어 {0}명
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15148769283
+    m_Localized: 대신 복권을 집고, 긁고, 배달해 줍니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: 두 번째 크루피어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: 크루피어 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: 크루피어 {0}명
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15152963585
+    m_Localized: 네 번째 크루피어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: 크루피어 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: 크루피어 {0}명
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15152963588
+    m_Localized: 다섯 번째 크루피어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: 크루피어 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: 크루피어 {0}명
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15152963591
+    m_Localized: 재빠른 손
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: 재빠른 손
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: 집기·긁기 속도 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15152963594
+    m_Localized: 큰 쟁반
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: 큰 쟁반
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: 한 번에 {0}장씩 운반
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15157157890
+    m_Localized: 기계까지 오가는 횟수가 줄어듭니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: 트리플 파워
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: 트리플 파워
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 크루피어 3명, 전원 속도 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 15157157894
+    m_Localized: 황금 릴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: 황금 릴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: 모든 스캔 당첨금 2배
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: 스캐너 다섯 대의 릴이 모두 황금빛으로 물들고, 모든 칸이 두 배가 됩니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: 행운의 여신
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: 행운의 여신
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: 더 이상 일반 복권 없음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: 모든 복권이 희귀, 영웅, 전설 중 하나입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: 일괄 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: 일괄 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: 한 번에 기계의 대기열 전체를 스캔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: 각 기계가 안에서 기다리는 복권을 한 번에 모두 스캔하고, 당첨금도 한꺼번에 지급합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: 크루피어 총출동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: 총출동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 크루피어 6명, 전원 주행 속도 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 8377438017937408
+    m_Localized: 등산화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: 등산화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: 점프 높이 {0}m
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  - m_Id: 8377438122795008
+    m_Localized: 더미를 향해 걸으면 올라갈 수 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: 딸의 동전을 주머니에 넣습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: 열쇠를 주머니에 넣습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: '열쇠: 두 번이 아니라 한 번에 벗겨 냅니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: 숟가락을 주머니에 넣습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: '숟가락: 열쇠보다 폭이 두 배입니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: 금속 카드를 주머니에 넣습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: '금속 카드: 숟가락보다 폭이 두 배입니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: 칼날을 주머니에 넣습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: '칼날: 클릭 한 번에 복권 한 장이 다 벗겨집니다.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: '황금 긁개: 한 번에 {0}장씩 집고, 한 번 긁으면 모두 벗겨집니다.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760559
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760559
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

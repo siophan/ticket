@@ -1,0 +1,10 @@
+{
+  "started": "2026-11-30T08:31:51.0220100Z",
+  "playSeconds": 30.0,
+  "exceptions": 0,
+  "errors": 0,
+  "warnings": 2,
+  "scenes": ["Main (loaded=True)", "Casino (loaded=True)"],
+  "camera": "MainCamera pos=(0.01, 1.51, 7.25) rot=(44.85, 14.85, 0.00)",
+  "states": ["0.0s InitializationState", "0.7s MainMenuState", "12.4s LevelLoadingState", "14.7s LevelPreparationState", "14.8s LevelLoopState"]
+}

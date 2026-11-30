@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cc147ff69d000b00b83244b524ef93b, type: 3}
+  m_Name: StoryNotesConfig
+  m_EditorClassIdentifier:
+  <Notes>k__BackingField:
+  - <Paper>k__BackingField: {fileID: 114884547391421755, guid: 19804c82544dafc4cb8a5cec1984345a, type: 2}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:958f33c1e39564d0f972b07906ac9f5d
+      m_TableEntryReference:
+        m_KeyId: 3509575680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 2
+    <IsInDemo>k__BackingField: 1
+  - <Paper>k__BackingField: {fileID: 114884547391421755, guid: c87f3e26c5284c546bdb347022c917c8, type: 2}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:958f33c1e39564d0f972b07906ac9f5d
+      m_TableEntryReference:
+        m_KeyId: 3517964288
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 40
+    <IsInDemo>k__BackingField: 1
+  - <Paper>k__BackingField: {fileID: 114372920208702427, guid: 9a9b313eef7eb5f459b99ef99ad321ae, type: 2}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:958f33c1e39564d0f972b07906ac9f5d
+      m_TableEntryReference:
+        m_KeyId: 3517964289
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 140
+    <IsInDemo>k__BackingField: 1
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 420
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 1320
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 2640
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 4870
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 9930
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 16980
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 30780
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 36700
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 43140
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 58100
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 66510
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 1
+    <HandOutScan>k__BackingField: 87540
+    <IsInDemo>k__BackingField: 0
+  - <Paper>k__BackingField: {fileID: 0}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 0
+    <HandOutScan>k__BackingField: 0
+    <IsInDemo>k__BackingField: 0
+  <ExtraNotes>k__BackingField:
+  - <Paper>k__BackingField: {fileID: 114372920208702427, guid: 2acee34ac1e87f94288c52f60b204999, type: 2}
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:958f33c1e39564d0f972b07906ac9f5d
+      m_TableEntryReference:
+        m_KeyId: 8349484537864192
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <ComesFromPiles>k__BackingField: 0
+    <HandOutScan>k__BackingField: 0
+    <IsInDemo>k__BackingField: 1
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_pt-BR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "Ganhei de novo. Vinte no primeiro bilhete, cinquenta no terceiro, e o homem do balcão riu: disse que eu tenho um dom.\nComprei pra ela a bicicleta vermelha na volta. À vista.\nAcho que nossa sorte enfim virou. Amanhã eu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "PAPAI ESSA É MINHA MOEDA DA SORTE.\nELA TEM UMA COROA PORQUE VOCÊ É O REI DA SORTE.\nGUARDA ELA NO BOLSO E VOCÊ VAI GANHAR TODA VEZ.\nVOCÊ TEM QUE DEVOLVER ELA QUANDO VOCÊ FICAR RICO.\nCOM AMOR DE MIM"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "Estimado cliente,\nParabéns! Nossa equipe do balcão nos conta que o senhor tem um dom, e o Lucky Ticket sempre recompensa um dom.\nQueira aceitar seu título de Sócio Ouro e dez bilhetes de cortesia, para raspar em nosso cassino a qualquer hora. Nossas portas estão sempre abertas, e o primeiro drinque é por conta da casa.\nNosso cofre está em cada bilhete. Continue raspando e, um dia, ele se abrirá para o senhor.\nCom nossos mais calorosos votos,\nOs Proprietários"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  A SORTE NUNCA DORME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "Quanto mais alto no monte,\nmelhores as chances."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

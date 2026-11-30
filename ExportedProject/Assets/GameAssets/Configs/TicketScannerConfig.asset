@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caabc32fb560499a861d916f3fb39890, type: 3}
+  m_Name: TicketScannerConfig
+  m_EditorClassIdentifier:
+  <QueueCapacity>k__BackingField: 5
+  <ScanDuration>k__BackingField: 24
+  <Multipliers>k__BackingField:
+  - <Multiplier>k__BackingField: 1
+    <Weight>k__BackingField: 70
+  - <Multiplier>k__BackingField: 2
+    <Weight>k__BackingField: 20
+  - <Multiplier>k__BackingField: 3
+    <Weight>k__BackingField: 6
+  - <Multiplier>k__BackingField: 5
+    <Weight>k__BackingField: 3
+  - <Multiplier>k__BackingField: 10
+    <Weight>k__BackingField: 1
+  <MultiplierLockDuration>k__BackingField: 0.4
+  <ReelSpinDuration>k__BackingField: 2
+  <JackpotWeight>k__BackingField: 1
+  <JackpotPaidOutSound>k__BackingField: 95
+  <JackpotPaidOutEffect>k__BackingField: 6

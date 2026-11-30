@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50ada926967dacec31d2619e390a264c, type: 3}
+  m_Name: ContactShadow
+  m_EditorClassIdentifier:
+  m_Active: 1
+  shader: {fileID: 4800000, guid: b44c3ef469095a9469701dd2aef5e94f, type: 3}
+  settings:
+    <RenderEvent>k__BackingField: 400
+    <Downsample>k__BackingField: 2
+    <Darkness>k__BackingField: 0.3
+    <Width>k__BackingField: 0.016
+    <MinReach>k__BackingField: 0.75
+    <MaxReach>k__BackingField: 6
+    <MinGap>k__BackingField: 0.003
+    <MaxGap>k__BackingField: 0.25

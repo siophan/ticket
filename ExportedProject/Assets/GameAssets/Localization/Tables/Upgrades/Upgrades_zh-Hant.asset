@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_zh-Hant
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-Hant
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760562
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: 她的硬幣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: 她的硬幣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: 刮痕寬 16 公釐，需刮兩遍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: 他女兒送的禮物，也是你一開始唯一的工具。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: 運氣 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: 運氣 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: 運氣 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15085854720
+    m_Localized: 彩券的等級在你拿起時就已決定。運氣能讓稀有以上的彩券更常出現。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: 運氣 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: 運氣 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: 運氣 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15090049024
+    m_Localized: 普通彩券變少，幸運草和鑽石變多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: 運氣 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: 運氣 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: 運氣 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15094243331
+    m_Localized: 你拿起的每一張彩券，勝算都更高。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: 運氣 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: 運氣 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: 運氣 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15094243335
+    m_Localized: 傳說級的星星，不再是每次遊玩只見一次的稀客。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: 運氣 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: 運氣 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: 運氣 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15098437634
+    m_Localized: 彩券所能給的最高勝算。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: 鑰匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: 鑰匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: 刮痕寬 {0} 公釐，一遍刮淨
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15098437638
+    m_Localized: 一把舊鑰匙，刮一遍就能刮淨塗層，不必再刮兩遍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: 湯匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: 湯匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: 刮痕寬 {0} 公釐
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15102631938
+    m_Localized: 寬度是鑰匙的兩倍，每張彩券都能少刮幾下。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: 金屬卡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: 金屬卡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: 刮痕寬 {0} 公釐
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15102631942
+    m_Localized: 寬度是湯匙的兩倍，刮個兩三下就能刮淨一張彩券。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: 深口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: 深口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: 可攜帶 {0} 張彩券
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15102631946
+    m_Localized: 能裝更多刮開的彩券，不必那麼常走回掃描機。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: 超深口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: 超深口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: 可攜帶 {0} 張彩券
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15102631950
+    m_Localized: 走回去之前，還能裝得更多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: 無底口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: 無底口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: 可攜帶 {0} 張彩券
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15106826240
+    m_Localized: 每一趟都能裝上一大批。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: 側背包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: 側背包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: 可攜帶 {0} 張彩券
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15106826244
+    m_Localized: 側背包裝得下最大批的彩券，走回掃描機的次數又更少了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: 第二台掃描機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: 掃描機 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} 台掃描機運轉中'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15106826248
+    m_Localized: 第二台掃描機從前廳地板升起，開始收彩券。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: 第三台掃描機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: 掃描機 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} 台掃描機運轉中'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15106826252
+    m_Localized: 第三台掃描機升起。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: 第四台掃描機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: 掃描機 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} 台掃描機運轉中'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15115214851
+    m_Localized: 第四台掃描機升起。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: 第五台掃描機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: 掃描機 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: 全部 {0} 台掃描機運轉中
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15115214855
+    m_Localized: 前廳五台掃描機中的最後一台。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: 快速掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: 快速掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: 每次掃描 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15115214859
+    m_Localized: 每台掃描機掃描彩券的速度更快。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: 高速掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: 高速掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: 每次掃描 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15119409155
+    m_Localized: 又更快了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: 極速掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: 極速掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: 每次掃描 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15119409159
+    m_Localized: 還能更快。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: 瞬間掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: 瞬間掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: 每次掃描 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15119409163
+    m_Localized: 前廳所能達到的最快掃描速度。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: 加長佇列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: 加長佇列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: 每台可排 {0} 張彩券
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15123603457
+    m_Localized: 每台掃描機能讓更多彩券排隊等候，跑一趟就能卸下更多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: 扇形攤開
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: 扇形攤開
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: 點一下就刮淨整把彩券
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: 一起拿起的彩券會並排攤成扇形，用「刀片」點一下就能全部刮淨。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: 刀片
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: 刀片
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: 點一下就刮淨一張彩券
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 不必再刮：輕觸塗層一下，整片就會剝落。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: 整疊送出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: 整疊送出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: 點一下就送出整疊彩券
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: 彩券會飛進伸手可及的每一個空位。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: 幸運閃光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: 幸運閃光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: 閃光的彩券必為稀有以上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: 你附近每次只會有一張彩券閃光。就算得爬上去，也值得去拿。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: 霉運剋星
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: 霉運剋星
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: 普通彩券最多連續 {0} 張
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15127797771
+    m_Localized: 連續拿到普通彩券之後，下一張必為稀有以上。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: 大獎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: 大獎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: 轉輪上出現 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15127797775
+    m_Localized: 掃描機轉輪上的一格 ×1 會變成大獎。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: 超級大獎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: 超級大獎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: 大獎變為 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15131992064
+    m_Localized: 轉輪上最大的那一格翻倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: 一小把
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: 一小把
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: 一次拿 {0} 張
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15131992068
+    m_Localized: 在彩券堆上點一下，就能拿起好幾張。每張刮開的彩券都會自己落進口袋，下一張隨即升上來。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: 一大把
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: 一大把
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: 一次拿 {0} 張
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15136186369
+    m_Localized: 每次點擊彩券堆，都會帶起周圍更多表層的彩券。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: 一大堆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: 一大堆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: 一次拿 {0} 張
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15140380674
+    m_Localized: 每次點擊彩券堆，帶起的表層彩券又更多了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: 黃金刮刀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: 黃金刮刀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: 一次拿 {0} 張，一刮就全部刮淨
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15140380678
+    m_Localized: 凡事親力親為的獎賞。擁有腳程、口袋、一把抓與工具的所有升級後解鎖。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: 慢跑鞋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: 慢跑鞋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Shift 跑步速度 {0} 公尺/秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15144574976
+    m_Localized: 一開始只能用走的。有了慢跑鞋，按住 Shift 就能跑步。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: 腳步輕盈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: 腳步輕盈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: 走路與跑步加快 15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: 走路從每秒 3.5 公尺加快到 4 公尺，跑步從 6 公尺加快到 6.9 公尺。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: 大步流星
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: 大步流星
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: 跑步速度 {0} 公尺/秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15144574984
+    m_Localized: 連橫越大廳的最遠路程都縮短了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: 一名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: 荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15148769283
+    m_Localized: 替你拿彩券、刮彩券、送彩券。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: 第二名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: 荷官 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15152963585
+    m_Localized: 第四名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: 荷官 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15152963588
+    m_Localized: 第五名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: 荷官 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15152963591
+    m_Localized: 眼明手快
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: 眼明手快
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: 拿券與刮券速度 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15152963594
+    m_Localized: 大托盤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: 大托盤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: 每趟 {0} 張彩券
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15157157890
+    m_Localized: 少跑幾趟掃描機。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: 三倍動力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: 三倍動力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 名荷官，全員加速 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 15157157894
+    m_Localized: 黃金轉輪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: 黃金轉輪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: 每次掃描獎金加倍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: 五台掃描機的轉輪全都變成金色，每一格都翻倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: 幸運女神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: 幸運女神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: 不再出現普通彩券
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: 每張彩券都是稀有、史詩或傳說。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: 批次掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: 批次掃描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: 一次掃完整台掃描機的佇列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: 每台掃描機一次就能掃完機內所有等候的彩券，並一口氣全部付清。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: 全員到齊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: 全員到齊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 名荷官，全員滑行速度 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 8377438017937408
+    m_Localized: 登山靴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: 登山靴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: 跳躍高度 {0} 公尺
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  - m_Id: 8377438122795008
+    m_Localized: 朝彩券堆走過去，就能爬上去。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: 她的硬幣放進了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: 鑰匙放進了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 鑰匙：刮一遍就夠，不必刮兩遍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: 湯匙放進了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 湯匙：寬度是鑰匙的兩倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: 金屬卡放進了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 金屬卡：寬度是湯匙的兩倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: 刀片放進了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 刀片：點一下就刮淨一張彩券。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 黃金刮刀：一次拿 {0} 張，一刮就全部刮淨。
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760562
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760562
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

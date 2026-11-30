@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_zh-Hans
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "今天又赢了。第一张就中了二十，第三张又中了五十，柜台后面那个男人哈哈大笑，说我有天赋。\n\n回家路上，我给她买下了那辆红色自行车。付的是现金。\n\n我觉得，我们家的运气这回总算转过来了。明天我就"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "爸爸这个是我的幸运硬币。\n上面有个王冠因为你是运气大王。\n把它放在口袋里你就每次都会赢。\n等你发财了你要把它还给我。\n爱你的我"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "尊敬的贵宾：\n恭喜您！柜台员工告诉我们，您有天赋，而 Lucky Ticket 向来厚待有天赋的人。\n特为您奉上金卡会员资格及十张免费彩票，可随时在本赌场刮开，敬请笑纳。我们的大门永远敞开，第一杯酒由本店奉送。\n每一张彩票上都印着我们的金库。请继续刮下去，总有一天，它会为您打开。\n谨致最温暖的祝福\n东家"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  好运永不眠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "彩票堆越往上，\n胜算越大。"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

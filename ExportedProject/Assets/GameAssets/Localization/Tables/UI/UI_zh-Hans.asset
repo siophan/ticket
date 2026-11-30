@@ -1,0 +1,1327 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_zh-Hans
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: d0c62a89766b04e529d0b83b61772245, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875399205519569
+  m_TableData:
+  - m_Id: 1540281589760
+    m_Localized: 这将清除全部进度，包括钞票和升级。设置会保留。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1530563387392
+    m_Localized: 开始新游戏？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1386338050048
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1550691852288
+    m_Localized: 进度已保存。要关闭游戏吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1544920489984
+    m_Localized: 退出游戏？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1567125135360
+    m_Localized: 进度已保存。要返回主菜单吗？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1563413176320
+    m_Localized: 返回主菜单？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1381715927040
+    m_Localized: 是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1201352466432
+    m_Localized: 继续游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1224282726400
+    m_Localized: 制作人员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1239210254336
+    m_Localized: 试玩版
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244637683712
+    m_Localized: 试玩版 · 完整版即将推出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1256121688064
+    m_Localized: 试玩进度将继承至完整版。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1207622950912
+    m_Localized: 新游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1228917432320
+    m_Localized: 退出游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1212660310016
+    m_Localized: 设置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1275960745984
+    m_Localized: 一张不落，全部刮开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1571659177984
+    m_Localized: v{0} | 试玩版
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 1233472446464
+    m_Localized: 加入 Steam 愿望单
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1369107849216
+    m_Localized: 退出游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1362027864064
+    m_Localized: 返回主菜单
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1338363600896
+    m_Localized: 继续
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1351533715456
+    m_Localized: 设置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1322253279232
+    m_Localized: 游戏进度会随时自动保存。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1309582286848
+    m_Localized: 已暂停
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800173248513
+    m_Localized: 丢下彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054211
+    m_Localized: 互动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054208
+    m_Localized: 跳跃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054209
+    m_Localized: 奔跑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800173248514
+    m_Localized: 升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800164859904
+    m_Localized: 后退
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800160665600
+    m_Localized: 前进
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800164859905
+    m_Localized: 向左移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800164859906
+    m_Localized: 向右移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800173248512
+    m_Localized: 放大
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730359058432
+    m_Localized: 环境音
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672667649
+    m_Localized: 静音
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654530236416
+    m_Localized: 环境光遮蔽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293377
+    m_Localized: 抗锯齿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444879
+    m_Localized: FXAA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444878
+    m_Localized: 关闭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444880
+    m_Localized: SMAA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444881
+    m_Localized: TAA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654538625024
+    m_Localized: 应用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654479904770
+    m_Localized: 亮度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654542819328
+    m_Localized: 取消
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1881546940416
+    m_Localized: 操作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1881572106240
+    m_Localized: 备用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1897489489920
+    m_Localized: 按键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1881563717632
+    m_Localized: 主要
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609986
+    m_Localized: 操作提示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1988824653824
+    m_Localized: 复制
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609985
+    m_Localized: 显示界面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730354864130
+    m_Localized: 音效
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672667648
+    m_Localized: 静音
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654479904769
+    m_Localized: 视野
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654479904768
+    m_Localized: 帧率上限
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444869
+    m_Localized: 120
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444870
+    m_Localized: 144
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444871
+    m_Localized: 240
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444867
+    m_Localized: 30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444868
+    m_Localized: 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444872
+    m_Localized: 无限制
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052098
+    m_Localized: X 轴灵敏度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052099
+    m_Localized: Y 轴灵敏度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246401
+    m_Localized: 响应曲线
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293379
+    m_Localized: 体积光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605217804289
+    m_Localized: 镜头晃动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609987
+    m_Localized: 界面缩放
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052100
+    m_Localized: 反转 X 轴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246400
+    m_Localized: 反转 Y 轴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857795
+    m_Localized: 反转 X 轴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052096
+    m_Localized: 反转 Y 轴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581901668352
+    m_Localized: 语言
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246402
+    m_Localized: 左摇杆死区
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857794
+    m_Localized: 灵敏度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730354864128
+    m_Localized: 总音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20626530304
+    m_Localized: 静音
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654463127552
+    m_Localized: 显示器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1490541338624
+    m_Localized: 显示器 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 1730354864129
+    m_Localized: 音乐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668473344
+    m_Localized: 静音
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1477916483584
+    m_Localized: 关
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1464939307008
+    m_Localized: 开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955375079424
+    m_Localized: 打开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1745768931328
+    m_Localized: 调整赌场的音量。把滑块拖到零即可静音。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1745764737024
+    m_Localized: 音频
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1862039232512
+    m_Localized: 选中键位后按下要绑定的按键，按 Start 取消。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1862035038208
+    m_Localized: 手柄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787254792193
+    m_Localized: 调整视角与刮奖对鼠标和手柄的响应。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787254792192
+    m_Localized: 控制
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1623190396928
+    m_Localized: 游戏中的所见所感。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1623186202624
+    m_Localized: 游戏设置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819731288064
+    m_Localized: 点击键位后按下要绑定的按键，按 Esc 取消。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819727093760
+    m_Localized: 键盘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1691406557184
+    m_Localized: 分辨率、画质和视野。更改需点击“应用”后生效。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1691402362880
+    m_Localized: 画面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1518420877312
+    m_Localized: 请按键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1913071329280
+    m_Localized: 隐私政策
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654484099073
+    m_Localized: 预设
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444885
+    m_Localized: 自定义
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444889
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444887
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444888
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444891
+    m_Localized: 超高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444890
+    m_Localized: 非常高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444886
+    m_Localized: 非常低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605217804290
+    m_Localized: 减弱屏幕震动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1449739149312
+    m_Localized: 恢复默认
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654458933249
+    m_Localized: 分辨率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246403
+    m_Localized: 右摇杆死区
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769546440704
+    m_Localized: 震动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857792
+    m_Localized: 鼠标
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20685250560
+    m_Localized: 按住
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444864
+    m_Localized: 切换
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654458933248
+    m_Localized: 显示模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444865
+    m_Localized: 全屏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444866
+    m_Localized: 窗口化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054210
+    m_Localized: 操作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605201027072
+    m_Localized: 常规
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605217804288
+    m_Localized: 舒适度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654454738944
+    m_Localized: 显示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052097
+    m_Localized: 手柄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609984
+    m_Localized: 界面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857793
+    m_Localized: 鼠标
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800152276992
+    m_Localized: 移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605221998592
+    m_Localized: 隐私
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654484099072
+    m_Localized: 画质
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769529663488
+    m_Localized: 刮奖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730350669824
+    m_Localized: 音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293376
+    m_Localized: 阴影
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444876
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444874
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444875
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444873
+    m_Localized: 关闭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444877
+    m_Localized: 超高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605221998593
+    m_Localized: 共享游戏数据
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953152
+    m_Localized: 音频
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953155
+    m_Localized: 手柄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953153
+    m_Localized: 控制
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581666787328
+    m_Localized: 游戏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953154
+    m_Localized: 键盘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581687758848
+    m_Localized: 画面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293378
+    m_Localized: 纹理
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444882
+    m_Localized: 全分辨率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444883
+    m_Localized: 半分辨率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444884
+    m_Localized: 四分之一分辨率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1398883213312
+    m_Localized: 设置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605209415680
+    m_Localized: 教学提示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1504881664000
+    m_Localized: 未绑定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654467321856
+    m_Localized: 垂直同步
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323024468303872
+    m_Localized: '{0}%'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 1076793946660864
+    m_Localized: 制作人员
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1076794064101376
+    m_Localized: 《100,000 Tickets》的制作团队。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134595
+    m_Localized: 传说
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134592
+    m_Localized: 普通
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134593
+    m_Localized: 稀有
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134594
+    m_Localized: 史诗
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216247955456
+    m_Localized: 拿起
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282048
+    m_Localized: 刮开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282049
+    m_Localized: 刮净
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282050
+    m_Localized: 收进口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282051
+    m_Localized: 投入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282052
+    m_Localized: 全部投入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476352
+    m_Localized: 拿不下了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476353
+    m_Localized: 没有彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476354
+    m_Localized: 扫描机已满
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476355
+    m_Localized: 输入密码
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476356
+    m_Localized: 放入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476357
+    m_Localized: 移动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864960
+    m_Localized: 放到这里
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864961
+    m_Localized: 交换
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864962
+    m_Localized: 放回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864963
+    m_Localized: 无奖可兑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216466059264
+    m_Localized: 没有密码彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216466059265
+    m_Localized: 收起
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216466059266
+    m_Localized: 阅读
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216663191552
+    m_Localized: 打开升级面板，购买“{0}”
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47216663191553
+    m_Localized: 从彩票堆里拿一张
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216663191554
+    m_Localized: 把彩票投入扫描机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216721911808
+    m_Localized: ESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106112
+    m_Localized: 空格
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106113
+    m_Localized: ENTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106114
+    m_Localized: TAB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106115
+    m_Localized: 上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106116
+    m_Localized: 下
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106117
+    m_Localized: 左
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106118
+    m_Localized: 右
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216730300416
+    m_Localized: SHIFT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494720
+    m_Localized: ALT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494721
+    m_Localized: ALT GR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494722
+    m_Localized: CTRL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494723
+    m_Localized: PG DN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494724
+    m_Localized: PG UP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494725
+    m_Localized: HOME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689024
+    m_Localized: END
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689025
+    m_Localized: INS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689026
+    m_Localized: DEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689027
+    m_Localized: CAPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689028
+    m_Localized: PRT SC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689029
+    m_Localized: SCR LK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689030
+    m_Localized: PAUSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216747077632
+    m_Localized: CMD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216751271936
+    m_Localized: OPT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365632
+    m_Localized: 购买  |  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47217271365633
+    m_Localized: 已拥有
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365634
+    m_Localized: "需要：{0}\n{1}"
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47217271365635
+    m_Localized: 、
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365636
+    m_Localized: 非卖品
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365637
+    m_Localized: "仅限完整版\n按下加入愿望单"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47239211769856
+    m_Localized: 每次扫描都有奖金倍率：×{0} 至 ×{1}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47249177436160
+    m_Localized: '{0:0.#}% 的彩票'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47254437093376
+    m_Localized: 头奖 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47254437093377
+    m_Localized: '{0} ×{1}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47260183289856
+    m_Localized: "你清理了 {0:N0} 张彩票。还有 {1:N0} 张在等着你，\n金库也是。"
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47272824922112
+    m_Localized: "数据分析 ID\n<size=62%>{0}</size>"
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 47311018254336
+    m_Localized: 加载中...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47318446366720
+    m_Localized: 感谢游玩。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47325899644928
+    m_Localized: 主菜单
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47332274987008
+    m_Localized: 试玩结束
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47337643696128
+    m_Localized: 感谢游玩。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47348905402368
+    m_Localized: 一张彩票能赢多少
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47352185348096
+    m_Localized: 刮开每一格。出现次数最多的符号胜出。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47359584100352
+    m_Localized: 金库密码
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47363820347392
+    m_Localized: 请扫描彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47369352634368
+    m_Localized: 扫描中...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47379947446272
+    m_Localized: 荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47409399848960
+    m_Localized: 扫描机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47439703695360
+    m_Localized: 口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47468380151808
+    m_Localized: 工具
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47498650443776
+    m_Localized: 步伐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47525296857088
+    m_Localized: 幸运
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47554220777472
+    m_Localized: 抓取
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47580598755328
+    m_Localized: 已购买
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47594070859776
+    m_Localized: 升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47612957810688
+    m_Localized: 信件
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47639042187264
+    m_Localized: 放大
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47643366514688
+    m_Localized: 奔跑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47646638071808
+    m_Localized: 丢下彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47652287799296
+    m_Localized: 升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 318469638709248
+    m_Localized: 游戏制作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1139303433363456
+    m_Localized: 按住购买“{0}”
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 4804121453387776
+    m_Localized: 保存
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4804121524690944
+    m_Localized: 已保存
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4810817848467456
+    m_Localized: 动态模糊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837606809395200
+    m_Localized: 报告问题
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219264
+    m_Localized: 报告问题
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219265
+    m_Localized: 告诉我们哪里出了问题。每份报告我们都会认真阅读。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219266
+    m_Localized: 发生了什么？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219267
+    m_Localized: 你当时在做什么？出了什么问题？能让问题再次出现的步骤最有帮助。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219268
+    m_Localized: 随报告发送的内容
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219269
+    m_Localized: 你上次暂停时的截图、游戏日志、存档文件和电脑配置。点击“发送报告”之前，不会发送任何内容。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219270
+    m_Localized: 发送报告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219271
+    m_Localized: 保存为文件
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219272
+    m_Localized: 打开文件夹
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219273
+    m_Localized: 正在保存报告...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219274
+    m_Localized: 报告已保存。点击“打开文件夹”即可查看。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219275
+    m_Localized: 无法保存报告。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219276
+    m_Localized: 正在发送报告...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219277
+    m_Localized: 已发送，谢谢！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219278
+    m_Localized: 无法发送报告。请检查网络连接后重试。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219279
+    m_Localized: 此版本无法发送报告，请改用“保存为文件”。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198041120768
+    m_Localized: 游戏意外关闭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198183727104
+    m_Localized: 上次游戏因崩溃结束或被强制关闭。附带日志的报告有助于解决问题。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198183727105
+    m_Localized: 发生问题时你正在做什么？（选填）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198187921408
+    m_Localized: 保存报告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198187921409
+    m_Localized: 关闭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198187921410
+    m_Localized: 已保存 {0}。点击“打开文件夹”即可查看。
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 5203198204698624
+    m_Localized: 无法保存报告：{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 5203198204698625
+    m_Localized: 无法发送：{0}。报告已保存，点击“打开文件夹”即可查看。
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 5203198204698626
+    m_Localized: 此版本未设置发送功能。请保存报告，然后自行附上文件。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5411844666679296
+    m_Localized: 提供反馈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5519041790730240
+    m_Localized: 把密码彩票放到密码架上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622376157184
+    m_Localized: 无法验证正版
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232512
+    m_Localized: Steam 无法验证此游戏副本。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232513
+    m_Localized: 请在 Steam 购买本游戏以继续游玩；如果你已拥有本游戏，请从 Steam 库中启动。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232514
+    m_Localized: 在 Steam 购买
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232515
+    m_Localized: 进度已保存。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7760249883713536
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087231976693760
+    m_Localized: 统计
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579840
+    m_Localized: 彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579841
+    m_Localized: 钞票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579842
+    m_Localized: 游戏进度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579843
+    m_Localized: 已清理彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579844
+    m_Localized: 你刮开的彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579845
+    m_Localized: 荷官刮开的彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579846
+    m_Localized: 抓到的幸运闪光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579847
+    m_Localized: 刮掉的涂层
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774144
+    m_Localized: 收入
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774145
+    m_Localized: 支出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774146
+    m_Localized: 最高奖金
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774147
+    m_Localized: 头奖次数
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774148
+    m_Localized: 最高倍率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774149
+    m_Localized: 游戏时长
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162752
+    m_Localized: 已购升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162753
+    m_Localized: 找到的信件
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162754
+    m_Localized: 找到的密码片段
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162755
+    m_Localized: '{0:N0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 8087232081551360
+    m_Localized: '{0:N0} / {1:N0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 8087232085745664
+    m_Localized: '{0:N2} 平方米'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 8087232085745665
+    m_Localized: ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 8087232085745666
+    m_Localized: '{0} 小时 {1} 分钟'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 8087232085745667
+    m_Localized: '{0} 分钟'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 8442675622567936
+    m_Localized: HDR 亮度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9892510666055680
+    m_Localized: 戴上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10572212275765248
+    m_Localized: 环境光遮蔽强度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10969757011402752
+    m_Localized: 滑动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062300205056
+    m_Localized: 完整版中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674048
+    m_Localized: 多个结局
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674049
+    m_Localized: 替你清理彩票的机器人荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674050
+    m_Localized: 三把更好的刮刀，直到黄金刮刀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674051
+    m_Localized: 升级面板上还有 {0:N0} 项升级
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519569
+  - m_Id: 11327206700605440
+    m_Localized: 手柄
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875399205519569
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 1571659177984
+        - id: 1490541338624
+        - id: 323024468303872
+        - id: 47216663191552
+        - id: 47217271365632
+        - id: 47217271365634
+        - id: 47239211769856
+        - id: 47249177436160
+        - id: 47254437093376
+        - id: 47254437093377
+        - id: 47260183289856
+        - id: 47272824922112
+        - id: 1139303433363456
+        - id: 5203198187921410
+        - id: 5203198204698624
+        - id: 5203198204698625
+        - id: 8087232073162755
+        - id: 8087232081551360
+        - id: 8087232085745664
+        - id: 8087232085745665
+        - id: 8087232085745666
+        - id: 8087232085745667
+        - id: 10995062396674051

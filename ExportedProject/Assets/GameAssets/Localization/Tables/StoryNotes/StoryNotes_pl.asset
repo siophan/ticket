@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_pl
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "Dziś znów wygrałem. Dwadzieścia na pierwszym losie, pięćdziesiąt na trzecim, a kasjer ze śmiechem powiedział, że mam dar.\nPo drodze kupiłem jej ten czerwony rower. Gotówką.\nChyba los się do nas uśmiechnął. Jutro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "TATUSIU TO JEST MOJA SZCZĘŚLIWA MONETKA.\nJEST NA NIEJ KORONA BO TY JESTEŚ KRÓL SZCZĘŚCIA.\nNOŚ JĄ W KIESZENI TO BĘDZIESZ ZAWSZE WYGRYWAŁ.\nMUSISZ MI JĄ ODDAĆ JAK BĘDZIESZ BOGATY.\nBUZIAKI OD MNIE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "Szanowny Gościu,\ngratulujemy! Nasi kasjerzy donoszą, że ma Pan dar, a Lucky Ticket zawsze nagradza taki dar.\nProsimy przyjąć Złote Członkostwo i dziesięć bezpłatnych losów do zdrapania w naszym kasynie o każdej porze. Nasze drzwi są zawsze otwarte, a pierwszy kieliszek stawia firma.\nNasz skarbiec widnieje na każdym losie. Prosimy zdrapywać dalej, a pewnego dnia się Panu otworzy.\nZ najcieplejszymi życzeniami\nWłaściciele"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  SZCZĘŚCIE NIGDY NIE ŚPI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "Im wyżej na stercie,\ntym lepsze szanse."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

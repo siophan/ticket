@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_cs
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: cs
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760551
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: Její mince
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: Její mince
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: Tah 16 mm, na dvě přejetí
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: Dar od jeho dcery a jediný nástroj, se kterým začínáte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: Štěstí I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: Štěstí I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: Štěstí {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15085854720
+    m_Localized: Úroveň losu se určí ve chvíli, kdy si ho vezmete. Díky štěstí se Vzácné nebo lepší losy objevují častěji.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: Štěstí II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: Štěstí II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: Štěstí {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15090049024
+    m_Localized: Méně Běžných, víc čtyřlístků a diamantů.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: Štěstí III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: Štěstí III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: Štěstí {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15094243331
+    m_Localized: Lepší šance u každého losu, který si vezmete.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: Štěstí IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: Štěstí IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: Štěstí {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15094243335
+    m_Localized: Legendární hvězdy už neuvidíte jen jednou za večer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: Štěstí V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: Štěstí V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: Štěstí {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15098437634
+    m_Localized: Lepší šance vám žádný los nedá.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: Klíč
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: Klíč
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: Tah {0} mm, setře jedním přejetím
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15098437638
+    m_Localized: Starý klíč setře stírací vrstvu jedním přejetím místo dvou.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: Lžíce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: Lžíce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: Tah {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15102631938
+    m_Localized: Dvakrát širší než klíč, takže na každý los stačí méně tahů.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: Kovová karta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: Kovová karta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: Tah {0} mm
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15102631942
+    m_Localized: Dvakrát širší než lžíce, takže los setře na dva tři tahy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: Hluboké kapsy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: Hluboké kapsy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: Unesete {0} {0:plural:los|losy|losů}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15102631946
+    m_Localized: Místo pro víc odkrytých losů, takže k automatům chodíte méně často.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: Hlubší kapsy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: Hlubší kapsy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: Unesete {0} {0:plural:los|losy|losů}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15102631950
+    m_Localized: Místo pro ještě víc losů na cestu zpátky.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: Bezedné kapsy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: Bezedné kapsy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: Unesete {0} {0:plural:los|losy|losů}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15106826240
+    m_Localized: Místo pro pořádný úlovek na každou cestu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: Brašna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: Brašna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: Unesete {0} {0:plural:los|losy|losů}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15106826244
+    m_Localized: Brašna na ty největší úlovky, takže k automatům chodíte ještě méně často.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: Druhý automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: Automat II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} {0:plural:automat|automaty|automatů} v provozu'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15106826248
+    m_Localized: Z podlahy haly vyjede druhý skener a začne přijímat losy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: Třetí automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: Automat III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} {0:plural:automat|automaty|automatů} v provozu'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15106826252
+    m_Localized: Vyjede třetí skener.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: Čtvrtý automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: Automat IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} {0:plural:automat|automaty|automatů} v provozu'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15115214851
+    m_Localized: Vyjede čtvrtý skener.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: Pátý automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: Automat V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: '{0:plural:Všech|Všechny|Všech} {0} {0:plural:automat|automaty|automatů} v provozu'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15115214855
+    m_Localized: Poslední z pěti skenerů v hale.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: Rychlé skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: Rychlé skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: Sken trvá {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15115214859
+    m_Localized: Každý automat naskenuje los rychleji.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: Rychlejší skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: Rychlejší skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: Sken trvá {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15119409155
+    m_Localized: Zase o něco rychleji.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: Nejrychlejší skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: Nejrychlejší skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: Sken trvá {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15119409159
+    m_Localized: A ještě rychleji.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: Okamžité skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: Okamžité skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: Sken trvá {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15119409163
+    m_Localized: Rychleji už hala skenovat neumí.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: Delší fronty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: Delší fronty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: '{0} {0:plural:los|losy|losů} na automat'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15123603457
+    m_Localized: Každý automat pojme víc čekajících losů, takže jich při jedné návštěvě vyložíte víc.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: Vějíř
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: Vějíř
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: Jedno kliknutí setře celou hrst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: Losy, které vezmete najednou, se rozloží do vějíře vedle sebe a jedno kliknutí Čepelí je setře všechny.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: Čepel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: Čepel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: Jedno kliknutí setře celý los
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'Už žádné tahy: stačí se jednou dotknout vrstvy a celá se sloupne.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: Celý štos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: Celý štos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: Jedno kliknutí pošle celý štos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: Losy se rozletí do všech volných míst v automatech na dosah.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: Šťastný třpyt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: Šťastný třpyt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: Třpytivé losy jsou Vzácné nebo lepší
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: Poblíž vás se vždy třpytí jen jeden los. Vyplatí se pro něj dojít, i kdybyste museli šplhat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: Lamač sérií
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: Lamač sérií
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: Nikdy víc než {0} {0:plural:Běžný los|Běžné losy|Běžných losů} za sebou
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15127797771
+    m_Localized: Po sérii Běžných losů je další los Vzácný nebo lepší.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: ×{0} na válci
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15127797775
+    m_Localized: Jedno pole ×1 na válci skenerů se promění v jackpot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: Velký jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: Velký jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: Jackpot vzroste na ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15131992064
+    m_Localized: Největší pole na válci se zdvojnásobí.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: Plná hrst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: Plná hrst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: Berete {0} {0:plural:los|losy|losů} naráz
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15131992068
+    m_Localized: Jedno kliknutí na hromadu vezme několik losů. Každý odkrytý los vám sám spadne do kapsy a zvedne se další.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: Plná náruč
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: Plná náruč
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: Berete {0} {0:plural:los|losy|losů} naráz
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15136186369
+    m_Localized: Každé kliknutí na hromadu zvedne víc volných losů kolem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: Plná fůra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: Plná fůra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: Berete {0} {0:plural:los|losy|losů} naráz
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15140380674
+    m_Localized: S každým kliknutím na hromadu se zvedne ještě víc volných losů.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: Zlatá škrabka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: Zlatá škrabka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: Berete {0} {0:plural:los|losy|losů} naráz, jeden tah je setře
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15140380678
+    m_Localized: Odměna za to, že všechno děláte sami. Odemkne se, jakmile budete mít všechna vylepšení z řad Chůze, Kapsy, Hrsti a Nástroje.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: Běžecké boty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: Běžecké boty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Se Shiftem běžíte rychlostí {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15144574976
+    m_Localized: Na začátku jen chodíte. S běžeckými botami poběžíte, když podržíte Shift.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: Lehký krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: Lehký krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: Chůze i běh o 15 % rychlejší
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: Chůze se zrychlí ze 3,5 na 4 m/s a běh ze 6 na 6,9 m/s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: Dlouhý krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: Dlouhý krok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: Běh rychlostí {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15144574984
+    m_Localized: I ty nejdelší cesty přes sál se zkrátí.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: Krupiér
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: Krupiér
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} {0:plural:krupiér|krupiéři|krupiérů}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15148769283
+    m_Localized: Sbírá, stírá a doručuje losy za vás.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: Druhý krupiér
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: Krupiér II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} {0:plural:krupiér|krupiéři|krupiérů}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15152963585
+    m_Localized: Čtvrtý krupiér
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: Krupiér IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} {0:plural:krupiér|krupiéři|krupiérů}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15152963588
+    m_Localized: Pátý krupiér
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: Krupiér V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} {0:plural:krupiér|krupiéři|krupiérů}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15152963591
+    m_Localized: Rychlé ruce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: Rychlé ruce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: Sbírání a stírání ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15152963594
+    m_Localized: Velké podnosy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: Velké podnosy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: '{0} {0:plural:los|losy|losů} na cestu'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15157157890
+    m_Localized: Méně cest k automatům.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: Trojitá síla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: Trojitá síla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 krupiéři, všichni ×{0} rychlejší
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 15157157894
+    m_Localized: Zlaté válce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: Zlaté válce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: Každý sken vyplácí dvojnásob
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: Válce na všech pěti skenerech zezlátnou a každé pole se zdvojnásobí.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: Paní Štěstěna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: Paní Štěstěna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: Už žádné Běžné losy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Každý los je Vzácný, Epický nebo Legendární.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: Hromadné skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: Hromadné skeny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: Automat naskenuje celou frontu naráz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Každý automat naskenuje vše, co v něm čeká, jedním průchodem a vyplatí to celé najednou.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: Celá parta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: Celá parta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 krupiérů, všichni jezdí ×{0} rychleji
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 8377438017937408
+    m_Localized: Lezecké boty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: Lezecké boty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: Skok do výšky {0} m
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  - m_Id: 8377438122795008
+    m_Localized: Jděte proti hromadě a vylezete na ni.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: Její mince putuje do vaší kapsy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: Klíč putuje do vaší kapsy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'Klíč: jedno přejetí místo dvou.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: Lžíce putuje do vaší kapsy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'Lžíce: dvakrát širší než klíč.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: Kovová karta putuje do vaší kapsy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'Kovová karta: dvakrát širší než lžíce.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: Čepel putuje do vaší kapsy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'Čepel: jedno kliknutí setře celý los.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'Zlatá škrabka: berete {0} {0:plural:los|losy|losů} naráz, jeden tah je setře.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760551
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760551
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

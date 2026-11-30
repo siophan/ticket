@@ -1,0 +1,13 @@
+{
+  "target": "StandaloneOSX",
+  "addressables": "skipped (reused last content build)",
+  "result": "Succeeded",
+  "scenes": ["Assets/GameAssets/Scenes/Initial.unity", "Assets/GameAssets/Scenes/Main.unity"],
+  "output": "/Users/ezreal/Documents/game/tickets_project/Build/Mac/100000Tickets.app",
+  "sizeMB": 433.8,
+  "errors": 1,
+  "warnings": 1,
+  "buildSeconds": 22,
+  "errorMessages": ["MissingReferenceException: The variable m_AtlasTextures of TMP_FontAsset doesn't exist anymore.\nYou probably need to reassign the m_AtlasTextures variable of the 'TMP_FontAsset' script in the inspector."],
+  "totalSeconds": 22
+}

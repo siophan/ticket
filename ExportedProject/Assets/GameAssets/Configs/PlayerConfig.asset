@@ -1,0 +1,224 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8625ec0c68a29544389d1afad6ffde44, type: 3}
+  m_Name: PlayerConfig
+  m_EditorClassIdentifier:
+  <WalkSpeed>k__BackingField: 3.5
+  <Acceleration>k__BackingField: 20
+  <FirstFootstepDistance>k__BackingField: 0.1
+  <FootstepDistance>k__BackingField: 1.2
+  <JumpHeight>k__BackingField: 1
+  <Gravity>k__BackingField: 40
+  <FallGravityMultiplier>k__BackingField: 2
+  <LandingFallHeight>k__BackingField: 0.5
+  <PileClimbSpeed>k__BackingField: 2.5
+  <PileClimbMask>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 1
+  <LookSensitivity>k__BackingField: 0.1
+  <PitchLimit>k__BackingField: 80
+  <Reach>k__BackingField: 2.5
+  <AimTolerance>k__BackingField: 0.15
+  <ReachMask>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 1
+  <CarryCapacity>k__BackingField: 2
+  <SendReach>k__BackingField: 3
+  <PocketDropInterval>k__BackingField: 0.25
+  <HandfulReach>k__BackingField: 1
+  <HandfulStashDelay>k__BackingField: 0.8
+  <FanRevealInterval>k__BackingField: 0.12
+  <PickUpPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216247955456
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ScratchPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216449282048
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ClearFoilPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216449282049
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <StashPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216449282050
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <SendPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216449282051
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <SendStackPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216449282052
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <HandsFullPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216453476352
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <NoTicketsPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216453476353
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ScannerFullPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216453476354
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <EnterCodePrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216453476355
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <PlacePrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216453476356
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <LiftPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216453476357
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <MoveHerePrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216461864960
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <SwapPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216461864961
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <PutBackPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216461864962
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <NotAPrizePrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216461864963
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <NoCodeTicketPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216466059264
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <PutAwayPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216466059265
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ReadNotePrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 47216466059266
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <PutOnPrompt>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:d0c62a89766b04e529d0b83b61772245
+    m_TableEntryReference:
+      m_KeyId: 9892510666055680
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ZoomMagnification>k__BackingField: 1.75
+  <ZoomDuration>k__BackingField: 0.2
+  references:
+    version: 2
+    RefIds: []

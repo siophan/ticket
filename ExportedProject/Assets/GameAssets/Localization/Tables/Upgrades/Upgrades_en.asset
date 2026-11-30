@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875399205519573
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: Her coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: Her coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: A 16 mm stroke, two passes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: A gift from his daughter, and the only tool you start with.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: Luck I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: Luck I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: Luck {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15085854720
+    m_Localized: A ticket's tier is dealt when you take it. Luck makes Rare or better tickets turn up more often.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: Luck II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: Luck II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: Luck {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15090049024
+    m_Localized: Fewer Commons, more clovers and diamonds.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: Luck III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: Luck III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: Luck {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15094243331
+    m_Localized: Better odds on every ticket you take.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: Luck IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: Luck IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: Luck {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15094243335
+    m_Localized: Legendary stars stop being a once-a-session sight.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: Luck V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: Luck V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: Luck {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15098437634
+    m_Localized: The best odds the tickets can give.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: The Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: The Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: A {0} mm stroke that clears in one pass
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15098437638
+    m_Localized: An old key clears the foil in one pass instead of two.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: The Spoon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: The Spoon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: A {0} mm stroke
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15102631938
+    m_Localized: Twice the key's width, so every ticket takes fewer swipes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: The Metal Card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: Metal Card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: A {0} mm stroke
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15102631942
+    m_Localized: Twice the spoon's width, so a ticket takes two or three swipes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: Deep Pockets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: Deep Pockets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: Carry {0} tickets
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15102631946
+    m_Localized: Room for more revealed tickets, so you walk back to the machines less often.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: Deeper Pockets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: Deeper Pockets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: Carry {0} tickets
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15102631950
+    m_Localized: Room for even more before the walk back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: Bottomless Pockets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: Bottomless
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: Carry {0} tickets
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15106826240
+    m_Localized: Room for a big haul on every trip.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: A Satchel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: Satchel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: Carry {0} tickets
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15106826244
+    m_Localized: A satchel for the biggest hauls, so you walk back to the machines even less often.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: A Second Machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: Machine II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} machines running'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15106826248
+    m_Localized: A second scanner rises out of the lobby floor and starts taking tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: A Third Machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: Machine III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} machines running'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15106826252
+    m_Localized: A third scanner rises.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: A Fourth Machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: Machine IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} machines running'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15115214851
+    m_Localized: A fourth scanner rises.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: A Fifth Machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: Machine V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: All {0} machines running
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15115214855
+    m_Localized: The last of the five scanners in the lobby.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: Quick Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: Quick Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: A scan takes {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15115214859
+    m_Localized: Every machine scans a ticket faster.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: Quicker Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: Quicker Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: A scan takes {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15119409155
+    m_Localized: Faster again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: Quickest Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: Quickest Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: A scan takes {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15119409159
+    m_Localized: Faster still.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: Instant Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: Instant Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: A scan takes {0} s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15119409163
+    m_Localized: The fastest the lobby can scan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: Longer Queues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: Longer Queues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: '{0} tickets a machine'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15123603457
+    m_Localized: Each machine holds more tickets waiting, so you can unload more in one visit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: The Fan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: The Fan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: One click clears your handful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: The tickets you take together fan out side by side, and one click with The Blade clears all of them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: The Blade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: The Blade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: One click clears a ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 'No more swipes: touch the foil once and all of it lifts away.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: The Whole Stack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: Whole Stack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: One click sends the whole stack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: The tickets fly to every free slot within reach.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: A Lucky Glint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: Lucky Glint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: Glinting tickets are Rare or better
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: One card near you glints at a time. It's worth going for, even if you have to climb.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: Streak Breaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: Streak Breaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: Never more than {0} Commons in a row
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15127797771
+    m_Localized: After a run of Commons, the next ticket is Rare or better.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: The Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: A ×{0} on the reel
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15127797775
+    m_Localized: One ×1 on the scanners' reel becomes a jackpot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: The Grand Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: Grand Jackpot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: The jackpot becomes ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15131992064
+    m_Localized: The biggest slot on the reel doubles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: A Handful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: A Handful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: Take {0} at once
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15131992068
+    m_Localized: One click on a pile takes several cards. Each ticket you reveal drops into your pocket on its own, and the next one comes up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: An Armful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: An Armful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: Take {0} at once
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15136186369
+    m_Localized: Each click on a pile brings up more of the open cards around it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: A Heap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: A Heap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: Take {0} at once
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15140380674
+    m_Localized: Even more open cards come up with every click on a pile.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: The Golden Scraper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: Golden Scraper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: Take {0} at once and clear them in one stroke
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15140380678
+    m_Localized: The prize for doing it all yourself. It unlocks once you own every Walk, Pockets, Handfuls and Tools upgrade.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: Running Shoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: Running Shoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Shift runs at {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15144574976
+    m_Localized: You start at a walk. Running shoes let you hold Shift to run.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: Light Step
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: Light Step
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: Walk and run 15% faster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: Walking goes from 3.5 to 4 m/s and running from 6 to 6.9 m/s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: Long Stride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: Long Stride
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: Run at {0} m/s
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15144574984
+    m_Localized: Even the longest trips across the hall get shorter.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: A Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} croupier'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15148769283
+    m_Localized: Picks, scratches and delivers tickets for you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: A Second Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: Croupier II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15152963585
+    m_Localized: A Fourth Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: Croupier IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15152963588
+    m_Localized: A Fifth Croupier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: Croupier V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} croupiers'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15152963591
+    m_Localized: Quick Hands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: Quick Hands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: Picks and scratches ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15152963594
+    m_Localized: Big Trays
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: Big Trays
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: '{0} tickets a trip'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15157157890
+    m_Localized: Fewer trips to the machines.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: Triple Power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: Triple Power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 croupiers, all ×{0} faster
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 15157157894
+    m_Localized: Golden Reels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: Golden Reels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: Every scan pays double
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: The reels on all five scanners turn gold and every face doubles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: Lady Luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: Lady Luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: No more Commons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: Every ticket is Rare, Epic or Legendary.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: Bulk Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: Bulk Scans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: One pass scans a machine's whole queue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: Each machine scans everything waiting inside it in one pass and pays for all of it at once.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: The Full Crew
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: Full Crew
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 croupiers, all ride ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 8377438017937408
+    m_Localized: Climbing Boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: Climbing Boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: Jump {0} m high
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  - m_Id: 8377438122795008
+    m_Localized: Walk into the pile to climb it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: Her coin goes into your pocket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: The key goes into your pocket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 'The Key: one pass instead of two.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: The spoon goes into your pocket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 'The Spoon: twice the key''s width.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: The metal card goes into your pocket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 'The Metal Card: twice the spoon''s width.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: The blade goes into your pocket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 'The Blade: one click clears a ticket.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 'The Golden Scraper: take {0}, clear them in one stroke.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519573
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875399205519573
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

@@ -1,0 +1,58 @@
+Mono path[0] = '/Users/ezreal/Documents/game/tickets_project/Build/Mac/100000Tickets.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/ezreal/Documents/game/tickets_project/Build/Mac/100000Tickets.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple M4 (high power)
+Metal devices available: 1
+0: Apple M4 (high power)
+Using device Apple M4 (high power)
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/ezreal/Documents/game/tickets_project/Build/Mac/100000Tickets.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: Apple M4
+Mac GPU Family: 2
+Apple GPU Family: 9
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.004 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Metal RecreateSurface[0x7d658d080]: surface size 1600x900
+UnloadTime: 0.539375 ms
+Steam is off: Steamworks.NET stub (recovery build): no Steam client
+GPU Resident Drawer created with GPU Occlusion Culling.
+Unloading 6 Unused Serialized files (Serialized files now loaded: 3)
+UnloadTime: 0.817708 ms
+Unloading 41 unused Assets to reduce memory usage. Loaded Objects now: 32251.
+Total: 11.309500 ms (FindLiveObjects: 0.559375 ms CreateObjectMapping: 0.438167 ms MarkObjects: 9.982500 ms  DeleteObjects: 0.257584 ms)
+
+Reduced additional punctual light shadows resolution by 4 to make 123 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+Thread 0x170bd7000 may have been prematurely finalized
+<color=#00B500FF><color=#0099bc><b>DOTWEEN ► </b></color> REPORT ►</color> Max overall simultaneous active Tweeners/Sequences: 0/0
+GPU Resident Drawer disposed.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16f867000 may have been prematurely finalized
+Thread 0x16fa97000 may have been prematurely finalized
+Thread 0x16fcc7000 may have been prematurely finalized
+Thread 0x16f97f000 may have been prematurely finalized
+Thread 0x16f8f3000 may have been prematurely finalized
+Thread 0x16fb23000 may have been prematurely finalized
+Thread 0x16fbaf000 may have been prematurely finalized
+Thread 0x16fc3b000 may have been prematurely finalized
+Thread 0x16fa0b000 may have been prematurely finalized
+CodeReloadManager destroyed
+GarbageCollector disposing of GraphicsBuffer. Please use GraphicsBuffer.Release() or .Dispose() to manually release the buffer.

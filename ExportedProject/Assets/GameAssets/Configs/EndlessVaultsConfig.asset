@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65287c74f775963aeeb7abd3ffd00cac, type: 3}
+  m_Name: EndlessVaultsConfig
+  m_EditorClassIdentifier:
+  <BackDoorDelay>k__BackingField: 1.5
+  <DoorShutClearance>k__BackingField: 1.5
+  <RunFromVault>k__BackingField: 4
+  <RunTriggerSpeed>k__BackingField: 0.9
+  <SelfStartVault>k__BackingField: 6
+  <RunSettleTime>k__BackingField: 0.6
+  <RunDuration>k__BackingField: 3.5
+  <RunTopSpeed>k__BackingField: 16
+  <RunEase>k__BackingField: 4
+  <RunSoundCrossfadeTime>k__BackingField: 1.5
+  <WindFadeOutTime>k__BackingField: 3

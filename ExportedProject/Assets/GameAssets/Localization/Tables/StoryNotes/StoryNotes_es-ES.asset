@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StoryNotes_es-ES
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: es-ES
+  m_SharedData: {fileID: 11400000, guid: 958f33c1e39564d0f972b07906ac9f5d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3509575680
+    m_Localized: "Hoy he vuelto a ganar. Veinte en el primer boleto, cincuenta en el tercero, y el del mostrador se ha reído y ha dicho que tengo un don.\nAl volver le he comprado la bicicleta roja. En efectivo.\nCreo que por fin nos cambia la suerte. Mañana lo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964288
+    m_Localized: "PAPI ESTA ES MI MONEDA DE LA SUERTE.\nTIENE UNA CORONA PORQUE TU ERES EL REY DE LA SUERTE.\nGUARDALA EN EL BOLSILLO Y VAS A GANAR SIEMPRE.\nME LA TIENES QUE DEVOLVER CUANDO SEAS RICO.\nTE QUIERE YO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3517964289
+    m_Localized: "Distinguido cliente:\n¡Enhorabuena! En el mostrador nos dicen que tiene usted un don, y Lucky Ticket siempre premia un don.\nLe rogamos que acepte su tarjeta de Socio Oro y diez boletos de cortesía, para rascar en nuestro casino a cualquier hora. Nuestras puertas están siempre abiertas, y a la primera copa invita la casa.\nNuestra cámara acorazada figura en cada boleto. Siga rascando y un día se abrirá para usted.\nCon nuestros mejores deseos,\nLos Propietarios"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 468590780416
+    m_Localized: LUCKY TICKET  ·  LA SUERTE NUNCA DUERME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8349484537864192
+    m_Localized: "Más arriba en el montón,\nmejores probabilidades."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

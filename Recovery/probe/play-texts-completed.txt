@@ -1,0 +1,173 @@
+    char0='5' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=14 ci.scale=0.175 glyphRect=37x59 metrics=36.71875x57.20313 glyphScale=1 elemScale=1 bl=(-15.84, -7.06, 0.00) tr=(-8.98, 3.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Rare/Text/Prize
+    screen=(1825,496)-(1857,516) rect=(31.70, 20.80) lossy=0.001 font=Literata-Regular SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="50<sprite=0>"
+    char0='2' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=14 ci.scale=0.175 glyphRect=36x58 metrics=35.6875x57.20313 glyphScale=1 elemScale=1 bl=(-23.32, -6.86, 0.00) tr=(-16.63, 3.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Legendary/Text/Prize
+    screen=(1825,600)-(1872,620) rect=(46.92, 20.80) lossy=0.001 font=Literata-Regular SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="2500<sprite=0>"
+    char0='7' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=39x58 metrics=38x56.95313 glyphScale=1 elemScale=1 bl=(-185.42, -92.96, 0.00) tr=(-138.61, -29.57, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Common/Chance
+    screen=(2,3)-(1,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="70% 的彩票"
+    char0='传' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=62x62 metrics=61.5625x61.375 glyphScale=1 elemScale=1 bl=(-113.95, -141.16, 0.00) tr=(5.99, -21.52, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Legendary/Name
+    screen=(-1,3)-(-2,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="传说"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.01, -0.01, 0.00) tr=(0.01, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 1/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="I"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(-160.33, -92.20, 0.00) tr=(-122.47, -28.72, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Legendary/Chance
+    screen=(-1,3)-(-2,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="1% 的彩票"
+    char0='加' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=18 ci.scale=0.2813 glyphRect=60x59 metrics=59.1875x58.29688 glyphScale=1 elemScale=1 bl=(-35.85, 15.46, 0.00) tr=(-18.51, 32.56, 0.00) atlas=1024x1024
+Bootstraper/LoadingCurtain/Canvas/Text
+    screen=(0,113)-(1920,188) rect=(1280.00, 50.00) lossy=1.5 font=Literata-Regular SDF size=18 auto=False [18..72] overflow=Overflow canvasScale=1.5 text="加载中..."
+    char0='你' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=64x59 metrics=62.92188x58.54688 glyphScale=1 elemScale=1 bl=(-148.95, 3.05, 0.00) tr=(-134.64, 16.40, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/CountLine
+    screen=(713,674)-(1208,742) rect=(330.00, 46.00) lossy=0.002 font=Literata-Regular SDF size=14 auto=True [12..14] overflow=Overflow canvasScale=1 text="你清理了 150 张彩票。还有 99,850 张在等着你，\n金库也是。"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=14 ci.scale=0.175 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(-14.87, -6.86, 0.00) tr=(-9.58, 3.56, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Common/Text/Prize
+    screen=(1825,444)-(1855,464) rect=(30.29, 20.80) lossy=0.001 font=Literata-Regular SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="10<sprite=0>"
+    char0='0' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=46 ci.scale=0.575 glyphRect=42x60 metrics=40.95313x58.25 glyphScale=1 elemScale=1 bl=(-36.81, -22.78, 0.00) tr=(-7.16, 15.10, 0.00) atlas=1024x1024
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerQueue/Text
+    screen=(0,1)-(0,1) rect=(130.00, 52.07) lossy=0.001 font=Literata-Regular SDF size=46 auto=False [18..72] overflow=Overflow canvasScale=1 text="0/5"
+    char0='普' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=60x59 metrics=58.375x58.6875 glyphScale=1 elemScale=1 bl=(-16.47, -7.65, 0.00) tr=(-0.69, 7.65, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Common/Text/Name
+    screen=(1825,457)-(1858,480) rect=(33.13, 23.00) lossy=0.001 font=Literata-Regular SDF size=16 auto=True [10..16] overflow=Overflow canvasScale=1 text="普通"
+    char0='2' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=14 ci.scale=0.175 glyphRect=36x58 metrics=35.6875x57.20313 glyphScale=1 elemScale=1 bl=(-19.26, -6.86, 0.00) tr=(-12.58, 3.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Epic/Text/Prize
+    screen=(1825,548)-(1864,568) rect=(38.81, 20.80) lossy=0.001 font=Literata-Regular SDF size=14 auto=False [18..72] overflow=Overflow canvasScale=1 text="250<sprite=0>"
+    char0='传' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=61x61 metrics=60.17188x59.96875 glyphScale=1 elemScale=1 bl=(-16.74, -7.81, 0.00) tr=(-0.51, 7.81, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Legendary/Text/Name
+    screen=(1825,613)-(1858,636) rect=(33.13, 23.00) lossy=0.001 font=Literata-Regular SDF size=16 auto=True [10..16] overflow=Overflow canvasScale=1 text="传说"
+    char0='替' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=60x59 metrics=58.8125x58.35938 glyphScale=1 elemScale=1 bl=(-141.74, -6.68, 0.00) tr=(-128.33, 6.64, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/FullGameLine2
+    screen=(759,571)-(1185,602) rect=(284.00, 21.00) lossy=0.002 font=Literata-Regular SDF size=14 auto=True [10..14] overflow=Overflow canvasScale=1 text="替你清理彩票的机器人荷官"
+    char0='刮' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=74 ci.scale=1.1563 glyphRect=60x59 metrics=58.625x57.98438 glyphScale=1 elemScale=1 bl=(-670.79, -44.78, 0.00) tr=(-588.84, 36.43, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Subtitle
+    screen=(2,3)-(-2,4) rect=(3200.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=74 auto=False [18..72] overflow=Overflow canvasScale=1 text="刮开每一格。出现次数最多的符号胜出。"
+    char0='退' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=15 ci.scale=0.2344 glyphRect=61x60 metrics=59.96875x58.9375 glyphScale=1 elemScale=1 bl=(-30.73, -8.03, 0.00) tr=(-16.09, 6.37, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Buttons/PauseQuitGameButton/Label
+    screen=(772,189)-(1148,243) rect=(250.00, 36.00) lossy=0.002 font=Cinzel-Bold SDF size=15 auto=False [18..72] overflow=Overflow canvasScale=1 text="退出游戏"
+    char0='金' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=0.36 ci.scale=0.0006 glyphRect=62x59 metrics=61.625x58.29688 glyphScale=1 elemScale=1 bl=(-0.07, -0.02, 0.00) tr=(-0.04, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Header/Label
+    screen=(-4,1)-(-4,1) rect=(0.34, 0.06) lossy=1 font=Cinzel-Bold SDF size=0.4 auto=True [0.2..0.4] overflow=Overflow canvasScale=0 text="金库密码"
+    char0='3' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=37x60 metrics=36.95313x58.25 glyphScale=1 elemScale=1 bl=(32.50, -30.76, 0.00) tr=(43.11, -15.58, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/Currencies/CurrencyViewBills/Text
+    screen=(1796,1024)-(1896,1067) rect=(99.87, 43.00) lossy=0.001 font=Literata-Regular SDF size=20 auto=True [14..20] overflow=Overflow canvasScale=1 text="390"
+    char0='0' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=42x60 metrics=40.95313x58.25 glyphScale=1 elemScale=1 bl=(-16.57, -9.26, 0.00) tr=(-4.95, 5.92, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketStackCounter/Count
+    screen=(52,18)-(123,61) rect=(71.00, 43.00) lossy=0.001 font=Literata-Regular SDF size=20 auto=True [13..20] overflow=Overflow canvasScale=1 text="0/2"
+    char0='提' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=62x59 metrics=60.21875x58.60938 glyphScale=1 elemScale=1 bl=(-33.79, -8.48, 0.00) tr=(-17.55, 6.80, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Buttons/FeedbackButton/Label
+    screen=(772,327)-(1148,387) rect=(250.00, 40.00) lossy=0.002 font=Literata-Regular SDF size=16 auto=True [13..16] overflow=Overflow canvasScale=1 text="提供反馈"
+    char0='普' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=60x61 metrics=59.59375x60.09375 glyphScale=1 elemScale=1 bl=(-112.40, -139.07, 0.00) tr=(4.34, -21.52, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Common/Name
+    screen=(2,3)-(1,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="普通"
+    char0='1' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=26x58 metrics=24.71875x57.125 glyphScale=1 elemScale=1 bl=(-159.87, -159.83, 0.00) tr=(-84.46, -23.66, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Common/Prize
+    screen=(2,3)-(1,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="10<sprite=0>"
+    char0='0' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=42x60 metrics=40.95313x58.25 glyphScale=1 elemScale=1 bl=(-4.61, -7.59, 0.00) tr=(7.01, 7.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Legendary/Count
+    screen=(1878,603)-(1892,633) rect=(14.00, 29.71) lossy=0.001 font=Literata-Regular SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="0"
+    char0='主' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=15 ci.scale=0.2344 glyphRect=62x57 metrics=60.03125x56.57813 glyphScale=1 elemScale=1 bl=(-22.93, -7.40, 0.00) tr=(-8.27, 6.45, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Buttons/DemoEndMainMenuButton/Label
+    screen=(772,258)-(1148,312) rect=(250.00, 36.00) lossy=0.002 font=Cinzel-Bold SDF size=15 auto=False [18..72] overflow=Overflow canvasScale=1 text="主菜单"
+    char0='5' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=38x64 metrics=37.76563x63.35938 glyphScale=1 elemScale=1 bl=(-174.05, -168.39, 0.00) tr=(-74.17, -20.52, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Rare/Prize
+    screen=(1,3)-(0,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="50<sprite=0>"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 4/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="IV"
+    char0='3' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=37x60 metrics=36.95313x58.25 glyphScale=1 elemScale=1 bl=(-4.03, -7.59, 0.00) tr=(6.59, 7.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Common/Count
+    screen=(1878,447)-(1892,477) rect=(14.00, 29.71) lossy=0.001 font=Literata-Regular SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="3"
+    char0='试' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=13 ci.scale=0.2031 glyphRect=61x60 metrics=59.76563x59.26563 glyphScale=1 elemScale=1 bl=(-77.75, -7.07, 0.00) tr=(-65.10, 5.47, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Footer
+    screen=(713,120)-(1208,150) rect=(330.00, 20.00) lossy=0.002 font=Literata-Italic SDF size=13 auto=False [18..72] overflow=Overflow canvasScale=1 text="试玩进度将继承至完整版。"
+Room/Vault/VaultKeypad/VaultKeypadDisplay/Canvas/Code
+    screen=(2,2)-(3,2) rect=(168.61, 46.18) lossy=0.001 font=DSEG7Classic-Bold SDF size=25 auto=False [18..72] overflow=Overflow canvasScale=1 text=""
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(-1.13, -7.44, 0.00) tr=(7.19, 7.44, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Epic/Count
+    screen=(1878,551)-(1892,581) rect=(14.00, 29.71) lossy=0.001 font=Literata-Regular SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="1"
+    char0='2' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=44x58 metrics=42.96875x57.125 glyphScale=1 elemScale=1 bl=(-266.15, -159.83, 0.00) tr=(-156.52, -23.66, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Legendary/Prize
+    screen=(-1,3)-(-2,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="2500<sprite=0>"
+    char0='1' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=29x58 metrics=27.76563x57.04688 glyphScale=1 elemScale=1 bl=(-92.99, -9.00, 0.00) tr=(-84.67, 5.88, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/ClearedTickets/Count
+    screen=(62,1040)-(248,1062) rect=(186.00, 22.00) lossy=0.001 font=Literata-Regular SDF size=20 auto=False [13..20] overflow=Overflow canvasScale=1 text="150 / 100,000"
+    char0='一' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=118 ci.scale=1.8438 glyphRect=61x11 metrics=60.03125x9.484375 glyphScale=1 elemScale=1 bl=(-512.21, -16.32, 0.00) tr=(-378.94, 23.75, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Title
+    screen=(2,3)-(-2,4) rect=(3200.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=118 auto=False [18..72] overflow=Overflow canvasScale=1 text="一张彩票能赢多少"
+    char0='三' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=60x51 metrics=59.32813x50.04688 glyphScale=1 elemScale=1 bl=(-141.70, -4.77, 0.00) tr=(-128.17, 6.72, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/FullGameLine3
+    screen=(759,539)-(1185,571) rect=(284.00, 21.00) lossy=0.002 font=Literata-Regular SDF size=14 auto=True [10..14] overflow=Overflow canvasScale=1 text="三把更好的刮刀，直到黄金刮刀"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/GoatPortrait/NumeralPlate/Label
+    screen=(11,1)-(11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="IV"
+    char0='升' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=60x59 metrics=59.0625x58.10938 glyphScale=1 elemScale=1 bl=(-141.71, -6.49, 0.00) tr=(-128.25, 6.77, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/FullGameLine4
+    screen=(759,508)-(1185,539) rect=(284.00, 21.00) lossy=0.002 font=Literata-Regular SDF size=14 auto=True [10..14] overflow=Overflow canvasScale=1 text="升级面板上还有 33 项升级"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.01, -0.01, 0.00) tr=(0.01, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/WolfPortrait/NumeralPlate/Label
+    screen=(-11,1)-(-11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="I"
+    char0='史' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=61x60 metrics=59.89063x59.59375 glyphScale=1 elemScale=1 bl=(-112.17, -139.20, 0.00) tr=(5.05, -22.45, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Epic/Name
+    screen=(0,3)-(-1,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="史诗"
+    char0='2' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=36x58 metrics=35.6875x57.20313 glyphScale=1 elemScale=1 bl=(-182.27, -92.20, 0.00) tr=(-137.48, -28.58, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Rare/Chance
+    screen=(1,3)-(0,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="22% 的彩票"
+    char0='稀' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=61x59 metrics=60.40625x58.6875 glyphScale=1 elemScale=1 bl=(-16.85, -7.66, 0.00) tr=(-0.57, 7.63, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Rare/Text/Name
+    screen=(1825,509)-(1858,532) rect=(33.13, 23.00) lossy=0.001 font=Literata-Regular SDF size=16 auto=True [10..16] overflow=Overflow canvasScale=1 text="稀有"
+    char0='每' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=74 ci.scale=1.1563 glyphRect=60x60 metrics=58.5625x59 glyphScale=1 elemScale=1 bl=(-557.31, -45.00, 0.00) tr=(-475.44, 37.38, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/MultiplierLine
+    screen=(2,2)-(-2,3) rect=(3200.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=74 auto=False [18..72] overflow=Overflow canvasScale=1 text="每次扫描都有奖金倍率：×1 至 ×10"
+    char0='2' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=150 ci.scale=1.875 glyphRect=44x58 metrics=42.96875x57.125 glyphScale=1 elemScale=1 bl=(-217.48, -159.83, 0.00) tr=(-107.85, -23.66, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Epic/Prize
+    screen=(0,3)-(-1,3) rect=(780.00, 200.00) lossy=0.001 font=Cinzel-Bold SDF size=150 auto=False [18..72] overflow=Overflow canvasScale=1 text="250<sprite=0>"
+    char0='感' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=15 ci.scale=0.2344 glyphRect=62x59 metrics=61.57813x58.1875 glyphScale=1 elemScale=1 bl=(-37.25, -7.83, 0.00) tr=(-22.24, 6.39, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Subtitle
+    screen=(765,755)-(1155,787) rect=(260.00, 22.00) lossy=0.002 font=Literata-Italic SDF size=15 auto=False [18..72] overflow=Overflow canvasScale=1 text="感谢游玩。"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(0.00, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/BlackCatPortrait/NumeralPlate/Label
+    screen=(11,1)-(11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="II"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 3/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="III"
+    char0='史' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=60x60 metrics=58.5625x58.5 glyphScale=1 elemScale=1 bl=(-16.47, -7.67, 0.00) tr=(-0.64, 7.58, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Epic/Text/Name
+    screen=(1825,561)-(1858,584) rect=(33.13, 23.00) lossy=0.001 font=Literata-Regular SDF size=16 auto=True [10..16] overflow=Overflow canvasScale=1 text="史诗"
+    char0='0' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=20 ci.scale=0.25 glyphRect=42x60 metrics=40.95313x58.25 glyphScale=1 elemScale=1 bl=(-4.61, -7.59, 0.00) tr=(7.01, 7.59, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/HUD(Clone)/SafeArea/Readouts/TicketSymbolTally/Rare/Count
+    screen=(1878,499)-(1892,529) rect=(14.00, 29.71) lossy=0.001 font=Literata-Regular SDF size=20 auto=False [18..72] overflow=Overflow canvasScale=1 text="0"
+    char0='0' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.9 ci.scale=0.0011 glyphRect=46x60 metrics=44.875x58.25 glyphScale=1 elemScale=1 bl=(-0.04, -0.03, 0.00) tr=(0.01, 0.04, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 2/TicketPoint/TicketViolet(Clone)/TicketCodePrint/Digits
+    screen=(-4,1)-(-4,1) rect=(0.12, 0.10) lossy=1 font=Cinzel-Bold SDF size=0.9 auto=False [18..72] overflow=Overflow canvasScale=0 text="01"
+    char0='7' asset=Literata-Regular SDF mode=Static facePt=80 faceScale=1 lineH=118.8 ci.pointSize=70 ci.scale=0.875 glyphRect=39x58 metrics=38x56.95313 glyphScale=1 elemScale=1 bl=(-165.16, -92.96, 0.00) tr=(-118.34, -29.57, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Epic/Chance
+    screen=(0,3)-(-1,3) rect=(780.00, 110.00) lossy=0.001 font=Literata-Regular SDF size=70 auto=False [18..72] overflow=Overflow canvasScale=1 text="7% 的彩票"
+    char0='请' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=74 ci.scale=1.1563 glyphRect=60x59 metrics=59.0625x58.625 glyphScale=1 elemScale=1 bl=(-188.70, -41.36, 0.00) tr=(-110.48, 33.75, 0.00) atlas=1024x1024
+TicketScanners/TicketScanner Back/Rig/Display/TicketScannerPrompt/Text
+    screen=(0,1)-(0,2) rect=(560.00, 320.00) lossy=0.001 font=Literata-Regular SDF size=74 auto=False [18..72] overflow=Overflow canvasScale=1 text="请扫描彩票"
+    char0='试' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=34 ci.scale=0.5313 glyphRect=63x63 metrics=61.39063x61.4375 glyphScale=1 elemScale=1 bl=(-67.78, -19.18, 0.00) tr=(-33.84, 14.79, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Title
+    screen=(705,810)-(1215,876) rect=(340.00, 44.00) lossy=0.002 font=Cinzel-Bold SDF size=34 auto=False [18..72] overflow=Overflow canvasScale=1 text="试玩结束"
+    char0='加' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=16 ci.scale=0.25 glyphRect=60x59 metrics=59.1875x58.29688 glyphScale=1 elemScale=1 bl=(-79.16, -8.48, 0.00) tr=(-63.17, 6.72, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/Buttons/WishlistButton/Label
+    screen=(772,402)-(1148,462) rect=(250.00, 40.00) lossy=0.002 font=Literata-Regular SDF size=16 auto=True [13..16] overflow=Overflow canvasScale=1 text="加入 Steam 愿望单"
+    char0='多' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=14 ci.scale=0.2188 glyphRect=58x60 metrics=56.96875x58.375 glyphScale=1 elemScale=1 bl=(-141.38, -6.68, 0.00) tr=(-128.37, 6.64, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/FullGameLine1
+    screen=(759,602)-(1185,634) rect=(284.00, 21.00) lossy=0.002 font=Literata-Regular SDF size=14 auto=True [10..14] overflow=Overflow canvasScale=1 text="多个结局"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(0.00, 0.02, 0.00) atlas=1024x1024
+Props/CodeStand/Slot 2/NumeralPlate/Label
+    screen=(-4,1)-(-4,1) rect=(0.11, 0.05) lossy=1 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="II"
+    char0='稀' asset=NotoSerifSC-Bold SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=104 ci.scale=1.625 glyphRect=62x61 metrics=61.10938x60.23438 glyphScale=1 elemScale=1 bl=(-114.36, -139.20, 0.00) tr=(4.85, -21.41, 0.00) atlas=1024x1024
+Props/Blackboard/Canvas/Tiers/PrizeBoardTier Rare/Name
+    screen=(1,3)-(0,3) rect=(700.00, 150.00) lossy=0.001 font=Cinzel-Bold SDF size=104 auto=True [70..104] overflow=Overflow canvasScale=1 text="稀有"
+    char0='完' asset=NotoSerifSC-Regular SDF mode=Dynamic facePt=64 faceScale=1 lineH=91.968 ci.pointSize=11 ci.scale=0.1719 glyphRect=60x60 metrics=59.32813x58.82813 glyphScale=1 elemScale=1 bl=(-24.41, -5.85, 0.00) tr=(-13.79, 4.69, 0.00) atlas=1024x1024
+UI(Clone)/Canvas/Content/DemoEndPopup(Clone)/Panel/FullGameHeading
+    screen=(735,640)-(1185,667) rect=(300.00, 18.00) lossy=0.002 font=SpaceMono-Regular SDF size=11 auto=False [18..72] overflow=Overflow canvasScale=1 text="完整版中"
+    char0='I' asset=Cinzel-Bold SDF mode=Static facePt=80 faceScale=1 lineH=107.84 ci.pointSize=0.45 ci.scale=0.0006 glyphRect=25x56 metrics=24.32813x56 glyphScale=1 elemScale=1 bl=(-0.02, -0.01, 0.00) tr=(-0.01, 0.02, 0.00) atlas=1024x1024
+Props/Portraits/FoxPortrait/NumeralPlate/Label
+    screen=(-11,1)-(-11,1) rect=(0.11, 0.05) lossy=1.8 font=Cinzel-Bold SDF size=0.5 auto=False [18..72] overflow=Overflow canvasScale=0 text="III"
+    char0='彩' asset=NotoSerifSC-Regular SDF - Typewriter mode=Dynamic facePt=64 faceScale=0.9 lineH=71.11111 ci.pointSize=0.1111111 ci.scale=0.0002 glyphRect=61x59 metrics=60.09375x58.10938 glyphScale=1 elemScale=1 bl=(-0.03, 0.00, 0.00) tr=(-0.03, 0.01, 0.00) atlas=1024x1024
+Props/Drift 1/TipCard/Writing
+    screen=(4,1)-(4,1) rect=(0.16, 0.06) lossy=1 font=SpecialElite-Regular SDF size=0.1 auto=False [18..72] overflow=Overflow canvasScale=0 text="彩票堆越往上，\n胜算越大。"

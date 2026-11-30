@@ -1,0 +1,893 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Upgrades_zh-Hans
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: 146ffa2b6200740ebad2c80a4a9d004e, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875608678760560
+  m_TableData:
+  - m_Id: 15048105984
+    m_Localized: 她的硬币
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105985
+    m_Localized: 她的硬币
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105986
+    m_Localized: 刮痕宽 16 毫米，需刮两遍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15048105987
+    m_Localized: 他女儿送的礼物，也是你一开始仅有的工具。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15056494592
+    m_Localized: 幸运 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15060688896
+    m_Localized: 幸运 I
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15073271808
+    m_Localized: 幸运值 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15085854720
+    m_Localized: 彩票的稀有度在拿起的那一刻就已定下。幸运能让稀有及以上的彩票更容易出现。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854721
+    m_Localized: 幸运 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854722
+    m_Localized: 幸运 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15085854723
+    m_Localized: 幸运值 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15090049024
+    m_Localized: 普通彩票更少，四叶草和钻石更多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243328
+    m_Localized: 幸运 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243329
+    m_Localized: 幸运 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243330
+    m_Localized: 幸运值 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15094243331
+    m_Localized: 拿起的每张彩票，胜算都更大。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243332
+    m_Localized: 幸运 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243333
+    m_Localized: 幸运 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243334
+    m_Localized: 幸运值 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15094243335
+    m_Localized: 传说级的星星，不再是玩上半天才见一回的稀罕物。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15094243336
+    m_Localized: 幸运 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437632
+    m_Localized: 幸运 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437633
+    m_Localized: 幸运值 {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15098437634
+    m_Localized: 这已是彩票能给出的最大胜算。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437635
+    m_Localized: 钥匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437636
+    m_Localized: 钥匙
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437637
+    m_Localized: 刮痕宽 {0} 毫米，一遍刮净
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15098437638
+    m_Localized: 一把旧钥匙，一遍就能刮净涂层，不必再刮两遍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15098437639
+    m_Localized: 勺子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631936
+    m_Localized: 勺子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631937
+    m_Localized: 刮痕宽 {0} 毫米
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15102631938
+    m_Localized: 宽度是钥匙的两倍，每张彩票都能少刮几下。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631939
+    m_Localized: 金属卡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631940
+    m_Localized: 金属卡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631941
+    m_Localized: 刮痕宽 {0} 毫米
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15102631942
+    m_Localized: 宽度是勺子的两倍，两三下就能刮净一张彩票。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631943
+    m_Localized: 深口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631944
+    m_Localized: 深口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631945
+    m_Localized: 可携带 {0} 张彩票
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15102631946
+    m_Localized: 能多装一些刮完的彩票，少往扫描机跑几趟。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631947
+    m_Localized: 更深的口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631948
+    m_Localized: 更深的口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631949
+    m_Localized: 可携带 {0} 张彩票
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15102631950
+    m_Localized: 往回走之前，还能装得更多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631951
+    m_Localized: 无底口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631952
+    m_Localized: 无底口袋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15102631953
+    m_Localized: 可携带 {0} 张彩票
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15106826240
+    m_Localized: 每一趟都能装上一大批。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826241
+    m_Localized: 挎包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826242
+    m_Localized: 挎包
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826243
+    m_Localized: 可携带 {0} 张彩票
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15106826244
+    m_Localized: 挎包能装下最多的彩票，往扫描机跑的次数就更少了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826245
+    m_Localized: 第二台扫描机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826246
+    m_Localized: 扫描机 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826247
+    m_Localized: '{0} 台扫描机运转中'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15106826248
+    m_Localized: 第二台扫描机从前厅地板下升起，开始接收彩票。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826249
+    m_Localized: 第三台扫描机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826250
+    m_Localized: 扫描机 III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15106826251
+    m_Localized: '{0} 台扫描机运转中'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15106826252
+    m_Localized: 第三台扫描机升起。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214848
+    m_Localized: 第四台扫描机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214849
+    m_Localized: 扫描机 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214850
+    m_Localized: '{0} 台扫描机运转中'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15115214851
+    m_Localized: 第四台扫描机升起。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214852
+    m_Localized: 第五台扫描机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214853
+    m_Localized: 扫描机 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214854
+    m_Localized: 全部 {0} 台扫描机运转中
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15115214855
+    m_Localized: 前厅五台扫描机中的最后一台。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214856
+    m_Localized: 快速扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214857
+    m_Localized: 快速扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15115214858
+    m_Localized: 每次扫描耗时 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15115214859
+    m_Localized: 每台扫描机扫描彩票的速度更快。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409152
+    m_Localized: 高速扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409153
+    m_Localized: 高速扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409154
+    m_Localized: 每次扫描耗时 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15119409155
+    m_Localized: 再快一些。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409156
+    m_Localized: 极速扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409157
+    m_Localized: 极速扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409158
+    m_Localized: 每次扫描耗时 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15119409159
+    m_Localized: 还要更快。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409160
+    m_Localized: 瞬间扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409161
+    m_Localized: 瞬间扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409162
+    m_Localized: 每次扫描耗时 {0} 秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15119409163
+    m_Localized: 前厅扫描速度的极限。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409164
+    m_Localized: 加长队列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15119409165
+    m_Localized: 加长队列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603456
+    m_Localized: 每台可排队 {0} 张彩票
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15123603457
+    m_Localized: 每台扫描机能容纳更多排队的彩票，跑一趟就能卸下更多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603458
+    m_Localized: 扇形展开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603459
+    m_Localized: 扇形展开
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603460
+    m_Localized: 一键刮净手中整把彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603461
+    m_Localized: 一起拿起的彩票会并排展开成扇形，用“利刃”一键即可全部刮净。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603462
+    m_Localized: 利刃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603463
+    m_Localized: 利刃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603464
+    m_Localized: 一键刮净一张彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15123603465
+    m_Localized: 不必再刮：轻触一下涂层，整层就会剥落。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797760
+    m_Localized: 一整摞
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797761
+    m_Localized: 一整摞
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797762
+    m_Localized: 一键投入整摞彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797763
+    m_Localized: 彩票会飞进附近所有空着的槽位。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797764
+    m_Localized: 幸运闪光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797765
+    m_Localized: 幸运闪光
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797766
+    m_Localized: 闪光彩票必为稀有及以上
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797767
+    m_Localized: 身边每次只有一张彩票会闪光。就算要爬上去，也值得去拿。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797768
+    m_Localized: 霉运终结
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797769
+    m_Localized: 霉运终结
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797770
+    m_Localized: 普通彩票最多连出 {0} 张
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15127797771
+    m_Localized: 连出几张普通彩票之后，下一张必为稀有及以上。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797772
+    m_Localized: 头奖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797773
+    m_Localized: 头奖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797774
+    m_Localized: 转轮上出现一格 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15127797775
+    m_Localized: 扫描机转轮上的一格 ×1 会变成头奖。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797776
+    m_Localized: 超级头奖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797777
+    m_Localized: 超级头奖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15127797778
+    m_Localized: 头奖提升为 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15131992064
+    m_Localized: 转轮上最大的一格翻倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992065
+    m_Localized: 一把
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992066
+    m_Localized: 一把
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992067
+    m_Localized: 一次可拿 {0} 张
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15131992068
+    m_Localized: 点一下彩票堆就能拿起好几张；每张刮完的彩票会自动落进口袋，下一张随即升起。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992069
+    m_Localized: 一大抱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15131992070
+    m_Localized: 一大抱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186368
+    m_Localized: 一次可拿 {0} 张
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15136186369
+    m_Localized: 每次点击彩票堆，都会带起周围更多表层的彩票。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15136186370
+    m_Localized: 一大堆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380672
+    m_Localized: 一大堆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380673
+    m_Localized: 一次可拿 {0} 张
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15140380674
+    m_Localized: 每次点击彩票堆，带起的表层彩票还会更多。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380675
+    m_Localized: 黄金刮刀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380676
+    m_Localized: 黄金刮刀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380677
+    m_Localized: 一次可拿 {0} 张，一划全部刮净
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15140380678
+    m_Localized: 亲力亲为的奖赏。买齐“步伐”“口袋”“抓取”“工具”四栏的全部升级后解锁。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380679
+    m_Localized: 跑鞋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380680
+    m_Localized: 跑鞋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15140380681
+    m_Localized: Shift 奔跑：{0} 米/秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15144574976
+    m_Localized: 一开始你只能步行。有了跑鞋，按住 Shift 就能奔跑。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574977
+    m_Localized: 步履轻盈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574978
+    m_Localized: 步履轻盈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574979
+    m_Localized: 步行和奔跑速度提升 15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574980
+    m_Localized: 步行速度从 3.5 提升到 4 米/秒，奔跑速度从 6 提升到 6.9 米/秒。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574981
+    m_Localized: 大步流星
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574982
+    m_Localized: 大步流星
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15144574983
+    m_Localized: 奔跑速度 {0} 米/秒
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15144574984
+    m_Localized: 横穿大厅最远的路程也变短了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769280
+    m_Localized: 一名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769281
+    m_Localized: 荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769282
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15148769283
+    m_Localized: 替你拿彩票、刮彩票、送彩票。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769284
+    m_Localized: 第二名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15148769285
+    m_Localized: 荷官 II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963584
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15152963585
+    m_Localized: 第四名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963586
+    m_Localized: 荷官 IV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963587
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15152963588
+    m_Localized: 第五名荷官
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963589
+    m_Localized: 荷官 V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963590
+    m_Localized: '{0} 名荷官'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15152963591
+    m_Localized: 眼疾手快
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963592
+    m_Localized: 眼疾手快
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15152963593
+    m_Localized: 拿票与刮奖速度 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15152963594
+    m_Localized: 大托盘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157888
+    m_Localized: 大托盘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157889
+    m_Localized: 每趟运送 {0} 张彩票
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15157157890
+    m_Localized: 往返扫描机的次数更少。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157891
+    m_Localized: 三倍动力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157892
+    m_Localized: 三倍动力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157893
+    m_Localized: 3 名荷官，全体提速 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 15157157894
+    m_Localized: 黄金转轮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157895
+    m_Localized: 黄金转轮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157896
+    m_Localized: 每次扫描奖金翻倍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157897
+    m_Localized: 五台扫描机的转轮全都变成金色，每一格都翻倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157898
+    m_Localized: 幸运女神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157899
+    m_Localized: 幸运女神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157900
+    m_Localized: 不再出现普通彩票
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157901
+    m_Localized: 每张彩票都是稀有、史诗或传说。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157902
+    m_Localized: 批量扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157903
+    m_Localized: 批量扫描
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15157157904
+    m_Localized: 一次扫完一台扫描机的全部队列
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352192
+    m_Localized: 每台扫描机一次就能扫完机内排队的所有彩票，奖金一并结算。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352193
+    m_Localized: 全员到齐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352194
+    m_Localized: 全员到齐
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15161352195
+    m_Localized: 6 名荷官，全体行驶速度 ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 8377438017937408
+    m_Localized: 登山靴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212096
+    m_Localized: 登山靴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8377438110212097
+    m_Localized: 跳跃高度 {0} 米
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  - m_Id: 8377438122795008
+    m_Localized: 朝彩票堆走去，就能爬上去。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129250611200
+    m_Localized: 她的硬币放进了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129380634624
+    m_Localized: 钥匙放进了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828928
+    m_Localized: 钥匙：刮一遍就够，不用两遍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828929
+    m_Localized: 勺子放进了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828930
+    m_Localized: 勺子：宽度是钥匙的两倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129384828931
+    m_Localized: 金属卡放进了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023232
+    m_Localized: 金属卡：宽度是勺子的两倍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023233
+    m_Localized: 利刃放进了你的口袋。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023234
+    m_Localized: 利刃：一键刮净一张彩票。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10929129389023235
+    m_Localized: 黄金刮刀：一次可拿 {0} 张，一划全部刮净。
+    m_Metadata:
+      m_Items:
+      - rid: 6095875608678760560
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875608678760560
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 15073271808
+        - id: 15085854723
+        - id: 15094243330
+        - id: 15094243334
+        - id: 15098437633
+        - id: 15098437637
+        - id: 15102631937
+        - id: 15102631941
+        - id: 15102631945
+        - id: 15102631949
+        - id: 15102631953
+        - id: 15106826243
+        - id: 15106826247
+        - id: 15106826251
+        - id: 15115214850
+        - id: 15115214854
+        - id: 15115214858
+        - id: 15119409154
+        - id: 15119409158
+        - id: 15119409162
+        - id: 15123603456
+        - id: 15127797770
+        - id: 15127797774
+        - id: 15127797778
+        - id: 15131992067
+        - id: 15136186368
+        - id: 15140380673
+        - id: 15140380677
+        - id: 15140380681
+        - id: 15144574983
+        - id: 15148769282
+        - id: 15152963584
+        - id: 15152963587
+        - id: 15152963590
+        - id: 15152963593
+        - id: 15157157889
+        - id: 15157157893
+        - id: 15161352195
+        - id: 8377438110212097
+        - id: 10929129389023235

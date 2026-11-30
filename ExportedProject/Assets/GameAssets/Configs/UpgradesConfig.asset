@@ -1,0 +1,2486 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 841d463d8cd5ec86f665a1a818be36b2, type: 3}
+  m_Name: UpgradesConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 01000000020000000300000005000000060000000700000008000000090000000a0000000c0000000d0000000f00000011000000120000001300000014000000150000001600000018000000190000001a0000001b0000001d0000001e000000
+    valueData:
+    - <Id>k__BackingField: 1
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15056494592
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15060688896
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: b659d8f10cbbac34cb2ee82e5a0a02a2, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15073271808
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15085854720
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 850
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 2
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15085854721
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15085854722
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: ff480de4be06a124fa38d5b52ed98850, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15085854723
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15090049024
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 4
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 5100
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243328
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243329
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: eb9ca2ed7fe597443b0f4378ef4a14ef, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243330
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243331
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 6
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 10000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243332
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243333
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 192b393216b5ad244ab1e8e238ed41ad, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243334
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243335
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 8
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 73000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15094243336
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437632
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 7869e3460d8b70d4ca03e9c06aaaacb6, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437633
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437634
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 10
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 1450000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 2
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437635
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437636
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: ca49c3a29d77db142a3ce1e82745d9ec, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437637
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437638
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 24
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 100
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15098437639
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631936
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: a0a5e6dc43d8a0c49a5e545a66605fe6, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631937
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631938
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 48
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 4100
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631939
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631940
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 8dc6331af31d4c3448402b3366fd5c9f, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631941
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631942
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 96
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 45000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 3
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631943
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631944
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 5bc4ca5b680c27d4da47e8cc23cb29a6, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631945
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631946
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 5
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 650
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 2
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631947
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631948
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: ff2220da523941543b92e13c7f09a80e, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631949
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631950
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 10
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 2500
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631951
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631952
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 543fb245904c0864b99d88feb1674e85, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15102631953
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826240
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 20
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 7600
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 10
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826241
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826242
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 0f67880b15af5a54d8d53230f240cc28, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826243
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826244
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 60
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 310000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 5
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826245
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826246
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: e650d1e3aad6f1145985dbb1a0be48b4, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826247
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826248
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 150
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 2
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826249
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826250
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 785496f2d0cdfa747871c8718c7ecace, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826251
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15106826252
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 3
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 2600
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214848
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214849
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: fe120ce6ce3352146921c99f42f422c7, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214850
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214851
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 4
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 20000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214852
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214853
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 1d13c4f7d8aabc0488db9acf1e65f4a6, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214854
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214855
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 5
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 55000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 6
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214856
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214857
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 4b57a9dcbe7ee2149803f832813b4614, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214858
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15115214859
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 15
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 200
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 5
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409152
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409153
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 7d33e6dae042ba140accd5fe08dbc8a5, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409154
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409155
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 8
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 6700
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409156
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409157
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 2c131f71e45b94d458fa03934295b665, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409158
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409159
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 4
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 40000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 7
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409160
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409161
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: a79749e5d4a2a5747a7855e1a32df572, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409162
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409163
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 1.5
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 120000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 7
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409164
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15119409165
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: b77bde0030c182049bb0f00f6860740f, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603456
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603457
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 10
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 7300
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 6
+          <Level>k__BackingField: 2
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 8
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603458
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603459
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 1c174da45006f8d44b375a8d5b113c11, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603460
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603461
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 0
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 690000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 17
+          <Level>k__BackingField: 1
+        - <Id>k__BackingField: 9
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 9
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603462
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603463
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 52d849faf6576dd4c9f1335b87c47247, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603464
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15123603465
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 0
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 610000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 2
+          <Level>k__BackingField: 3
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 10
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797760
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797761
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: bc5d8cfda3e782548a08da593b6c8a28, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797762
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797763
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 0
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 3000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 3
+          <Level>k__BackingField: 2
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+    - <Id>k__BackingField: 12
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797764
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797765
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 65dd9fe8625c12246b69df05b6a8b24d, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797766
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797767
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 0
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 2700
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 1
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+    - <Id>k__BackingField: 13
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797768
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797769
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 63b76cb3fd82cdd4c817c96853e72256, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797770
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797771
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 4
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 8200
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 1
+          <Level>k__BackingField: 2
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 15
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797772
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797773
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 058211e338c1be544a73d0de9a19e6c5, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797774
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797775
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 25
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 25
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 53000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 1
+          <Level>k__BackingField: 3
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797776
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797777
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: ec6df34b035f4524fb839db848301847, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15127797778
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992064
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 50
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 25
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 1150000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 17
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992065
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992066
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 299aae5b3e03b8441b0465f230eddccc, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992067
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992068
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 3
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 7900
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 3
+          <Level>k__BackingField: 3
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992069
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15131992070
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 125336e00c733164d9912ca272e5fcee, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15136186368
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15136186369
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 5
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 930000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 8
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15136186370
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380672
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 64d30945801d9c44484bcd43888fa981, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380673
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380674
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 10
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 3650000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 18
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380675
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380676
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: a640e7f2d6089bf48add72a1fa7e5e6b, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380677
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380678
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 15
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 22700000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 17
+          <Level>k__BackingField: 3
+        - <Id>k__BackingField: 3
+          <Level>k__BackingField: 4
+        - <Id>k__BackingField: 9
+          <Level>k__BackingField: 1
+        - <Id>k__BackingField: 19
+          <Level>k__BackingField: 3
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 19
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380679
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380680
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 65b0521617257a0458b7afd12f04daea, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15140380681
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574976
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 6
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 450
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 2
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574977
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574978
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 76534689b34e7ee45bc61d320177edb6, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574979
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574980
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 6.9
+        <WalkSpeed>k__BackingField: 4
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 1900
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 1
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574981
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574982
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 2004bc36077426e4cbeda7183641be0d, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574983
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15144574984
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 8
+        <WalkSpeed>k__BackingField: 4
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 7000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 30
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 20
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15148769280
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15148769281
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 12f5fa039596aaf4aa3061078bde6db8, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15148769282
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15148769283
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 1
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 23000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 2
+          <Level>k__BackingField: 1
+        - <Id>k__BackingField: 5
+          <Level>k__BackingField: 3
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15148769284
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15148769285
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: adcba81dc6f16e04c99d9dfe64fa4c9e, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963584
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName:
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 150000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 22
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963585
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963586
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: db150b03178263c4298225e4f61fc90d, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963587
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName:
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 4
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 510000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 24
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963588
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963589
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: d7c8c5a6287b89a4b97a534fc3d9a1cf, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963590
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName:
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 5
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 860000
+        <Requires>k__BackingField: []
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 21
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963591
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963592
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 648aa0b4d91df484898057d9a38e7787, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963593
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName:
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 51000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 20
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 22
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15152963594
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157888
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 3a14e988e633e154aaee6629fc24b771, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157889
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157890
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 25
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 86000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 21
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 24
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157891
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157892
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: aa94c041061a5904d8bb84d60139947c, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157893
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName:
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 320000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 20
+          <Level>k__BackingField: 2
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 25
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157894
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157895
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: ad0d58c2f4c284b45a426022edc656b3, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157896
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157897
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 2000000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 5
+          <Level>k__BackingField: 4
+        - <Id>k__BackingField: 27
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 26
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157898
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157899
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 2e21428b87fe6a64aa0f652d03ad7358, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157900
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157901
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 0
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 6700000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 1
+          <Level>k__BackingField: 5
+        - <Id>k__BackingField: 15
+          <Level>k__BackingField: 2
+        - <Id>k__BackingField: 12
+          <Level>k__BackingField: 1
+        - <Id>k__BackingField: 13
+          <Level>k__BackingField: 1
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 27
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157902
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157903
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: dc3a42881f601834d83ccdc249aaa49b, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15157157904
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15161352192
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 0
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 1900000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 6
+          <Level>k__BackingField: 4
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 29
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15161352193
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15161352194
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: 5605682b53470a14a9b054dd9e915440, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 15161352195
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName:
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 2
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 0
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 5000000
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 20
+          <Level>k__BackingField: 4
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+    - <Id>k__BackingField: 30
+      <Ranks>k__BackingField:
+      - <Title>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 8377438017937408
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Label>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 8377438110212096
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Icon>k__BackingField: {fileID: 21300000, guid: fcf4e8ab89cf6e44bb8c9f013b3ffda9, type: 2}
+        <EffectLine>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 8377438110212097
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Message>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+          m_TableEntryReference:
+            m_KeyId: 8377438122795008
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <Value>k__BackingField: 1.5
+        <WalkSpeed>k__BackingField: 0
+        <ClimbSlope>k__BackingField: 70
+        <ShownValueMultipliedBy>k__BackingField: 0
+        <Price>k__BackingField:
+          <Currencies>k__BackingField:
+          - <Data>k__BackingField:
+              <Id>k__BackingField: 0
+              <Amount>k__BackingField: 4500
+        <Requires>k__BackingField:
+        - <Id>k__BackingField: 19
+          <Level>k__BackingField: 2
+        <IsForSale>k__BackingField: 1
+        <IsInDemo>k__BackingField: 0
+  <Root>k__BackingField:
+    <Title>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 15048105984
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Label>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 15048105985
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Icon>k__BackingField: {fileID: 21300000, guid: 55da3b0d0e646e9448eebe1614d6caa7, type: 2}
+    <EffectLine>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 15048105986
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Message>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:146ffa2b6200740ebad2c80a4a9d004e
+      m_TableEntryReference:
+        m_KeyId: 15048105987
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <PurchaseHoldDuration>k__BackingField: 0.5
+  references:
+    version: 2
+    RefIds: []

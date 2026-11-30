@@ -1,0 +1,1327 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: d0c62a89766b04e529d0b83b61772245, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6095875399205519565
+  m_TableData:
+  - m_Id: 20626530304
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20668473344
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672667648
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20672667649
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20685250560
+    m_Localized: HOLD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444864
+    m_Localized: TOGGLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444865
+    m_Localized: FULLSCREEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444866
+    m_Localized: WINDOWED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444867
+    m_Localized: 30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444868
+    m_Localized: 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444869
+    m_Localized: 120
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444870
+    m_Localized: 144
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444871
+    m_Localized: 240
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444872
+    m_Localized: UNLIMITED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444873
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444874
+    m_Localized: LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444875
+    m_Localized: MEDIUM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444876
+    m_Localized: HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444877
+    m_Localized: ULTRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444878
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444879
+    m_Localized: FXAA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444880
+    m_Localized: SMAA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444881
+    m_Localized: TAA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444882
+    m_Localized: FULL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444883
+    m_Localized: HALF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444884
+    m_Localized: QUARTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444885
+    m_Localized: CUSTOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444886
+    m_Localized: VERY LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444887
+    m_Localized: LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444888
+    m_Localized: MEDIUM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444889
+    m_Localized: HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444890
+    m_Localized: VERY HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20689444891
+    m_Localized: ULTRA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1201352466432
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1207622950912
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1212660310016
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1224282726400
+    m_Localized: Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1228917432320
+    m_Localized: Quit Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1233472446464
+    m_Localized: Wishlist on Steam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1239210254336
+    m_Localized: DEMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244637683712
+    m_Localized: DEMO · FULL GAME COMING SOON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1256121688064
+    m_Localized: Your progress carries over to the full game.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1275960745984
+    m_Localized: SCRATCH EVERY LAST TICKET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1309582286848
+    m_Localized: PAUSED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1322253279232
+    m_Localized: Your progress is saved as you go.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1338363600896
+    m_Localized: RESUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1351533715456
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1362027864064
+    m_Localized: QUIT TO MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1369107849216
+    m_Localized: QUIT GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1381715927040
+    m_Localized: YES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1386338050048
+    m_Localized: NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1398883213312
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1449739149312
+    m_Localized: Reset to defaults
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1464939307008
+    m_Localized: ON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1477916483584
+    m_Localized: OFF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1490541338624
+    m_Localized: DISPLAY {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 1504881664000
+    m_Localized: UNBOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1518420877312
+    m_Localized: PRESS A KEY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1530563387392
+    m_Localized: NEW GAME?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540281589760
+    m_Localized: This erases all your progress, including your bills and upgrades. Your settings are kept.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1544920489984
+    m_Localized: QUIT GAME?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1550691852288
+    m_Localized: Your progress is saved. Close the game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1563413176320
+    m_Localized: QUIT TO MENU?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1567125135360
+    m_Localized: Your progress is saved. Return to the main menu?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1571659177984
+    m_Localized: v{0} | demo
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 1581666787328
+    m_Localized: GAME SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581687758848
+    m_Localized: VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953152
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953153
+    m_Localized: CONTROLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953154
+    m_Localized: KEYBOARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581691953155
+    m_Localized: CONTROLLER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1581901668352
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605201027072
+    m_Localized: GENERAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605209415680
+    m_Localized: Tutorial Hints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609984
+    m_Localized: HUD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609985
+    m_Localized: Show HUD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609986
+    m_Localized: Control Hints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605213609987
+    m_Localized: HUD Scale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605217804288
+    m_Localized: COMFORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605217804289
+    m_Localized: Head Bob
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605217804290
+    m_Localized: Reduce Screen Shake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605221998592
+    m_Localized: PRIVACY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1605221998593
+    m_Localized: Share Gameplay Data
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1623186202624
+    m_Localized: Game Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1623190396928
+    m_Localized: What you see and feel while you play.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654454738944
+    m_Localized: DISPLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654458933248
+    m_Localized: Screen Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654458933249
+    m_Localized: Resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654463127552
+    m_Localized: Monitor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654467321856
+    m_Localized: V-Sync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654479904768
+    m_Localized: FPS Cap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654479904769
+    m_Localized: Field of View
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654479904770
+    m_Localized: Brightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654484099072
+    m_Localized: QUALITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654484099073
+    m_Localized: Preset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293376
+    m_Localized: Shadows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293377
+    m_Localized: Anti-Aliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293378
+    m_Localized: Textures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654488293379
+    m_Localized: God Rays
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654530236416
+    m_Localized: Ambient Occlusion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654538625024
+    m_Localized: APPLY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1654542819328
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1691402362880
+    m_Localized: Video
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1691406557184
+    m_Localized: Resolution, quality and field of view. Changes take effect on Apply.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730350669824
+    m_Localized: VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730354864128
+    m_Localized: Master
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730354864129
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730354864130
+    m_Localized: Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1730359058432
+    m_Localized: Ambience
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1745764737024
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1745768931328
+    m_Localized: Set the casino's volume. Drag a slider to zero to silence it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769529663488
+    m_Localized: SCRATCHING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857792
+    m_Localized: Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857793
+    m_Localized: MOUSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857794
+    m_Localized: Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769533857795
+    m_Localized: Invert X
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052096
+    m_Localized: Invert Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052097
+    m_Localized: GAMEPAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052098
+    m_Localized: Sensitivity X
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052099
+    m_Localized: Sensitivity Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769538052100
+    m_Localized: Invert X
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246400
+    m_Localized: Invert Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246401
+    m_Localized: Response Curve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246402
+    m_Localized: Left Stick Deadzone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769542246403
+    m_Localized: Right Stick Deadzone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1769546440704
+    m_Localized: Rumble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787254792192
+    m_Localized: Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1787254792193
+    m_Localized: How the camera and scratching respond to your mouse and controller.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800152276992
+    m_Localized: MOVEMENT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800160665600
+    m_Localized: Walk Forward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800164859904
+    m_Localized: Walk Backward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800164859905
+    m_Localized: Walk Left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800164859906
+    m_Localized: Walk Right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054208
+    m_Localized: Jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054209
+    m_Localized: Run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054210
+    m_Localized: ACTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800169054211
+    m_Localized: Interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800173248512
+    m_Localized: Zoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800173248513
+    m_Localized: Drop Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800173248514
+    m_Localized: Upgrades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819727093760
+    m_Localized: Keyboard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1819731288064
+    m_Localized: Click a slot, then press the key you want. Esc cancels.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1862035038208
+    m_Localized: Controller
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1862039232512
+    m_Localized: Choose a slot, then press the button you want. Start cancels.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1881546940416
+    m_Localized: ACTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1881563717632
+    m_Localized: PRIMARY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1881572106240
+    m_Localized: ALTERNATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1897489489920
+    m_Localized: BUTTON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1913071329280
+    m_Localized: Privacy Policy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1955375079424
+    m_Localized: Open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1988824653824
+    m_Localized: Copy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216247955456
+    m_Localized: Pick up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282048
+    m_Localized: Scratch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282049
+    m_Localized: Clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282050
+    m_Localized: Stash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282051
+    m_Localized: Send
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216449282052
+    m_Localized: Send all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476352
+    m_Localized: Hands full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476353
+    m_Localized: No tickets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476354
+    m_Localized: Scanner full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476355
+    m_Localized: Enter code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476356
+    m_Localized: Place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216453476357
+    m_Localized: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864960
+    m_Localized: Put here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864961
+    m_Localized: Swap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864962
+    m_Localized: Put back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216461864963
+    m_Localized: Not a prize
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216466059264
+    m_Localized: No code ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216466059265
+    m_Localized: Put away
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216466059266
+    m_Localized: Read
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216663191552
+    m_Localized: Open the upgrade board to buy {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47216663191553
+    m_Localized: Take a ticket from the pile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216663191554
+    m_Localized: Send your ticket to the scanner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134592
+    m_Localized: Common
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134593
+    m_Localized: Rare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134594
+    m_Localized: Epic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216705134595
+    m_Localized: Legendary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216721911808
+    m_Localized: ESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106112
+    m_Localized: SPACE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106113
+    m_Localized: ENTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106114
+    m_Localized: TAB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106115
+    m_Localized: up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106116
+    m_Localized: down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106117
+    m_Localized: left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216726106118
+    m_Localized: right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216730300416
+    m_Localized: SHIFT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494720
+    m_Localized: ALT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494721
+    m_Localized: ALT GR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494722
+    m_Localized: CTRL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494723
+    m_Localized: PG DN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494724
+    m_Localized: PG UP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216734494725
+    m_Localized: HOME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689024
+    m_Localized: END
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689025
+    m_Localized: INS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689026
+    m_Localized: DEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689027
+    m_Localized: CAPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689028
+    m_Localized: PRT SC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689029
+    m_Localized: SCR LK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216738689030
+    m_Localized: PAUSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216747077632
+    m_Localized: CMD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47216751271936
+    m_Localized: OPT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365632
+    m_Localized: Buy  |  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47217271365633
+    m_Localized: Owned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365634
+    m_Localized: "Needs {0}\n{1}"
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47217271365635
+    m_Localized: ' · '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365636
+    m_Localized: Not for sale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47217271365637
+    m_Localized: "Full game only\nPress to wishlist"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47239211769856
+    m_Localized: 'Every scan multiplies the prize: ×{0} to ×{1}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47249177436160
+    m_Localized: '{0:0.#}% of tickets'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47254437093376
+    m_Localized: Jackpot ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47254437093377
+    m_Localized: '{0} ×{1}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47260183289856
+    m_Localized: "You cleared {0:N0} {0:plural(en):ticket|tickets}. {1:N0} {1:plural(en):is|are} still waiting,\nand so is the vault."
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47272824922112
+    m_Localized: "Analytics ID\n<size=62%>{0}</size>"
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 47311018254336
+    m_Localized: Loading...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47318446366720
+    m_Localized: Thank you for playing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47325899644928
+    m_Localized: MAIN MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47332274987008
+    m_Localized: END OF THE DEMO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47337643696128
+    m_Localized: Thank you for playing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47348905402368
+    m_Localized: WHAT YOUR TICKET PAYS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47352185348096
+    m_Localized: Scratch every spot. The symbol that turns up most wins.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47359584100352
+    m_Localized: VAULT CODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47363820347392
+    m_Localized: SCAN YOUR TICKET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47369352634368
+    m_Localized: SCANNING...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47379947446272
+    m_Localized: Croupiers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47409399848960
+    m_Localized: Machines
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47439703695360
+    m_Localized: Pockets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47468380151808
+    m_Localized: Tools
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47498650443776
+    m_Localized: The Walk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47525296857088
+    m_Localized: Luck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47554220777472
+    m_Localized: Handfuls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47580598755328
+    m_Localized: Bought
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47594070859776
+    m_Localized: Upgrades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47612957810688
+    m_Localized: Notes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47639042187264
+    m_Localized: Zoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47643366514688
+    m_Localized: Run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47646638071808
+    m_Localized: Drop ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47652287799296
+    m_Localized: Upgrades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 318469638709248
+    m_Localized: A GAME BY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323024468303872
+    m_Localized: '{0}%'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 1076793946660864
+    m_Localized: CREDITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1076794064101376
+    m_Localized: The people who made 100,000 Tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1139303433363456
+    m_Localized: Hold to buy {0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 4804121453387776
+    m_Localized: SAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4804121524690944
+    m_Localized: SAVED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4810817848467456
+    m_Localized: Motion Blur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837606809395200
+    m_Localized: REPORT A BUG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219264
+    m_Localized: Report a Bug
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219265
+    m_Localized: Tell us what went wrong. We read every report.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219266
+    m_Localized: WHAT HAPPENED?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219267
+    m_Localized: What were you doing, and what went wrong? Steps that make it happen again help the most.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219268
+    m_Localized: SENT WITH YOUR REPORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219269
+    m_Localized: A screenshot from your last pause, the game's log, your save files and your computer's specs. Nothing is sent until you press Send Report.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219270
+    m_Localized: SEND REPORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219271
+    m_Localized: SAVE TO FILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219272
+    m_Localized: OPEN FOLDER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219273
+    m_Localized: Saving the report...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219274
+    m_Localized: Report saved. Open Folder shows it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219275
+    m_Localized: Couldn't save the report.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219276
+    m_Localized: Sending the report...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219277
+    m_Localized: Sent. Thank you!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219278
+    m_Localized: Couldn't send the report. Check your internet connection and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4837607086219279
+    m_Localized: Sending isn't available in this version. Use Save to File instead.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198041120768
+    m_Localized: THE GAME CLOSED UNEXPECTEDLY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198183727104
+    m_Localized: Your last session ended in a crash or was closed by force. A report with its log helps fix the problem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198183727105
+    m_Localized: What were you doing when it happened? (optional)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198187921408
+    m_Localized: SAVE REPORT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198187921409
+    m_Localized: CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5203198187921410
+    m_Localized: Saved {0}. OPEN FOLDER shows it.
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 5203198204698624
+    m_Localized: 'Couldn''t save the report: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 5203198204698625
+    m_Localized: 'Couldn''t send: {0}. The report is saved; OPEN FOLDER shows it.'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 5203198204698626
+    m_Localized: Sending isn't set up in this build. SAVE REPORT, then attach the file yourself.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5411844666679296
+    m_Localized: Give Feedback
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5519041790730240
+    m_Localized: Place your code ticket on the stand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622376157184
+    m_Localized: COPY NOT CONFIRMED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232512
+    m_Localized: Steam couldn't confirm this copy of the game.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232513
+    m_Localized: Buy the game on Steam to keep playing, or start it from your Steam library if you already own it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232514
+    m_Localized: Buy on Steam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6646622615232515
+    m_Localized: Your progress is saved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7760249883713536
+    m_Localized: HDR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087231976693760
+    m_Localized: Stats
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579840
+    m_Localized: Tickets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579841
+    m_Localized: Bills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579842
+    m_Localized: Your game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579843
+    m_Localized: Tickets cleared
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579844
+    m_Localized: Scratched by you
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579845
+    m_Localized: Scratched by croupiers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579846
+    m_Localized: Lucky Glints caught
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232060579847
+    m_Localized: Foil scratched off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774144
+    m_Localized: Earned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774145
+    m_Localized: Spent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774146
+    m_Localized: Biggest win
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774147
+    m_Localized: Jackpots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774148
+    m_Localized: Best multiplier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232064774149
+    m_Localized: Time played
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162752
+    m_Localized: Upgrades bought
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162753
+    m_Localized: Story notes found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162754
+    m_Localized: Code pieces found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8087232073162755
+    m_Localized: '{0:N0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 8087232081551360
+    m_Localized: '{0:N0} / {1:N0}'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 8087232085745664
+    m_Localized: '{0:N2} m²'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 8087232085745665
+    m_Localized: ×{0}
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 8087232085745666
+    m_Localized: '{0} h {1} min'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 8087232085745667
+    m_Localized: '{0} min'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 8442675622567936
+    m_Localized: HDR Brightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9892510666055680
+    m_Localized: Put on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10572212275765248
+    m_Localized: Ambient Occlusion Amount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10969757011402752
+    m_Localized: SWIPE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062300205056
+    m_Localized: IN THE FULL GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674048
+    m_Localized: Multiple endings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674049
+    m_Localized: Robot croupiers who clear tickets for you
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674050
+    m_Localized: Three better scrapers, up to the Golden Scraper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10995062396674051
+    m_Localized: '{0:N0} more {0:plural(en):upgrade|upgrades} on the board'
+    m_Metadata:
+      m_Items:
+      - rid: 6095875399205519565
+  - m_Id: 11327206700605440
+    m_Localized: Controller
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 6095875399205519565
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 1490541338624
+        - id: 1571659177984
+        - id: 47216663191552
+        - id: 47217271365632
+        - id: 47217271365634
+        - id: 47239211769856
+        - id: 47249177436160
+        - id: 47254437093376
+        - id: 47254437093377
+        - id: 47260183289856
+        - id: 47272824922112
+        - id: 323024468303872
+        - id: 1139303433363456
+        - id: 5203198187921410
+        - id: 5203198204698624
+        - id: 5203198204698625
+        - id: 8087232073162755
+        - id: 8087232081551360
+        - id: 8087232085745664
+        - id: 8087232085745665
+        - id: 8087232085745666
+        - id: 8087232085745667
+        - id: 10995062396674051

@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8785fb9eb5a4b4699cc1f4945daf419d, type: 3}
+  m_Name: LocalizationConfig
+  m_EditorClassIdentifier:
+  <Languages>k__BackingField:
+  - <Locale>k__BackingField:
+      m_Code: en
+    <NativeName>k__BackingField: ENGLISH
+    <SystemLanguages>k__BackingField: 0a000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: de
+    <NativeName>k__BackingField: DEUTSCH
+    <SystemLanguages>k__BackingField: 0f000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: es-ES
+    <NativeName>k__BackingField: ESPAÑOL
+    <SystemLanguages>k__BackingField: 22000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: fr
+    <NativeName>k__BackingField: FRANÇAIS
+    <SystemLanguages>k__BackingField: 0e000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: it
+    <NativeName>k__BackingField: ITALIANO
+    <SystemLanguages>k__BackingField: 15000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: pl
+    <NativeName>k__BackingField: POLSKI
+    <SystemLanguages>k__BackingField: 1b000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: pt-BR
+    <NativeName>k__BackingField: PORTUGUÊS (BRASIL)
+    <SystemLanguages>k__BackingField: 1c000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: cs
+    <NativeName>k__BackingField: ČEŠTINA
+    <SystemLanguages>k__BackingField: 07000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: tr
+    <NativeName>k__BackingField: TÜRKÇE
+    <SystemLanguages>k__BackingField: 25000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: ru
+    <NativeName>k__BackingField: РУССКИЙ
+    <SystemLanguages>k__BackingField: 1e000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: uk
+    <NativeName>k__BackingField: УКРАЇНСЬКА
+    <SystemLanguages>k__BackingField: 26000000
+    <Fonts>k__BackingField: []
+  - <Locale>k__BackingField:
+      m_Code: ja
+    <NativeName>k__BackingField: 日本語
+    <SystemLanguages>k__BackingField: 16000000
+    <Fonts>k__BackingField:
+    - <Font>k__BackingField: {fileID: 11400000, guid: dc389dabc482e4bc3958945aa9d805ed, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: e968f3461e8b5474b81061e21f8a2dfb, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: efea7eaba7d334977a58c64538cf2b00, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: ce23f8fe6885636408d4dae337e8eaa4, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 61fc57712c3c14f2fb6b67df4734f907, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: ce23f8fe6885636408d4dae337e8eaa4, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 48017577f312c4da381662d785515251, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: ce23f8fe6885636408d4dae337e8eaa4, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: a1648ef61f6704bccadd9c1a1e392080, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: e968f3461e8b5474b81061e21f8a2dfb, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: fe6cd6d3193e24ab88bc0bdcfae56ea3, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 9cba4ff2e9e6fa24eb0b1ae0d376328c, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 085cdd99641774b269f37703ece3e59f, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: e968f3461e8b5474b81061e21f8a2dfb, type: 2}
+  - <Locale>k__BackingField:
+      m_Code: ko
+    <NativeName>k__BackingField: 한국어
+    <SystemLanguages>k__BackingField: 17000000
+    <Fonts>k__BackingField:
+    - <Font>k__BackingField: {fileID: 11400000, guid: dc389dabc482e4bc3958945aa9d805ed, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 357ed7b0b3faf154cbb06a675c4987be, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: efea7eaba7d334977a58c64538cf2b00, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 8f58887ad1bfac04089831e26c037892, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 61fc57712c3c14f2fb6b67df4734f907, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 8f58887ad1bfac04089831e26c037892, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 48017577f312c4da381662d785515251, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 8f58887ad1bfac04089831e26c037892, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: a1648ef61f6704bccadd9c1a1e392080, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 357ed7b0b3faf154cbb06a675c4987be, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: fe6cd6d3193e24ab88bc0bdcfae56ea3, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 5d63802b30f28b141b65a68106a8c63b, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 085cdd99641774b269f37703ece3e59f, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 357ed7b0b3faf154cbb06a675c4987be, type: 2}
+  - <Locale>k__BackingField:
+      m_Code: zh-Hans
+    <NativeName>k__BackingField: 简体中文
+    <SystemLanguages>k__BackingField: 2800000006000000
+    <Fonts>k__BackingField:
+    - <Font>k__BackingField: {fileID: 11400000, guid: dc389dabc482e4bc3958945aa9d805ed, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 0c810874ac5cbcf47ae9d67775f5dd60, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: efea7eaba7d334977a58c64538cf2b00, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 99fac73324c84c042bf8605879d86ba6, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 61fc57712c3c14f2fb6b67df4734f907, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 99fac73324c84c042bf8605879d86ba6, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 48017577f312c4da381662d785515251, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 99fac73324c84c042bf8605879d86ba6, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: a1648ef61f6704bccadd9c1a1e392080, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 0c810874ac5cbcf47ae9d67775f5dd60, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: fe6cd6d3193e24ab88bc0bdcfae56ea3, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 0860a95e2c0b40242ac0f6c242a45e9c, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 085cdd99641774b269f37703ece3e59f, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 0c810874ac5cbcf47ae9d67775f5dd60, type: 2}
+  - <Locale>k__BackingField:
+      m_Code: zh-Hant
+    <NativeName>k__BackingField: 繁體中文
+    <SystemLanguages>k__BackingField: 29000000
+    <Fonts>k__BackingField:
+    - <Font>k__BackingField: {fileID: 11400000, guid: dc389dabc482e4bc3958945aa9d805ed, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: d07a615cc7a8cbd4bbf98a642a5053e0, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: efea7eaba7d334977a58c64538cf2b00, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 657c331f260627940977cc8f59784ebb, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 61fc57712c3c14f2fb6b67df4734f907, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 657c331f260627940977cc8f59784ebb, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 48017577f312c4da381662d785515251, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 657c331f260627940977cc8f59784ebb, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: a1648ef61f6704bccadd9c1a1e392080, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: d07a615cc7a8cbd4bbf98a642a5053e0, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: fe6cd6d3193e24ab88bc0bdcfae56ea3, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: 3a568e48c160c264494dbcf19fe0c1b8, type: 2}
+    - <Font>k__BackingField: {fileID: 11400000, guid: 085cdd99641774b269f37703ece3e59f, type: 2}
+      <Fallback>k__BackingField: {fileID: 11400000, guid: d07a615cc7a8cbd4bbf98a642a5053e0, type: 2}
+  <Fonts>k__BackingField:
+  - <Font>k__BackingField: {fileID: 11400000, guid: dc389dabc482e4bc3958945aa9d805ed, type: 2}
+    <Fallbacks>k__BackingField:
+    - {fileID: 11400000, guid: b62784cdf0ee46c4c8323a1c92055947, type: 2}
+    - {fileID: 11400000, guid: b2aa1e61b71fdb747a3b8441034dc420, type: 2}
+  - <Font>k__BackingField: {fileID: 11400000, guid: efea7eaba7d334977a58c64538cf2b00, type: 2}
+    <Fallbacks>k__BackingField:
+    - {fileID: 11400000, guid: 64507b83bfe8d0342849eb21b42724e6, type: 2}
+  - <Font>k__BackingField: {fileID: 11400000, guid: 61fc57712c3c14f2fb6b67df4734f907, type: 2}
+    <Fallbacks>k__BackingField:
+    - {fileID: 11400000, guid: 645ba04d95734db4cbc171158d1083bb, type: 2}
+  - <Font>k__BackingField: {fileID: 11400000, guid: 48017577f312c4da381662d785515251, type: 2}
+    <Fallbacks>k__BackingField:
+    - {fileID: 11400000, guid: f99539cd7191eb34c8cf2b3724ec0a04, type: 2}
+    - {fileID: 11400000, guid: 8d19aec6657bb4c44b6955566727b39a, type: 2}
+  - <Font>k__BackingField: {fileID: 11400000, guid: a1648ef61f6704bccadd9c1a1e392080, type: 2}
+    <Fallbacks>k__BackingField:
+    - {fileID: 11400000, guid: 67dad2fedab9ba2409cf4253b52e65b5, type: 2}
+    - {fileID: 11400000, guid: 2b5a645e7c42bea4cae0c6186d635668, type: 2}
+  - <Font>k__BackingField: {fileID: 11400000, guid: fe6cd6d3193e24ab88bc0bdcfae56ea3, type: 2}
+    <Fallbacks>k__BackingField:
+    - {fileID: 11400000, guid: e9cdd4e5ee74cd647b027d90fbc3ab07, type: 2}
+    - {fileID: 11400000, guid: 773fd1a33a4f4e540bd9a200b707b15b, type: 2}
+  - <Font>k__BackingField: {fileID: 11400000, guid: 085cdd99641774b269f37703ece3e59f, type: 2}
+    <Fallbacks>k__BackingField: []
+  <LanguageNameFonts>k__BackingField:
+  - {fileID: 11400000, guid: e7bb6e4ca9a7c2747b171ddcc307eed4, type: 2}
+  - {fileID: 11400000, guid: 4157e241a24db9145894186315f53d57, type: 2}
+  - {fileID: 11400000, guid: 9e3f241da100b6042877e1ef08193c12, type: 2}
+  - {fileID: 11400000, guid: 80e1d1b102be744489cb54288e824d6f, type: 2}

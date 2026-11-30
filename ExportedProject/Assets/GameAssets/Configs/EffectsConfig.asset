@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b518c2ed0485d4dd4b2faeaf4d343057, type: 3}
+  m_Name: EffectsConfig
+  m_EditorClassIdentifier:
+  <Configs>k__BackingField:
+    keyData: 03000000040000000700000008000000090000000a0000000b0000000c0000000d0000000e000000
+    valueData:
+    - <Prefab>k__BackingField:
+        m_AssetGUID: c32dfe67c404349a7b92391033fbd72b
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 0c49c5dd4dc414cbcbff3629024c0f96
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 089946f260a024c1593f7894cd9c3435
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 8d05cde7e1bbd4069a1d76ecbb2795d7
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 927620a4666a64300947a2dc4cce87ce
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: edcfa5ae52b084ea0b887724d662a2fe
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 981c98b2fc5bd421d9a69cbc552a25e2
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: f5bda509111f64928a0e0162a95c1a82
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 7371fbb91c0fb467faec5c712a1366f1
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
+    - <Prefab>k__BackingField:
+        m_AssetGUID: 88dc6af960e5e4a40bc532cee76eb4a9
+        m_SubObjectName:
+        m_SubObjectType:
+      <Prewarm>k__BackingField: 1
+      <IsFullGameOnly>k__BackingField: 0
